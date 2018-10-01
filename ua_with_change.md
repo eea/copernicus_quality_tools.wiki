@@ -65,9 +65,10 @@ area, perimeter for shapefile deliveries. Attribute names are case-insensitive.
 ### boundary.v4: Boundary layer CRS
 The boundary layer must be in **EPSG:3035** (ETRS_1989_LAEA) spatial reference system. For shapefile deliveries, the .prj file must include the EPSG:3035 authority code in the top-level [AUTHORITY] section.
 
-| Check                 | Description                                | Parameters
-|--------------------------------------------------------------------
-| boundary.v1_ua        | Boundary 
+| Check                 | Description                                | Parameters  |
+| -------------------------------------------------------------------------------- |
+| boundary.v1_ua        | Boundary                                   | p           |
+
 Boundary layer naming convention
 layer expression: 
 boundary(?P<reference_year>2012)_.*
