@@ -1,0 +1,63 @@
+Overlapping polygons or gaps
+============================
+
+All products must conform to the following rules.
+
+All layers must conform to:
+
+* there is no feature having any part of its interior common with any other feature (aka overlaps).
+
+In addition, all status layers must also conform to:
+
+* the union of all features results in multipart polygon with no interior ring (aka gaps).
+
+QC tool will not take tolerance into account during spatial relationship operations such as overlaps, gaps, touches.
+The aim is to make the deliveries portable across the tools without any hassle.
+
+
+Corine land cover
+-----------------
+
+Reference:
+
+* CLC2006 technical guidelines, EEA Technical report, No 17/2007, https://land.copernicus.eu/user-corner/technical-library/CLC2006_technical_guidelines.pdf;
+
+  * chapter 10.3.3 Topology specifications;
+
+* Corine Land Cover 2012 Final Validation Report, Issue 1.4, 2017-02-10; https://land.copernicus.eu/user-corner/technical-library/clc-2012-validation-report-1;
+
+  * chapter 2.2.4 Topological consistency;
+
+* CLC2012 Addendum to CLC2006 Technical Guidelines;
+
+  * chapter 4.1.2.2 CLC change interpretation, 1. Geometry;
+
+
+Urban Atlas
+-----------
+
+Reference:
+
+* Mapping guide v4.7 for a European Urban Atlas, https://land.copernicus.eu/user-corner/technical-library/urban-atlas-2012-mapping-guide-new;
+
+  * chapter 4.2.7 Data format of final product;
+
+
+Natura 2000
+-----------
+
+Reference:
+
+* Nomenclature and Mapping Guidline, Copernicus Land Monitoring Service Local Component, Natura 2000 Mapping, Issue: 1.3, 2018-05-18; https://land.copernicus.eu/user-corner/technical-library/N2K_Nomenclature_Guidelines.pdf;
+
+  * chapter IV. Mapping rules, Overlap rules;
+
+
+Riparian zones
+--------------
+
+Reference:
+
+* Land Monitoring Service Local Component, Riparian Zones, CS-3/17 (D2.0), Final nomenclature guideline, Issue 3.0, 2015-09-21, https://land.copernicus.eu/user-corner/technical-library/RZ_CS3_17_Nomenclature_Guideline_I30.pdf;
+
+  * chapter 4. Mapping rules, Overlap Rules;
