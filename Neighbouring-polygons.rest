@@ -1,0 +1,60 @@
+Neighbouring polygons
+=====================
+
+Every two neighbouring features in the same layer must be of distinct class.
+However, there are slight differences across products.
+
+
+Corine Land Cover
+-----------------
+
+initial, reference layer:
+
+* feature satisfying general requirements:
+
+  * every two neighbouring features have distinct class;
+
+change layer:
+
+* feature satisfying general requirements:
+
+  * every polygon has distinct code in the initial year and in the final year,
+  * AND every two neigbouring polygons have distinct code in the initial year or in the final year;
+
+* feature satisfying exception requirements:
+
+  * every polygon has distinct code in the initial year and in the final year,
+  * AND two neighbouring polygons have the same code in the initial year and another same code in the final year and at least one of the polygons has chtype attribute value set to ``T`` (technical change);
+
+
+Urban Atlas
+-----------
+
+revised, reference layer:
+
+* feature satisfying general requirements:
+
+  * every two neighbouring features have distinct class;
+  * feature of the class ``1.2.2.x``;
+
+change layer:
+
+* feature satisfying general requirements:
+
+  * every polygon has distinct code in the initial year and in the final year,
+  * AND every two neigbouring polygons have distinct code in the initial year or in the final year;
+
+
+Riparian zones
+--------------
+
+* feature satisfying general requirements:
+
+  * every two neighbouring features have distinct class;
+  * feature of the class ``1.2.2.x``;
+
+
+Natura 2000
+-----------
+
+Same as Riparian zones.
