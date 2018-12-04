@@ -3,7 +3,7 @@ Boundaries
 
 Completeness checks (r10 and v10) perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
 Each product may have a distinct set of AOI's.
-Due to license restrictions, AOI boundaries cannot be freely redistributed with the QC tool.
+Due to license restrictions, AOI boundaries cannot be distributed along with the QC tool.
 Instead, AOI boundaries shall be distributed as a separate *boundary package*.
 The boundary package is a large zip file which will be made available on EEA website for authorized service providers.
 It must be added to the QC tool by the service provider after installation.
