@@ -1,0 +1,161 @@
+Attribute specification
+=======================
+
+``objectid`` and ``fid`` attributes reserves special treatment.
+These are internal attributes operated by the tools.
+User is not allowed to intervene such operations.
+Therefore, such attributes are considered not being part of user defined attributes.
+Because of this, this check ignores ``objectid`` and ``fid``.
+
+``objectid`` is specific to geodatabase format.
+objectid values are preserved throughout checks so that user can actually identify a feature by the value.
+Wherever ``fid`` is mentioned, it is an alias for this ``objectid``.
+
+Shapefile format supports no internal object identifier.
+However, when the feature is read from the file, a tool attaches internal ``fid`` attribute to the feature and set its value to ordinal number.
+
+There are special attributes ``shape_area`` and ``shape_length``.
+Such attributes are specific to ArcGIS tool.
+The tool defines them automatically and the tool even sets their values on the fly.
+While the attributes do really exist at user level, they are parts of user defined fields.
+In accord, this specification does refer such attributes.
+
+The check verifies that particular layer defines exactly the attributes specified.
+There must be no missing nor extra attribute present in the layer.
+
+The check ignores any geometry columns.
+
+
+CORINE Land Cover
+-----------------
+
+Attributes common to all layers:
+
+* ``id, String(length=18)``;
+* ``remark, String(length=20)``;
+* ``area_ha, Double``;
+* ``shape_length, Double``;
+* ``shape_area, Double``;
+
+Additional attributes by particular layer:
+
+* initial layer:
+
+  * ``code_06, String(length=3)``;
+
+* reference layer:
+
+  * ``code_12, String(length=3)``;
+
+* change layer:
+
+  * ``change, String(length=7)``;
+  * ``code_06, String(length=3)``;
+  * ``code_12, String(length=3)``;
+  * ``chtype, String(length=1)``;
+
+Reference:
+
+* Corine land cover 2012, Final validation report, Issue 1.4, https://land.copernicus.eu/user-corner/technical-library/clc-2012-validation-report-1;
+
+
+Urban Atlas, geodatabase
+------------------------
+
+Attributes common to all layers:
+
+* ``country, String(length=50)``, country 2-letter code, e.g. DK;
+* ``cities, String(length=254)``, FUA name, e.g. København;
+* ``fua_or_cit, String(length=254)``, FUA  identifier, e.g. DK001L2;
+* ``prod_date, String(length=4)``, map production year, e.g. 2015;
+* ``shape_length, Double(precision=8)``, length of the polygon in m;
+* ``shape_area, Double(precision=8)``, area of the polygon in m2;
+
+Additional attributes by particular layer:
+
+* revised layer:
+
+  * ``code2006, String(length=7)``, 2006 LULC code, e.g. 50000;
+  * ``item2006, String(length=150)``, LULC class, e.g. water;
+
+* reference layer:
+
+  * ``code2012, String(length=7)``, LULC class, e.g. 50000;
+  * ``item2012, String(length=150)``, LULC class, e.g. water;
+  * ``ident, String(length=30)``, unique identifier, e.g. 16-DK001L2;
+
+* combined layer:
+
+  * ``code2006, String(length=7)``, 2006 LULC code, e.g. 50000;
+  * ``item2006, String(length=150)``, LULC class, e.g. water;
+  * ``code2012, String(length=7)``, LULC class, e.g. 50000;
+  * ``item2012, String(length=150)``, LULC class, e.g. water;
+  * ``ident, String(length=30)``, unique identifier, e.g. 16-DK001L2;
+
+* change layer:
+
+  * ``code2006, String(length=7)``, 2006 LULC code, e.g. 50000;
+  * ``item2006, String(length=150)``, LULC class, e.g. water;
+  * ``code2012, String(length=7)``, LULC class, e.g. 50000;
+  * ``item2012, String(length=150)``, LULC class, e.g. water;
+  * ``ident, String(length=30``, unique identifier, e.g. 16-DK001L2;
+
+Reference:
+
+* Mapping guide v4.7 for a European Urban Atlas, https://land.copernicus.eu/user-corner/technical-library/urban-atlas-2012-mapping-guide-new;
+
+
+Urban Atlas, shapefiles
+-----------------------
+
+The specification of the attributes is the same as in Urban Atlas, geodatabase with the following modifications:
+
+* ``shape_length`` is renamed to ``perimeter``;
+* ``shape_area`` is renamed to ``area``;
+
+
+Riparian zones
+--------------
+
+* ``id, Long``, unique identifier of the feature;
+* ``du_id``, String(length=10), unique identifier of the Riparian Zones delivery unit;
+* ``maes_1, Long``, class code of MAES level 1;
+* ``maes_2, Long``, class code of MAES level 2;
+* ``maes_3, Long``, class code of MAES level 3;
+* ``maes_4, Long``, class code of MAES level 4;
+* ``tcd, String(length=25)``, tree cover density in percent;
+* ``ua, String(length=10)``, urban atlas flag;
+* ``area_ha, Double``, area in hectare;
+* ``nodata, Long``, unclassifiable area due to clouds, shadows, snow, haze or missing data;
+* ``comment, String(length=254)``, comment field for additional information;
+
+References:
+
+* RZ product specifications (short version), September 2015, https://github.com/eea/copernicus_quality_tools/blob/dev/documentation/RZ_Product_Specifications.pdf;
+
+
+Natura 2000
+-----------
+
+* ``id, Long(precision=9)``, identifier of the buffered n2k sites;
+* ``uid, String(length=20)``, unique identifier of the feature geometry;
+* ``sitecode, String(length=20)``, unique identifier of the n2k site;
+* ``grasstype, String(length=20)``, predominant grasslandtype;
+* ``maes_1_12, Long(precision=9)``, class code of MAES level 1 for LULC 2012 +/- 2 years;
+* ``maes_2_12, Long(precision=9)``, class code of MAES level 2 for LULC 2012 +/- 2 years;
+* ``maes_3_12, Long(precision=9)``, class code of MAES level 3 for LULC 2012 +/- 2 years;
+* ``maes_4_12, Long(precision=9)``, class code of MAES level 4 for LULC 2012 +/- 2 years;
+* ``comment_12, String(length=254)``, comment field for additional information for LULC 2012 (+/- 2 years);
+* ``nodata_12, Long(precision=9)``, unclassifiable area due to clouds, shadows, snow, haze or missing data;
+* ``maes_1_06, Long(precision=9)``, class code of MAES level 1 for LULC 2006 +/- 2 years;
+* ``maes_2_06, Long(precision=9)``, class code of MAES level 2 for LULC 2006 +/- 2 years;
+* ``maes_3_06, Long(precision=9)``, class code of MAES level 3 for LULC 2006 +/- 2 years;
+* ``maes_4_06, Long(precision=9)``, class code of MAES level 4 for LULC 2006 +/- 2 years;
+* ``comment_06, String(length=254)``, comment field for additional information for LULC 2006 (+/- 2 years);
+* ``nodata_06, Long(precision=9)``, unclassifiable area due to clouds, shadows, snow, haze or missing data;
+* ``changecode, String(length=11)``, change class code of MAES level 4 for LULC 2012 +/- 2 years & 2006 +/- 2 years;
+* ``area_ha, Double``, area in hectare;
+
+References:
+
+* N2K technical specifications (short version), November 2015, https://land.copernicus.eu/user-corner/technical-library/n2k-technical-specifications;
