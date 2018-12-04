@@ -1,0 +1,54 @@
+CRS specification
+=================
+
+Each layer in the delivery must have a coordinate reference system (CRS) assigned.
+The CRS definition must include a valid EPSG code.
+For geodatabase deliveries, the CRS definition and EPSG code must be specified in the feature dataset definition.
+For shapefile deliveries, the CRS definition must be in the ``.prj`` file and must contain an ``AUTHORITY`` clause with EPSG code.
+
+Shapefiles created in ArcGIS do not always have the EPSG authority in the ``.prj`` file.
+To add a valid EPSG code to the ``.prj`` file, use GDAL software (``gdal_translate`` or qgis).
+
+Product specific sets of allowed EPSG codes are described below.
+
+
+CORINE Land Cover
+-----------------
+
+.. code-block::
+
+  2056, 2056, 2100, 2154, 2154, 2157, 2169, 2180, 2462,
+  3006, 3035, 3059, 3067, 3108, 3109, 3301, 3346, 3763, 3765, 3812, 3844, 3908, 3909, 3912,
+  5014, 5015, 5016, 5316, 5325, 5514, 5514,
+  6204,
+  23033, 23700,
+  25829, 25830, 25831, 25832, 25832, 25833, 25833, 25834, 25834, 25834, 25835, 25836,
+  27700,
+  28992,
+  29903,
+  31287, 31466, 31467, 31468, 31469,
+  32620, 32620, 32622, 32628, 32632, 32633, 32634, 32634, 32636, 32738, 32740;
+
+
+Urban Atlas
+-----------
+
+.. code-block::
+
+  3035;
+
+
+Riparian zones
+--------------
+
+.. code-block::
+
+  3035;
+
+
+Natura 2000
+-----------
+
+.. code-block::
+
+  3035;
