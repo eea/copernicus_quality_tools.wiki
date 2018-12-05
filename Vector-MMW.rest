@@ -1,8 +1,8 @@
 Vector MMW
 ==========
 
-Presence of features violating MMW (minimum mapping width) requirements should not result in failed check status.
-Features with MMW infractions should be reported as warnings.
+All features not satisfying any requirements specified below are considered warning features.
+This way, as there is no error feature, the check always results in ``ok`` status.
 
 
 Corine land cover
@@ -12,7 +12,7 @@ all layers:
 
 * feature satisfying general requirements:
 
-  * feature with minimum width greater than 100 metres;
+  * feature with minimum width greater than 100 metres.
 
 Reference:
 
