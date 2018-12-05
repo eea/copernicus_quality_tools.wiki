@@ -1,78 +1,41 @@
 Vector completeness
 ===================
 
-Completeness check provides an indication of features absent from the dataset, as defined by the delivery unit area-of-interest (AOI).
-
-The delivery unit AOI in Urban atlas products is defined by the *boundary* layer which is a required part of each urban atlas delivery.
-
-The delivery unit AOI of Corine Land Cover, Natura 2000 and Riparian zones products is a set of polygons provided in the *boundary package*, see [[Boundaries]].
+There must be no area inside AOI not being covered by some of the layer features.
+Areas inside AOI not covered by any of the features are reported as error features created for the purpose.
 
 
 Corine Land Cover
 -----------------
 
-Reference delivery unit AOI is a reference country AOI multi-polygon enlarged by a 1 km buffer zone.
-The ``country`` attribute in each layer identifies a ``reference country AOI``.
-The reference country AOI multi-polygons are provided in the ``boundary_clc`` layer in the boundary package.
+AOI is defined by boundary package, see [[Boundaries]].
+For every delivery the AOI represents particular country enlarged by 1 km buffer zone.
+The ``country`` attribute indicates the AOI the feature is member of.
 
-initial and reference layer must conform to:
-
-* the difference between a *reference country AOI* and the union of all features having a matching country attribute results in an empty feature;
-
-* error features are:
-
-  * all polygon areas resulting from the difference between a *reference country AOI* and the union of all features having a matching country attribute;
-
-change layer:
-
-* completeness check is not applicable for the change layer.
+Completeness check is not applicable to the change layer.
 
 
 Urban Atlas
 -----------
 
-Reference functional urban area (FUA) AOI is a *boundary* layer which must be included as part of the urban atlas delivery.
+AOI is defined by the boundary layer which is inherent part of the delivery.
 
-revised, reference, combined layer must conform to:
-
-* the difference between the union of all *boundary layer features* and the union of all features in the checked layer results in an empty feature;
-
-* error features are:
-
-  * all polygon areas resulting from the difference between the union of all boundary layer features and the union of all features in the checked layer;
-
-change layer:
-
-* completeness check is not applicable for the change layer.
+Completeness check is not applicable to the change layer.
 
 
 Riparian zones
 --------------
 
-Reference delivery unit AOI is a set of *riparian zone AOI* boundary polygons.
-The ``du_id`` attribute in the delivery identifies membership of each polygon in the delivery to a specific riparian zone AOI. 
-The riparian zone AOI's are provided in the ``boundary_rpz`` layer in the boundary package.
-
-the layer must conform to:
-
-* the difference between a reference delivery unit AOI and the union of all features having a matching DU_ID attribute results in an empty feature;
-
-* error features are:
-
-  * all polygon areas resulting from the difference between a reference delivery unit AOI and the union of all features having a matching ``du_id`` attribute.
+AOI is defined by boundary package, see [[Boundaries]].
+For every delivery the AOI consists of riparian zones delimited by delivery unit.
+The delivery unit is an area defined by Riparian zones specification.
+The value of ``du_id`` attribute indicates the delivery unit the feature is covered by and thus the AOI the feature is member of.
 
 
 Natura 2000
 -----------
 
-Reference delivery unit AOI is a set of *buffered N2K site* boundary polygons.
-The ID attribute in the delivery identifies membership of each polygon in the delivery to a specific buffered N2K site. 
-The *buffered N2K sites* are provided in the boundary_n2k layer in the boundary package.
-
-the layer must conform to:
-
-* the difference between a reference buffered N2K site and the union of all features having a matching ID attribute results in an empty feature;
-
-* error features are:
-
-  * all polygon areas resulting from the difference between a reference buffered N2K site and the union of all features having a matching ID attribute.
+AOI is defined by boundary package, see [[Boundaries]].
+AOI represents the union of all Buffered Natura 2000 sites.
+The value of ``id`` attribute indicates the Natura 2000 site the feature is covered by.
+For every delivery there is a contract fixing the set of sites the delivery should supply.
