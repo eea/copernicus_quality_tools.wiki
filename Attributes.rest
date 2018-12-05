@@ -1,5 +1,5 @@
-Attribute specification
-=======================
+Attributes
+==========
 
 ``objectid`` and ``fid`` attributes reserves special treatment.
 These are internal attributes operated by the tools.
