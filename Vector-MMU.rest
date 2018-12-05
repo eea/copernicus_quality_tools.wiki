@@ -1,13 +1,10 @@
 Vector MMU
 ==========
 
-*Boundary* for the purpose of vector MMU requirements means virtual geometry which is created by applying postgis ST_Union() to all features of chosen layer.
-If the layer being checked represents status layer, then the chosen layer is the same layer.
+*Boundary* for the purpose of vector MMU requirements means virtual geometry which is created as union of all features of chosen status layer.
+If the layer being checked represents status layer, then the chosen status layer is the same layer.
 If the layer being checked represents change layer, then the chosen layer is specified by parameter denoting some status layer.
-Thus, boundary here has no relation to any already existing layer, eg. layer being part of the delivery.
-Such boundary definition applies to all products hereunder.
-
-E.g. in Corine land cover such boundary corresponds to the boundary of mapping area which loosely correlates to country's territory.
+Such boundary definition applies to all products below.
 
 
 Corine land cover
