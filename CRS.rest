@@ -1,5 +1,5 @@
-CRS specification
-=================
+CRS
+===
 
 Each layer in the delivery must have a coordinate reference system (CRS) assigned.
 The CRS definition must include a valid EPSG code.
