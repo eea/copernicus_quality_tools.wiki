@@ -1,0 +1,42 @@
+Raster MMU
+==========
+
+Raster MMU check identifies patches with area smaller than specified MMU.
+To determine if a raster cell belongs to a patch, 4-way connectivity is used (two raster cells touching only by cell corner are not considered as part of the same patch).
+Minimum mapping unit (MMU check) is only applicable for 20m grassland and 20m forest type raster products.
+
+
+HRL Grassland (20m) product
+---------------------------
+
+* raster cell satisfying general requirements:
+
+  * cell with the value ``0`` in patches with area greater or equal to 1 ha (patch of 25 cells);
+  * cell with the value ``1`` in patches with area greater or equal to 1 ha (patch of 25 cells);
+
+* raster cell satisfying exceptional requirements:
+
+  * cell with the value ``254`` (cloud or unclassified).
+
+Reference:
+
+* Copernicus Land Monitoring Service -- High Resolution Layer Grassland, Product Specifications, https://land.copernicus.eu/user-corner/technical-library/hrl-grassland-technical-document-prod-2015;
+
+
+HRL Forest type (20m) product
+-----------------------------
+
+* raster cell satisfying general requirements:
+
+  * cell with the value ``0`` in patches with area greater or equal to 0.52 ha (patch of 13 cells);
+  * cell belonging to a forest patch with area greater or equal to 0.52 ha (patch of 13 cells);
+
+* raster cell satisfying exceptional requirements:
+
+  * cell with the value ``254`` (cloud or unclassified).
+
+Forest patch is a patch composed of neigbouring cells having the values ``1`` or ``2``.
+
+Reference:
+
+* Copernicus Land Monitoring Service -- High Resolution Layer Forest, Product Specifications, https://land.copernicus.eu/user-corner/technical-library/hrl-forest;
