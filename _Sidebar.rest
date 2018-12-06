@@ -1,0 +1,22 @@
+* Checks
+
+  * [[Vector checks]]
+
+    * [[Attributes]]
+    * [[CRS]]
+    * [[Unique attributes]]
+    * [[Valid codes]]
+    * [[Non-probable changes]]
+    * [[Vector Completeness]]
+    * [[Vector MMU]]
+    * [[Vector MMW]]
+    * [[Overlapping polygons or gaps]]
+    * [[Neighbouring polygons]]
+    * [[Vector metadata]]
+
+  * [[Raster checks]]
+
+    * [[Raster values]]
+    * [[Raster MMU]]
+    * [[Raster metadata]]
+    * [[Raster colour table]]
