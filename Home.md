@@ -1,6 +1,5 @@
 # Copernicus QC Tool Documentation
 ## Using the QC Tool
-* [Sign-In](ui/sign-in)
 * [Upload a delivery](ui/upload)
 * [Start a quality control job](ui/start_check)
 * [Inspect quality control results](ui/results)
