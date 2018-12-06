@@ -22,3 +22,10 @@
 
 ## Administration
 * [For administrators - How to create or customize a definition](editing_product_definitions)
+
+## Checks
+* [[Vector checks]]
+* [[Raster checks]]
+* [[Boundaries]]
+* [[Terminology]]
+* [[Symbolic layer names]]
