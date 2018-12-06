@@ -1,5 +1,5 @@
-Colour table
-============
+Raster colour table
+===================
 
 Each raster delivery must have a colour table embedded in the GeoTiff file.
 In addition, there must be the same colour table present in the delivery in form of ``.clr`` and ``.clr.txt`` text files.
