@@ -101,7 +101,8 @@ See dedicated page [[Raster values]].
 r10. Completeness check
 -----------------------
 
-See dedicated page [[Raster completeness]].
+The AOI is defined by the boundary package, see [[Boundaries]].
+There must be no cell having the value set to ``NoData`` inside the AOI.
 
 
 r11. Minimum mapping unit
