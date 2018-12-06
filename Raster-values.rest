@@ -2,23 +2,16 @@ Raster values
 =============
 
 
-Raster values common to all products
-------------------------------------
-
-.. code-block::
-
-  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
-  * 255; outside area;
-
-
 High resolution forest type, 20-metre (fty_020m)
 ------------------------------------------------
 
 .. code-block::
 
-  * 0: all non-tree and non-forest areas;
-  * 1; broadleaved forest;
-  * 2; coniferous forest;
+  *   0: all non-tree and non-forest areas;
+  *   1; broadleaved forest;
+  *   2; coniferous forest;
+  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  * 255; NoData;
 
 
 High resolution forest type, 100-metre (fty_100m)
@@ -26,10 +19,12 @@ High resolution forest type, 100-metre (fty_100m)
 
 .. code-block::
 
-  * 0; all non-tree and non-forest areas;
-  * 1; broadleaved forest;
-  * 2; coniferous forest;
-  * 3; mixed forest;
+  *   0; all non-tree and non-forest areas;
+  *   1; broadleaved forest;
+  *   2; coniferous forest;
+  *   3; mixed forest;
+  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  * 255; NoData;
 
 
 Tree cover density, 20-metre and 100-metre (fty_020m and fty_100m)
@@ -39,6 +34,8 @@ Tree cover density, 20-metre and 100-metre (fty_020m and fty_100m)
 
   *     0; all non-tree and non-forest areas;
   * 1-100; tree cover density in percent (allowed codes are between 1 and 100);
+  *   254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *   255; NoData;
 
 
 Grassland, 20-metre and 100-metre (gra_020m and gra_100m)
@@ -46,8 +43,10 @@ Grassland, 20-metre and 100-metre (gra_020m and gra_100m)
 
 .. code-block::
 
-  * 0; all non-grass areas;
-  * 1; grassy and non-woody vegetation;
+  *   0; all non-grass areas;
+  *   1; grassy and non-woody vegetation;
+  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  * 255; NoData;
 
 
 Imperviousness degree, 20-metre and 100-metre (imd_020m and imd_100m)
@@ -57,6 +56,8 @@ Imperviousness degree, 20-metre and 100-metre (imd_020m and imd_100m)
 
   *     0; all non-impervious areas;
   * 1-100; imperviousness values;
+  *   254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *   255; NoData;
 
 
 Imperviousness change, 20-metre and 100-metre (imc_020m and imc_100m)
@@ -68,6 +69,8 @@ Imperviousness change, 20-metre and 100-metre (imc_020m and imc_100m)
   *     100; stable built-up;
   * 101-200; increase (101 = 1% increase, 200 = 100% increase);
   *     201; stable non built-up;
+  *     254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *     255; NoData;
 
 
 Water and wetness, 20-metre and 100-metre (waw_020m and waw_100m)
