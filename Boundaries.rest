@@ -81,8 +81,6 @@ where:
 * ``aoi_code`` is an unique identifier of the AOI and must be always set to ``eu``;
 * ``product`` is an identifier of the product without resolution suffix, allowed values are:
 
-  * ``fty`` for Forest,
-  * ``gra`` for Grassland,
   * ``waw`` for Water and Wetness,
   * ``default`` for other products;
 
