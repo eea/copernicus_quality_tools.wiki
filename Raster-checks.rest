@@ -129,4 +129,4 @@ Values in the GeoTiff colour table, ``.clr`` colour table and ``.clr.txt`` colou
 r14. Colors in the color table match product specification
 ----------------------------------------------------------
 
-See dedicted page [[Color table]].
+See dedicted page [[Raster colour table]].
