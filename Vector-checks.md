@@ -79,10 +79,6 @@ Reference:
   * chapter 6.1.13 MultiSurface.
 
 
-v9. (no description)
---------------------
-
-
 v10. Completeness
 -----------------
 
