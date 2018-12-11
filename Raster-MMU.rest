@@ -1,9 +1,10 @@
 Raster MMU
 ==========
 
-Raster MMU check identifies patches with area smaller than specified MMU.
+Raster minimum mapping unit (MMU) check identifies patches with area smaller than specified MMU.
 To determine if a raster cell belongs to a patch, 4-way connectivity is used (two raster cells touching only by cell corner are not considered as part of the same patch).
-Minimum mapping unit (MMU check) is only applicable for 20m grassland and 20m forest type raster products.
+Cells with value ``255`` (``NoData``) are excluded from the MMU check.
+The MMU check is only applicable for 20m grassland and 20m forest type raster products.
 
 
 HRL Grassland (20m) product
