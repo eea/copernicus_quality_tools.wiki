@@ -1,18 +1,7 @@
-Overlapping polygons or gaps
-============================
+Overlapping polygons
+====================
 
-All products must conform to the following rules.
-
-All layers must conform to:
-
-* there is no feature having any part of its interior common with any other feature (aka overlaps).
-
-In addition, all status layers must also conform to:
-
-* the union of all features results in multipart polygon with no interior ring (aka gaps).
-
-QC tool will not take tolerance into account during spatial relationship operations such as overlaps, gaps, touches.
-The aim is to make the deliveries portable across the tools without any hassle.
+There must be no feature having any part of its interior common with any other feature (aka overlaps).
 
 
 Corine land cover
