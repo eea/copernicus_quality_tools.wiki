@@ -1,6 +1,9 @@
 Vector checks
 =============
 
+QC tool does not take tolerance into account during spatial relationship operations such as overlaps, gaps, touches.
+The aim is to make the deliveries portable across the tools without any hassle.
+
 
 v1. Naming is in accord with specification
 ------------------------------------------
@@ -97,10 +100,10 @@ v12. Minimum mapping width
 See dedicated page [[Vector MMW]].
 
 
-v13. No overlapping polygons or gaps
-------------------------------------
+v13. No overlapping polygons
+----------------------------
 
-See dedicated page [[Overlapping polygons or gaps]].
+See dedicated page [[Overlapping polygons]].
 
 
 v14. No neighbouring polygons with the same code
