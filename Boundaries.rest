@@ -131,6 +131,7 @@ where:
   * ``uk_ni`` for Northern Ireland;
 
 When looking for the country AOI the ``countrycode`` in the name of the geodatabase is matched against the ``countrycode`` in the boundary file name. 
+The spatial reference system (SRS) of the boundary file must match the spatial reference system of the delivery.
 
 
 Boundary for vector products - Natura 2000 and Riparian zones
