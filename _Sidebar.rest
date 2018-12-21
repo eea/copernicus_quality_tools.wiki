@@ -11,7 +11,7 @@
     * [[Vector Completeness]]
     * [[Vector MMU]]
     * [[Vector MMW]]
-    * [[Overlapping polygons or gaps]]
+    * [[Overlapping polygons]]
     * [[Neighbouring polygons]]
     * [[Vector metadata]]
 
