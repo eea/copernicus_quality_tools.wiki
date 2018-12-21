@@ -29,11 +29,13 @@ The directory tree is organized by product and AOI.
               +-- mask_eu_waw_100m.tif
       +-- vector/
           +-- clc/
-              +-- boundary_clc.shp
-          +-- rpz/
-              +-- boundary_rpz.shp
-          +-- n2k/
-              +-- boundary_n2k.shp
+              +-- boundary_clc_al.shp
+              +-- boundary_clc_at.shp
+              +-- boundary_clc_bg.shp
+              .....
+              +-- boundary_clc_uk_ni.shp
+          +-- boundary_rpz.shp
+          +-- boundary_n2k.shp
 
 
 Boundary for vector products
