@@ -128,7 +128,7 @@ Natura 2000
 * feature satisfying exceptional requirements:
 
   * feature touching the boundary by a line and having area >= 0.1ha;
-  * feature participating in a _complex change_ if the total area of all the participating features is >= 0.5ha;
+  * feature participating in a *complex change* if the total area of all the participating features is >= 0.5ha;
   * linear feature (road, railway, river) having area >= 0.1ha;
   * urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25;
 
