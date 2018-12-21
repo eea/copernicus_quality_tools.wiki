@@ -1,6 +1,8 @@
 Raster values
 =============
-
+Only values specified in the validcodes list are allowed. Other values are reported as errors. 
+Pixels with value 255 are considered to be outside mapping area.
+It is not required that the raster has a 'NoDataValue' property set.
 
 High resolution forest type, 20-metre (fty_020m)
 ------------------------------------------------
