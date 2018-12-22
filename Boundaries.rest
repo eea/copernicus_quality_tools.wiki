@@ -19,10 +19,10 @@ The directory tree is organized by product and AOI.
 
   +-- boundaries/
       +-- raster/
-          +-- mask_eu_default_020m.tif
-          +-- mask_eu_default_100m.tif
-          +-- mask_eu_waw_020m.tif
-          +-- mask_eu_waw_100m.tif
+          +-- mask_default_020m_eu.tif
+          +-- mask_default_100m_eu.tif
+          +-- mask_waw_020m_eu.tif
+          +-- mask_waw_100m_eu.tif
       +-- vector/
           +-- boundary_rpz.shp
           +-- boundary_n2k.shp
@@ -40,17 +40,17 @@ The file must be supplied in GeoTiff format and must be named:
 
 .. code-block::
 
-  mask_<aoi_code>_<product>_<resolution>.tif
+  mask_<product>_<resolution>_<aoi_code>.tif
 
 where:
 
-* ``aoi_code`` is an unique identifier of the AOI and must be always set to ``eu``;
 * ``product`` is an identifier of the product without resolution suffix, allowed values are:
 
   * ``waw`` for Water and Wetness,
   * ``default`` for other products;
 
 * ``resolution`` is a resolution of the product; must be set to ``020m`` or ``100m``.
+* ``aoi_code`` is an unique identifier of the AOI and must be always set to ``eu``;
 
 The file must contain one only raster band, its spatial reference system must be ``EPSG:3035`` and the band must follow the rules:
 
