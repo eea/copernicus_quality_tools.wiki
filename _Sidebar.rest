@@ -2,7 +2,7 @@
 * Checks
 
   * [[Vector checks]]
-
+    * [[Naming conventions]]
     * [[Attributes]]
     * [[CRS]]
     * [[Unique attributes]]
