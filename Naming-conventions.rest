@@ -4,50 +4,83 @@ Naming conventions
 CORINE Land Cover
 -----------------
 
-The geodatabase must be named as: clc2012_<countrycode>.gdb
+The geodatabase must have specified structure with one feature dataset inside the geodatabase and three layers inside the feature dataset:
+
+.. code-block::
+
+  +-- clc2012_<countrycode>.gdb/
+      +-- <countrycode>/
+          +-- clc06_<countrycode>
+          +-- clc12_<countrycode>
+          +-- cha12_<countrycode>
+          
 where:
  * ``<countrycode>`` is an ISO country code specified in the [[Country Codes]] list. 
  * ``2012`` is the reference year.
-
-The geodatabase must contain a `feature dataset` with the same name as <countrycode>.
-
-Inside the feature dataset must be three layers:
-  * initial status layer named as: ``clc06_<countrycode>``
-  * final status layer named as: ``clc12_<countrycode>``
-  * change layer named as: ``cha12_<countrycode>``
-
-Database/feature dataset/feature classes names are not case sensitive.
+ * ``06`` is the last two digits of the initial year.
+ * ``12`` is the last two digits of the reference year year.
+ * ``clc2012_<countrycode>.gdb`` is the geodatabase name
+ * ``clc06_<countrycode>`` is the initial status layer name
+ * ``clc12_<countrycode>`` is the final status layer name
+ * ``cha12_<countrycode>`` is the change layer name
 
 Reference:
 
 * Corine land cover 2012, Final validation report, Issue 1.4, https://land.copernicus.eu/user-corner/technical-library/clc-2012-validation-report-1;
 
 
-Urban Atlas, geodatabase
-------------------------
+Urban Atlas, geodatabase, full product
+--------------------------------------
 
-* boundary layer:
+The geodatabase must have specified structure with one feature dataset inside the geodatabase and five layers inside the feature dataset:
 
-* revised layer:
+.. code-block::
 
-* reference layer:
+  +-- <FUAcode>_<FUAname>.gdb/
+      +-- <FUAcode>_<FUAname>/
+          +-- boundary2012_<FUAcode>_<FUAname>
+          +-- <FUAcode>_<FUAname>_ua2012
+          +-- <FUAcode>_<FUAname>_ua2006_revised
+          +-- <FUAcode>_<FUAname>_ua2006_2012
+          +-- <FUAcode>_<FUAname>_change_2006_2012
 
-* combined layer:
+where:
+  * ``<FUAcode>`` is the code of the functional urban area,
+  * ``<FUAname>`` is the name of the functional urban area,
+  * ``boundary2012_<FUAcode>_<FUAname>`` is the ``boundary layer``,
+  * ``<FUAcode>_<FUAname>_ua2012`` is the ``reference layer``,
+  * ``<FUAcode>_<FUAname>_ua2006_revised`` is the ``revised layer``,
+  * ``<FUAcode>_<FUAname>_ua2006_2012`` is the ``combined layer``,
+  * ``<FUAcode>_<FUAname>_change_2006_2012`` is the ``change layer``
 
-* change layer:
 
-Reference:
+Urban Atlas, shapefiles, full product
+-------------------------------------
+
+The delivery must contain five shapefile layers with specified names 
+
+where:
+  * ``boundary2012_<FUAcode>_<FUAname>.shp`` is the ``boundary layer``,
+  * ``<FUAcode>_<FUAname>_ua2012.shp`` is the ``reference layer``,
+  * ``<FUAcode>_<FUAname>_ua2006_revised.shp`` is the ``revised layer``,
+  * ``<FUAcode>_<FUAname>_ua2006_2012.shp`` is the ``combined layer``,
+  * ``<FUAcode>_<FUAname>_change_2006_2012.shp`` is the ``change layer``
+
+Reference for urban atlas:
 
 * Mapping guide v4.7 for a European Urban Atlas, https://land.copernicus.eu/user-corner/technical-library/urban-atlas-2012-mapping-guide-new;
-
-
-Urban Atlas, shapefiles
------------------------
-
 
 Riparian zones
 --------------
 
+The delivery must contain a shapefile layer named as: 
+
+``rpz_<DELIVERY UNIT ID>_lclu_<VERSION>.shp``
+
+where: 
+  * ``<DELIVERY UNIT ID>`` is the unique delivery unit identifier consisting of area code and delivery part (A for full delivery, B to Z for partial deliveries), for example ``du032a``.
+  * ``<VERSION>`` is a 3-letter version identifier, for example ``v01``, ``v02``, ``v03``
+ 
 References:
 
 * RZ product specifications (short version), September 2015, https://github.com/eea/copernicus_quality_tools/blob/dev/documentation/RZ_Product_Specifications.pdf;
@@ -55,6 +88,14 @@ References:
 
 Natura 2000
 -----------
+
+The delivery must contain a shapefile layer named as:
+
+``n2k_<DELIVERY UNIT ID>_lclu_<VERSION>_<DATE>.shp``
+
+where: 
+  * ``<DELIVERY UNIT ID>`` is the unique delivery unit identifier, for example ``du001a``.
+  * ``<VERSION>`` is a 3-letter version identifier, for example ``v1``, ``v2``, ``v3``.
 
 References:
 
