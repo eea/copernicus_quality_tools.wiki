@@ -57,6 +57,7 @@ Riparian zones
 
 Riparian zones use sets of LULC codes based on the *MAES* nomenclature: MAES1, MAES2, MAES3, MAES4.
 See https://biodiversity.europa.eu/maes.
+Reference: CS-3/17 Final nomenclature guideline, https://land.copernicus.eu/user-corner/technical-library/RZ_CS3_17_Nomenclature_Guideline_I30.pdf
 
 Set of valid code for attribute ``maes_1*``:
 
