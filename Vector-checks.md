@@ -20,6 +20,8 @@ If the delivery is supplied in the shapefile format, there may be multiple shape
 Each shapefile corresponds to one layer.
 The shapefiles may be located anywhere in the directory hierarchy, eg. all examples are valid: ``dk001l2_kobenhavn_ua2012.shp``, ``dk001l2_kobenhavn/dk001l2_kobenhavn_ua2012.shp``, ``shapefiles/dk001l2_kobenhavn/dk001l2_kobenhavn_ua2012.shp``.
 
+See also dedicated page [[Naming conventions]].
+
 
 v2. File format is correct
 --------------------------
