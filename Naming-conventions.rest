@@ -1,0 +1,61 @@
+Naming conventions
+==================
+
+CORINE Land Cover
+-----------------
+
+The geodatabase must be named as: clc2012_<countrycode>.gdb
+where:
+ * ``<countrycode>`` is an ISO country code specified in the [[Country Codes]] list. 
+ * ``2012`` is the reference year.
+
+The geodatabase must contain a `feature dataset` with the same name as <countrycode>.
+
+Inside the feature dataset must be three layers:
+  * initial status layer named as: ``clc06_<countrycode>``
+  * final status layer named as: ``clc12_<countrycode>``
+  * change layer named as: ``cha12_<countrycode>``
+
+Database/feature dataset/feature classes names are not case sensitive.
+
+Reference:
+
+* Corine land cover 2012, Final validation report, Issue 1.4, https://land.copernicus.eu/user-corner/technical-library/clc-2012-validation-report-1;
+
+
+Urban Atlas, geodatabase
+------------------------
+
+* boundary layer:
+
+* revised layer:
+
+* reference layer:
+
+* combined layer:
+
+* change layer:
+
+Reference:
+
+* Mapping guide v4.7 for a European Urban Atlas, https://land.copernicus.eu/user-corner/technical-library/urban-atlas-2012-mapping-guide-new;
+
+
+Urban Atlas, shapefiles
+-----------------------
+
+
+Riparian zones
+--------------
+
+References:
+
+* RZ product specifications (short version), September 2015, https://github.com/eea/copernicus_quality_tools/blob/dev/documentation/RZ_Product_Specifications.pdf;
+
+
+Natura 2000
+-----------
+
+References:
+
+* N2K technical specifications (short version), November 2015, https://land.copernicus.eu/user-corner/technical-library/n2k-technical-specifications;
