@@ -1,7 +1,7 @@
 Country Codes
 =============
 
-The following list of ISO country codes is used in the naming convention of CLC deliveries and CLC boundary files:
+The following list of ISO codes of countries or autonomous regions is used in the naming convention of CLC deliveries and CLC boundary files:
 
   * ``al`` for Albania;
   * ``at`` for Austria;
