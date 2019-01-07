@@ -76,59 +76,7 @@ The files must be supplied in polygon shapefile format and must be named:
 
 where:
 
-* ``countrycode`` is the ISO 3166-1 code of a country or autonomous area and must have one of the following values:
-
-  * ``al`` for Albania;
-  * ``at`` for Austria;
-  * ``ba`` for Bosnia and Herzegovina;
-  * ``be`` for Belgium;
-  * ``bg`` for Bulgaria;
-  * ``ch`` for Switzerland;
-  * ``cy`` for Cyprus;
-  * ``cz`` for Czechia;
-  * ``de`` for Germany;
-  * ``dk`` for Denmark;
-  * ``ee`` for Estonia;
-  * ``es`` for Spain;
-  * ``es_cn`` for Canary Islands;
-  * ``fi`` for Finland;
-  * ``fr`` for France;
-  * ``fr_glp`` for Guadeloupe;
-  * ``fr_guf`` for French Guiana;
-  * ``fr_mtq`` for Martinique;
-  * ``fr_myt`` for Mayotte;
-  * ``fr_reu`` for Réunion;
-  * ``gr`` for Greece;
-  * ``hr`` for Croatia;
-  * ``hu`` for Hungary;
-  * ``ie`` for Ireland;
-  * ``is`` for Iceland;
-  * ``it`` for Italy;
-  * ``xk`` for Kosovo;
-  * ``li`` for Liechtenstein;
-  * ``lt`` for Lithuania;
-  * ``lu`` for Luxembourg
-  * ``lv`` for Latvia;
-  * ``me`` for Montenegro;
-  * ``mk`` for FYR Macedonia;
-  * ``mt`` for Malta;
-  * ``nl`` for Netherlands;
-  * ``no`` for Norway;
-  * ``pl`` for Poland;
-  * ``pt`` for Portugal;
-  * ``pt_raa`` for Azores;
-  * ``pt_raa_ceg`` for Azores, central and eastern group;
-  * ``pt_raa_weg`` for Azores, western group;
-  * ``pt_ram`` for Madeira;
-  * ``ro`` for Romania;
-  * ``se`` for Sweden;
-  * ``si`` for Slovenia;
-  * ``sk`` for Slovakia;
-  * ``tr`` for Turkey;
-  * ``uk`` for United Kingdom of Great Britain and Northern Ireland;
-  * ``uk_je`` for Jersey;
-  * ``uk_ge`` for Guernsey;
-  * ``uk_ni`` for Northern Ireland;
+* ``countrycode`` is the ISO 3166-1 code of a country or autonomous area and must have one of the values specified in the [[Country Codes]] list.
 
 When looking for the country AOI the ``countrycode`` in the name of the geodatabase is matched against the ``countrycode`` in the boundary file name. 
 The spatial reference system (SRS) of the boundary file must match the spatial reference system of the delivery.
