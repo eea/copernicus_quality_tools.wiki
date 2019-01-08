@@ -53,9 +53,26 @@ where:
   * ``<FUAcode>_<FUAname>_ua2006_2012`` is the ``combined layer``,
   * ``<FUAcode>_<FUAname>_change_2006_2012`` is the ``change layer``
 
+Urban Atlas, geodatabase, without revised layer
+-----------------------------------------------
 
-Urban Atlas, shapefiles, full product
--------------------------------------
+The geodatabase must have specified structure with one feature dataset inside the geodatabase and two layers inside the feature dataset:
+
+.. code-block::
+
+  +-- <FUAcode>_<FUAname>.gdb/
+      +-- <FUAcode>_<FUAname>/
+          +-- boundary2012_<FUAcode>_<FUAname>
+          +-- <FUAcode>_<FUAname>_ua2012
+          
+where:
+  * ``<FUAcode>`` is the code of the functional urban area,
+  * ``<FUAname>`` is the name of the functional urban area,
+  * ``boundary2012_<FUAcode>_<FUAname>`` is the ``boundary layer``,
+  * ``<FUAcode>_<FUAname>_ua2012`` is the ``reference layer``,
+
+Urban Atlas, shapefile, full product
+------------------------------------
 
 The delivery must contain five shapefile layers with specified names 
 
@@ -65,6 +82,15 @@ where:
   * ``<FUAcode>_<FUAname>_ua2006_revised.shp`` is the ``revised layer``,
   * ``<FUAcode>_<FUAname>_ua2006_2012.shp`` is the ``combined layer``,
   * ``<FUAcode>_<FUAname>_change_2006_2012.shp`` is the ``change layer``
+
+Urban Atlas, shapefile, without revised layer
+---------------------------------------------
+
+The delivery must contain two shapefile layers with specified names 
+
+where:
+  * ``boundary2012_<FUAcode>_<FUAname>.shp`` is the ``boundary layer``,
+  * ``<FUAcode>_<FUAname>_ua2012.shp`` is the ``reference layer``,
 
 Reference for urban atlas:
 
@@ -78,8 +104,8 @@ The delivery must contain a shapefile layer named as:
 ``rpz_<DELIVERY UNIT ID>_lclu_<VERSION>.shp``
 
 where: 
-  * ``<DELIVERY UNIT ID>`` is the unique delivery unit identifier consisting of area code and delivery part (A for full delivery, B to Z for partial deliveries), for example ``du032a``.
-  * ``<VERSION>`` is a 3-letter version identifier, for example ``v01``, ``v02``, ``v03``
+  * ``<DELIVERY UNIT ID>`` is the unique delivery unit identifier consisting of ``du``, area code and delivery part (``a`` for full delivery, ``b`` to ``z`` for partial deliveries), for example ``du032a``.
+  * ``<VERSION>`` is a 2-letter or 3-letter version identifier, for example ``v1``, ``v2``, ``v11``, ``v12``
  
 References:
 
