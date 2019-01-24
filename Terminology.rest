@@ -58,3 +58,11 @@ Check creates separate *attachments* for:
 * exception features;
 * warning features;
 * error features.
+
+*Boundary* is the delineation of particular AOI.
+
+*Boundary unit* is a collection of all the features demarcating the area of particular AOI.
+
+*Marginal feature* is a feature having one edge at least not sharing with any other feature.
+
+*Margin* is a collection of marginal features.
