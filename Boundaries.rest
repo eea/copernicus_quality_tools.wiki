@@ -33,6 +33,7 @@ The directory tree is organized by product and AOI.
               .....
               +-- boundary_clc_uk_ni.shp
 
+
 Boundary for raster products
 ----------------------------
 
@@ -66,46 +67,43 @@ The file must contain one only raster band, its spatial reference system must be
 Boundaries for vector products - CLC
 ------------------------------------
 
-The Corine Land Cover (CLC) AOI boundaries must be located in the vector/clc subdirectory of the boundary package.
-
-The files must be supplied in polygon shapefile format and must be named:
+The Corine Land Cover (CLC) AOI boundaries are located in the ``vector/clc`` subdirectory of the boundary package.
+Every AOI has associated one shapefile containing single polygon geometries covering the whole AOI.
+The shapefile must be named:
 
 .. code-block::
 
   boundary_clc_<countrycode>.shp
 
-where:
-
-* ``countrycode`` is the ISO 3166-1 code of a country or autonomous area and must have one of the values specified in the [[Country Codes]] list.
+where ``countrycode`` is the ISO 3166-1 code of a country or autonomous area and must have one of the values specified in the [[Country Codes]] list.
 
 When looking for the country AOI the ``countrycode`` in the name of the geodatabase is matched against the ``countrycode`` in the boundary file name. 
-The spatial reference system (SRS) of the boundary file must match the spatial reference system of the delivery.
+The spatial reference system (SRS) of the shapefile must match the spatial reference system of the delivery.
 
 
 Boundary for vector products - Natura 2000 and Riparian zones
 -------------------------------------------------------------
 
-The file must be supplied in shapefile format and must be named:
+Every such product has associated one shapefile containing single polygon geometries covering all the AOIs.
+The file must be named:
 
 .. code-block::
 
   boundary_<product>.shp
 
-where:
+where ``product`` is an identifier of the product:
 
-* ``product`` is an identifier of the product, allowed values are:
+* ``rpz`` for Riparian zones;
+* ``n2k`` for Natura 2000.
 
-  * ``rpz`` for Riparian zones;
-  * ``n2k`` for Natura 2000.
+A collection of all the features demarcating the area of particular AOI forms one *boundary unit*.
+What AOI the feature is part of is determined by the value of the dedicated attribute:
 
-The file must containing polygon features.
+* Riparian zones: ``du_id`` denoting delivery unit;
+* Natura 2000: ``id`` denoting Natura 2000 site.
 
-The file must have an attribute which uniquely identifies a delivery unit.
-When looking for the boundary the value of particular attribute in the delivery is matched against the value of the attribute in the boundary file.
-The particular attribute differ by product:
+As one delivery may elaborate more than one AOI, the datasource contains the same dedicated attribute which enables to identify the AOI particular feature is member of.
 
-* ``rpz``: ``du_id``;
-* ``n2k``: ``id``.
 
 Boundary for urban atlas
 ------------------------
