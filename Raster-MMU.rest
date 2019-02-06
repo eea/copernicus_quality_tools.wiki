@@ -12,12 +12,15 @@ HRL Grassland (20m) product
 
 * raster cell satisfying general requirements:
 
+  * cell with the value ``255`` (outside AoI)
   * cell with the value ``0`` in patches with area greater or equal to 1 ha (patch of 25 cells);
   * cell with the value ``1`` in patches with area greater or equal to 1 ha (patch of 25 cells);
 
 * raster cell satisfying exceptional requirements:
 
   * cell with the value ``254`` (cloud or unclassified).
+  * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area).
+
 
 Reference:
 
@@ -29,12 +32,14 @@ HRL Forest type (20m) product
 
 * raster cell satisfying general requirements:
 
+  * cell with the value ``255`` (outside AoI);
   * cell with the value ``0`` in patches with area greater or equal to 0.52 ha (patch of 13 cells);
   * cell belonging to a forest patch with area greater or equal to 0.52 ha (patch of 13 cells);
 
 * raster cell satisfying exceptional requirements:
 
   * cell with the value ``254`` (cloud or unclassified).
+  * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area).
 
 Forest patch is a patch composed of neigbouring cells having the values ``1`` or ``2``.
 
