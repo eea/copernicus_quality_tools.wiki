@@ -96,15 +96,17 @@ Reference:
 Riparian zones
 --------------
 
+Boundary is created by unioning all features except ones being completely covered by an Urban Atlas Core Region.
+
 * feature satisfying general requirements:
 
   * feature having area >= 0.5ha;
+  * feature which is completely covered by an Urban Atlas Core Region;
 
 * feature satisfying exceptional requirements:
 
   * feature touching the boundary by a line and having area >= 0.2ha;
   * linear features (roads, railways, rivers) having area >= 0.1ha;
-  * feature which is completely covered by an Urban Atlas Core Region and having area >= 0.25ha;
 
 Notes:
 
