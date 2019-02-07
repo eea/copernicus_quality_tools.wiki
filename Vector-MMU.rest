@@ -106,11 +106,19 @@ Boundary is created by unioning all features except ones being completely covere
 * feature satisfying exceptional requirements:
 
   * feature touching the boundary by a line and having area >= 0.2ha;
-  * linear features (roads, railways, rivers) having area >= 0.1ha;
+  * urban feature having area > 0.25ha;
+  * linear feature (roads, railways, rivers) having area >= 0.1ha;
+  * feature with specific value in the ``COMMENT`` attribute;
 
 Notes:
 
-* linear feature has code ``1.2.1.1`` or ``1.2.1.2`` or ``9.1.1.x``;
+* urban feature has one of the MAES-4 codes ``[1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400]``;
+* linear feature has one of the MAES-4 codes ``[1210, 1220, 6220, 9110, 9120]``;
+* specific value in the ``COMMENT`` attribute is one of:
+
+  * ``Area size exception (inside RZ_AoI / outside UA Core Region)``;
+  * ``Area size exception (at RZ_AoI / UA Core Region)``;
+
 * non-null value of the attribute ``UA`` declares that the feature is completely covered by an Urban Atlas Core Region.
 
 Reference:
