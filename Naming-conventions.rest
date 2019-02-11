@@ -104,12 +104,14 @@ The delivery must contain a shapefile layer named as:
 ``rpz_<DELIVERY UNIT ID>_lclu2012_<VERSION>.shp``
 
 where: 
-  * ``<DELIVERY UNIT ID>`` is the unique delivery unit identifier consisting of ``du``, area code and delivery part (``a`` for full delivery, ``b`` to ``z`` for partial deliveries), for example ``du032a``.
+  * ``2012`` is the reference year.
+  * ``<DELIVERY UNIT ID>`` is the unique delivery unit identifier consisting of ``du``, three-digit area code, and delivery part (``a`` for full delivery, ``b`` to ``z`` for partial deliveries), for example ``du032a``.
   * ``<VERSION>`` is a 2-letter or 3-letter version identifier, for example ``v1``, ``v2``, ``v11``, ``v12``
  
 References:
 
 * RZ product specifications (short version), September 2015, https://github.com/eea/copernicus_quality_tools/blob/dev/documentation/RZ_Product_Specifications.pdf;
+* NOTE: file naming convention has changed for new deliveries.
 
 
 Natura 2000
