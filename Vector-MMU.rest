@@ -117,7 +117,7 @@ Notes:
 * specific value in the ``COMMENT`` attribute is one of:
 
   * ``Area size exception (inside RZ_AoI / outside UA Core Region)``;
-  * ``Area size exception (at RZ_AoI / UA Core Region)``;
+  * ``Area size exception (at RZ_AoI / UA Core Region boundary)``;
 
 * non-null value of the attribute ``UA`` declares that the feature is completely covered by an Urban Atlas Core Region.
 
