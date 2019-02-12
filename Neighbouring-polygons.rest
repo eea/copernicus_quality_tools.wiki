@@ -48,13 +48,28 @@ change layer:
 Riparian zones
 --------------
 
+Features being completely covered by Urban Atlas Core Region are completely removed from the check.
+
 * feature satisfying general requirements:
 
-  * every two neighbouring features have distinct class;
-  * feature of the class ``1.2.2.x``;
+  * feature has no neighbouring feature of the same class recorded in attribute ``maes_4``;
+
+* feature satisfying exception requirements:
+
+  * feature having value in the ``comment`` attribute one of:
+
+    * ``Braided river``;
+    * ``Different water levels``;
+    * ``Flooded area``;
+
+Notes:
+
+* non-null value of the attribute ``ua`` declares that the feature is completely covered by an Urban Atlas Core Region.
 
 
 Natura 2000
 -----------
 
-Same as Riparian zones.
+* feature satisfying general requirements:
+
+  * feature has no neighbouring feature of the same classes recorded in attributes ``maes_4_06`` and ``maes_4_12``;
