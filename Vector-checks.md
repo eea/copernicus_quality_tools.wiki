@@ -70,7 +70,7 @@ See dedicated page [[Non-probable changes]].
 v8. No multipart polygons
 -------------------------
 
-All layers in all vector products:
+All layers in all vector products except Urban Atlas boundary layer:
 
 * feature satisfying general requirements:
 
@@ -83,6 +83,14 @@ Reference:
   * chapter 6.1.11 Polygon,
   * chapter 6.1.13 MultiSurface.
 
+v9. Geometries are valid
+-------------------------
+
+* feature satisfying general requirements:
+
+  * Feature with valid geometries as defined by Open Geospatial Consortium's OpenGIS specification. See https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity
+
+* For each feature with invalid geometry, the invalid geometry reason (i.e. self-intersection) and invalid geometry location can be found in the attachment error table.
 
 v10. Completeness
 -----------------
