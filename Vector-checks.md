@@ -5,11 +5,18 @@ QC tool does not take tolerance into account during spatial relationship operati
 The aim is to make the deliveries portable across the tools without any hassle.
 
 
-v1. Naming is in accord with specification
-------------------------------------------
+vector.naming. Naming is in accord with specification
+-----------------------------------------------------
 
 The check can not be skipped.
 The result values of the check are: ok, aborted.
+
+Currently there are specialized naming check modules for various vector products: 
+* vector.naming_clc
+* vector.naming_n2k
+* vector.naming_rpz
+* vector.naming_ua_gdb
+* vector.naming_ua_shp
 
 The delivery must contain all prescribed layers, see dedicated page [[Symbolic layer names]].
 
@@ -23,8 +30,8 @@ The shapefiles may be located anywhere in the directory hierarchy, eg. all examp
 See also dedicated page [[Naming conventions]].
 
 
-v2. File format is correct
---------------------------
+vector.format. File format is correct
+-------------------------------------
 
 The check can not be skipped.
 The result values of the check are: ok, aborted.
@@ -37,38 +44,38 @@ The allowed format for products:
 * Natura 2000: shapefiles;
 
 
-v3. Attribute table contains prescribed attributes
+vector.attribute. Attribute table contains prescribed attributes
 --------------------------------------------------
 
 See dedicated page [[Attributes]].
 
 
-v4. CRS of layer expressed as EPSG code match reference EPSG code
+vector.epsg. CRS of layer expressed as EPSG code match reference EPSG code
 -----------------------------------------------------------------
 
 See dedicated page [[CRS]].
 
 
-v5. Unique attribute check
+vector.unique. Unique attribute check
 ---------------------------
 
 See dedicated page [[Unique attributes]].
 
 
-v6. Valid codes
+vector.enum. Valid codes
 ---------------
 
 See dedicated page [[Valid codes]].
 
 
-v7. Non-probable changes
+vector.non_probable_changes. Non-probable changes
 ------------------------
 
 See dedicated page [[Non-probable changes]].
 
 
-v8. No multipart polygons
--------------------------
+vector.singlepart. No multipart polygons
+----------------------------------------
 
 All layers in all vector products except Urban Atlas boundary layer:
 
@@ -83,8 +90,8 @@ Reference:
   * chapter 6.1.11 Polygon,
   * chapter 6.1.13 MultiSurface.
 
-v9. Geometries are valid
--------------------------
+vector.geometry. Geometries are valid
+-------------------------------------
 
 * feature satisfying general requirements:
 
@@ -92,37 +99,37 @@ v9. Geometries are valid
 
 * For each feature with invalid geometry, the invalid geometry reason (i.e. self-intersection) and invalid geometry location can be found in the attachment error table.
 
-v10. Completeness
------------------
+vector.gap. Completeness
+------------------------
 
 See dedicated page [[Vector completeness]].
 
 
-v11. Minimum mapping unit
--------------------------
+vector.mmu. Minimum mapping unit
+--------------------------------
 
 See dedicated page [[Vector MMU]].
 
 
-v12. Minimum mapping width
---------------------------
+vector.mmw. Minimum mapping width
+---------------------------------
 
 See dedicated page [[Vector MMW]].
 
 
-v13. No overlapping polygons
-----------------------------
+vector.overlap. No overlapping polygons
+---------------------------------------
 
 See dedicated page [[Overlapping polygons]].
 
 
-v14. No neighbouring polygons with the same code
-------------------------------------------------
+vector.neighbour. No neighbouring polygons with the same code
+-------------------------------------------------------------
 
 See dedicated page [[Neighbouring polygons]].
 
 
-v15. Metadata
--------------
+vector.inspire. Metadata
+------------------------
 
 See dedicated page [[Vector metadata]].
