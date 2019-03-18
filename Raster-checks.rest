@@ -2,7 +2,7 @@ Raster checks
 =============
 
 
-r1. File format is correct
+raster.format: Delivery content uses specific file format
 --------------------------
 
 The check can not be skipped.
@@ -21,7 +21,7 @@ One delivery can contain only one .tif file.
 The .tif file must be a GeoTiff raster with a single band.
 
 
-r2. File names match file naming conventions
+raster.naming: File names match file naming conventions
 --------------------------------------------
 The check can not be skipped.
 The result values of the check are: ``ok``, ``aborted``.
@@ -42,7 +42,7 @@ where:
 * ``version`` is product specific version identifier.
 
 
-r3. Attribute table contains prescribed attributes
+raster.attribute: Attribute table is composed of prescribed attributes
 --------------------------------------------------
 
 Each HRL raster delivery must have a ``.tif.vat.dbf`` file with a raster attribute table.
@@ -56,15 +56,15 @@ The attribute table must always have the following attributes:
 * ``area_perc``, the area in square kilometres covered by cells with the code, expressed as percent of total mapped area.
 * ``class_name``, a text description of the land use / landcover class corresponding to the code.
 
-r4. CRS of file expressed as EPSG code match reference EPSG code
-----------------------------------------------------------------
+raster.epsg: Raster uses specific EPSG code
+-------------------------------------------
 
 The EPSG authority must be part of the GeoTiff file's spatial reference system information.
 The only accepted EPSG code is ``EPSG:3035`` (ETRS89 ETRS-LAEA equal-area projection).
 The EPSG code must be explicitly included in the CRS definition.
 
 
-r5. Raster cell size is in accord with specification
+raster.pixel_size: Pixel has specific size
 ----------------------------------------------------
 
 All cells in the raster product must have the same cell size.
@@ -83,53 +83,53 @@ Required cell size is defined by product specifications:
 
   * required raster cell size is 10 x 10 metres.
 
-r6. Raster origin check
+raster.origin: Bounding box upper left corner is positioned on grid
 ------------------------
 
 * Upper-left X, Y coordinates of the raster must be divisible by raster cell size with no remainder;
 * Upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder.
 
 
-r7. Raster has specified data type
+raster.bit_depth: Raster datatype is of specific bit depth
 ----------------------------------
 
 The GeoTiff file in the raster delivery must conform to required data type.
 The required data type for all products is ``Byte`` (values from 0 to 255).
 
 
-r8. Compression type check
+raster.compress: Raster uses specific compression formats.
 --------------------------
 
 A raster delivery must have a compression type specified. 
 The compression type of the GeoTiff file must be LZW.
 
 
-r9. Pixel values check
+raster.value: Pixels have specific values
 ----------------------
 
 See dedicated page [[Raster values]].
 
 
-r10. Completeness check
+raster.gap: There is no gap in the AOI
 -----------------------
 
 The AOI is defined by the boundary package, see [[Boundaries]].
 There must be no cell having the value set to ``NoData`` inside the AOI.
 
 
-r11. Minimum mapping unit
+raster.mmu: Minimum mapping unit
 -------------------------
 
 See dedicated page [[Raster MMU]].
 
 
-r12. Metadata check
+raster.inspire: Metadata are in accord with INSPIRE specification
 -------------------
 
 See dedicated page [[Raster metadata]].
 
 
-r13. Raster colour table check
+raster.color: Color table is in accord with specification.
 ------------------------------
 
 Each raster delivery GeoTiff file must have a colour table.
