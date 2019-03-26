@@ -20,7 +20,7 @@
 
 5. Inspecting quality control results:
   * For each uploaded and checked ZIP file, the QC status is shown:
-    * OK: all checks passed
+    * passed: all checks passed, delivery can be submitted to EEA.
     * partial: some checks were skipped
     * failed: some checks are not OK (e.g. there are missing attributes or incorrect geometries)
   * Clicking on the _QC status_ link shows the detailed QC results.
