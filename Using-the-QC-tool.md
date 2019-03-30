@@ -46,5 +46,5 @@
 8. **Known Issues**:
   * Overall status shows "system error": This may occur in vector.overlap check if the delivery has invalid or multipart geometries. Please inspect the results of vector.geometries and vector.singlepart.
   * No progress on file upload: This might occur in case of server restart doing upload. Please refresh the page and try again.
-  * Error message File `... zip` already exists: Double-check in the deliveries table. If there is a delivery ZIP file with the same name, delete the old ZIP file before uploading the new one.
+  * Error message `A file named ..... zip already exists.`: Double-check in the deliveries table. If there is a delivery ZIP file with the same name, delete the old ZIP file before uploading the new one.
   * Result page shows "not found": The job log was deleted by the administrator or the product definition has changed.
