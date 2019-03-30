@@ -2,6 +2,7 @@
 
 ## User guide
 * [[Using the QC tool]]
+* [[Administration]]
 
 ## Checks
 * [[Vector checks]]
