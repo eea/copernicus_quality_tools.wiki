@@ -1,6 +1,6 @@
 # QC Tool User Guide
 
-1. Go to website http://qc-tool-demo.tk
+1. Go to website where QC tool is installed (demo is available at http://qc-tool-demo.tk)
 
 2. Sign-in with your username and password (for testing, the Username is guest and Password is guest).
 
