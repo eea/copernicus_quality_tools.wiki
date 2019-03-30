@@ -43,7 +43,7 @@
 7. **Job history log**:
   * The result page has a link to "job history" with a table of QC jobs run on deliveries with the same file name. Each entry in the job history page shows the overall result and a list of any checks that were skipped.
 
-8. **Known Issues**:
+8. **Troubleshooting / Known Issues**:
   * Overall status shows "system error": This may occur in vector.overlap check if the delivery has invalid or multipart geometries. Please inspect the results of vector.geometries and vector.singlepart.
   * No progress on file upload: This might occur in case of server restart doing upload. Please refresh the page and try again.
   * Error message `A file named ..... zip already exists.`: Double-check in the deliveries table. If there is a delivery ZIP file with the same name, delete the old ZIP file before uploading the new one.
