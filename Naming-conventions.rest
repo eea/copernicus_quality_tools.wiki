@@ -24,6 +24,16 @@ where:
  * ``clc12_<countrycode>`` is the final status layer name
  * ``cha12_<countrycode>`` is the change layer name
 
+example (Turkey):
+
+.. code-block::
+
+  +-- clc2018_TR.gdb/
+      +-- TR/
+          +-- clc12_TR
+          +-- clc18_TR
+          +-- cha12_TR
+
 Reference:
 
 * Corine land cover 2012, Final validation report, Issue 1.4, https://land.copernicus.eu/user-corner/technical-library/clc-2012-validation-report-1;
