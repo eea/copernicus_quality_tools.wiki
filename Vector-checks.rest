@@ -128,6 +128,12 @@ vector.neighbour: No neighbouring polygons with the same code
 See dedicated page [[Neighbouring polygons]].
 
 
+vector.change: Features have distinct code in initial and final year
+--------------------------------------------------------------------
+
+See dedicated page [[Change codes]].
+
+
 vector.inspire: Metadata
 ------------------------
 
