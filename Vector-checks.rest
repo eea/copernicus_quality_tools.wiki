@@ -10,23 +10,7 @@ vector.naming: Naming is in accord with specification
 The check can not be skipped.
 The result values of the check are: ok, aborted.
 
-Currently there are specialized naming check modules for various vector products: 
-* vector.naming_clc
-* vector.naming_n2k
-* vector.naming_rpz
-* vector.naming_ua_gdb
-* vector.naming_ua_shp
-
-The delivery must contain all prescribed layers, see dedicated page [[Symbolic layer names]].
-
-If the delivery is supplied in the geodatabase format, there should be one only geodatabase in the zip file.
-The directory of the geodatabase may be located anywhere in the directory hierarchy, eg. all examples are valid: ``clc2012_mt.gdb``, ``mt/clc2012_mt.gdb``, ``2012/mt/clc2012_nt.gdb``.
-
-If the delivery is supplied in the shapefile format, there may be multiple shapefiles in the zip file.
-Each shapefile corresponds to one layer.
-The shapefiles may be located anywhere in the directory hierarchy, eg. all examples are valid: ``dk001l2_kobenhavn_ua2012.shp``, ``dk001l2_kobenhavn/dk001l2_kobenhavn_ua2012.shp``, ``shapefiles/dk001l2_kobenhavn/dk001l2_kobenhavn_ua2012.shp``.
-
-See also dedicated page [[Naming conventions]].
+See dedicated page [[Naming conventions]].
 
 
 vector.format: File format is correct
