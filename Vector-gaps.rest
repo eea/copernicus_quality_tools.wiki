@@ -1,8 +1,8 @@
-Vector completeness
-===================
+Vector gaps
+===========
 
 There must be no area inside AOI not being covered by some of the layer features.
-Areas inside AOI not covered by any of the features are reported as error features created for the purpose.
+Areas inside AOI not covered by any of the features (gaps) are reported as error features created for the purpose.
 
 
 Corine Land Cover
@@ -13,7 +13,7 @@ For every delivery the AOI represents particular country enlarged by 1 km buffer
 The ``countrycode`` in the geodatabase name indicates the AOI all features in the layer are members of.
 For example in the geodatabase 'clc2012_mt' ``mt`` is the countrycode and the delivery is checked against the AOI file ``vector/clc/boundary_clc_mt`` from the boundary package.
 
-Completeness check is not applicable to the change layer.
+Gaps check is not applicable to the change layer.
 
 
 Urban Atlas
@@ -21,7 +21,7 @@ Urban Atlas
 
 AOI is defined by the boundary layer which is inherent part of the delivery.
 
-Completeness check is not applicable to the change layer.
+Gaps check is not applicable to the change layer.
 
 
 Riparian zones
