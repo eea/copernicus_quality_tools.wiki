@@ -11,7 +11,7 @@
     * [[Non-probable changes]]
     * [[Vector Completeness]]
     * [[Vector Minimum mapping unit]]
-    * [[Vector MMW]]
+    * [[Vector Minimum mapping width]]
     * [[Overlapping polygons]]
     * [[Neighbouring polygons]]
     * [[Change codes]]
