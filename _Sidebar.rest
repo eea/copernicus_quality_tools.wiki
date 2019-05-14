@@ -10,7 +10,7 @@
     * [[Valid codes]]
     * [[Non-probable changes]]
     * [[Vector Completeness]]
-    * [[Vector MMU]]
+    * [[Vector Minimum mapping unit]]
     * [[Vector MMW]]
     * [[Overlapping polygons]]
     * [[Neighbouring polygons]]
