@@ -1,6 +1,18 @@
 Naming conventions
 ==================
 
+The delivery must contain all prescribed layers, see dedicated page [[Symbolic layer names]].
+
+If the delivery is supplied in the geodatabase format, there should be one only geodatabase in the zip file.
+The directory of the geodatabase may be located anywhere in the directory hierarchy, eg. all examples are valid: ``clc2012_mt.gdb``, ``mt/clc2012_mt.gdb``, ``2012/mt/clc2012_nt.gdb``.
+
+If the delivery is supplied in the shapefile format, there may be multiple shapefiles in the zip file.
+Each shapefile corresponds to one layer.
+The shapefiles may be located anywhere in the directory hierarchy, eg. all examples are valid: ``dk001l2_kobenhavn_ua2012.shp``, ``dk001l2_kobenhavn/dk001l2_kobenhavn_ua2012.shp``, ``shapefiles/dk001l2_kobenhavn/dk001l2_kobenhavn_ua2012.shp``.
+
+Product-specific naming conventions:
+====================================
+
 CORINE Land Cover
 -----------------
 
