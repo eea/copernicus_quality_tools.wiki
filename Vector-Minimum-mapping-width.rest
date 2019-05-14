@@ -1,5 +1,5 @@
-Vector MMW
-==========
+Vector Minimum mapping width
+============================
 
 All features not satisfying any requirements specified below are considered warning features.
 This way, as there is no error feature, the check always results in ``ok`` status.
