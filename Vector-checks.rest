@@ -82,22 +82,22 @@ vector.geometry: Geometries are valid
 
 * For each feature with invalid geometry, the invalid geometry reason (i.e. self-intersection) and invalid geometry location can be found in the attachment error table.
 
-vector.gap: Completeness
-------------------------
+vector.gap: There is no gap in the AOI
+--------------------------------------
 
-See dedicated page [[Vector completeness]].
+See dedicated page [[Vector gaps]].
 
 
 vector.mmu: Minimum mapping unit
 --------------------------------
 
-See dedicated page [[Vector Minimum mapping unit]].
+See dedicated page [[Vector minimum mapping unit]].
 
 
 vector.mmw: Minimum mapping width
 ---------------------------------
 
-See dedicated page [[Vector Minimum mapping width]].
+See dedicated page [[Vector minimum mapping width]].
 
 
 vector.overlap: No overlapping polygons
