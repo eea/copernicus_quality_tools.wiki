@@ -1,7 +1,7 @@
-Vector MMU
-==========
+Vector Minimum mapping unit
+===========================
 
-*Boundary* for the purpose of vector MMU requirements means virtual geometry which is created as union of all features of chosen status layer.
+*Boundary* for the purpose of vector minimum mapping unit (MMU) requirements means virtual geometry which is created as union of all features of chosen status layer.
 If the layer being checked represents status layer, then the chosen status layer is the same layer.
 If the layer being checked represents change layer, then the chosen layer is specified by parameter denoting some status layer.
 Such boundary definition applies to all products below.
