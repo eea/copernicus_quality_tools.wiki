@@ -1,0 +1,6 @@
+Change codes - 	Features have distinct code in initial and final year
+=====================================================================
+
+The check is applicable to only change layer of the Corine Land Cover (CLC) products.
+
+Polygons with the same code in initial year and final year are reported as errors, except polygons, which are are marked as technical change. Polygons marked as technical change have the value of chtype column set to T. These polygons are reported as exceptions.
