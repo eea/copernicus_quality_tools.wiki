@@ -91,7 +91,7 @@ See dedicated page [[Vector completeness]].
 vector.mmu: Minimum mapping unit
 --------------------------------
 
-See dedicated page [[Vector Minimum mapping unit].
+See dedicated page [[Vector Minimum mapping unit]].
 
 
 vector.mmw: Minimum mapping width
