@@ -91,13 +91,13 @@ See dedicated page [[Vector completeness]].
 vector.mmu: Minimum mapping unit
 --------------------------------
 
-See dedicated page [[Vector MMU]].
+See dedicated page [[Vector Minimum mapping unit].
 
 
 vector.mmw: Minimum mapping width
 ---------------------------------
 
-See dedicated page [[Vector MMW]].
+See dedicated page [[Vector Minimum mapping width]].
 
 
 vector.overlap: No overlapping polygons
