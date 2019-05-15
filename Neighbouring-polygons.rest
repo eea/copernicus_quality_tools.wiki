@@ -12,43 +12,49 @@ initial, reference layer:
 
 * feature satisfying general requirements:
 
-  * every two neighbouring features have distinct class;
-
-change layer:
-
-* feature satisfying general requirements:
-
-  * every polygon has distinct code in the initial year and in the final year,
-  * AND every two neigbouring polygons have distinct code in the initial year or in the final year;
+  * all neighbouring features have class distinct from the feature in question;
 
 * feature satisfying exception requirements:
 
-  * every polygon has distinct code in the initial year and in the final year,
-  * AND two neighbouring polygons have the same code in the initial year and another same code in the final year and at least one of the polygons has chtype attribute value set to ``T`` (technical change);
+  * the feature is a member of technical change;
+  * AND there is one neighbouring feature at least having the same class as the feature in question;
+
+* feature satisfying error requirements:
+
+  * the feature is not a member of technical change;
+  * AND there is one neighbouring feature at least having the same class as the feature in question while not being member of technical change;
+
+The feature is member of technical change if it has ``chtype`` attribute set to ``T``.
+
+Contrary to most of checks, a feature may satisfy more requirement levels, in this case it may do both exception and error requirements.
+
+change layer:
+
+The requirement level rules are similar to those of reference layer, the only difference is that by the class is actually meant a tuple of initial year class and reference year class.
+
 
 
 Urban Atlas
 -----------
 
+Features of the class ``1.2.2.x`` are completely removed from the check.
+
 revised, reference layer:
 
 * feature satisfying general requirements:
 
-  * every two neighbouring features have distinct class;
-  * feature of the class ``1.2.2.x``;
+  * all neighbouring features have class distinct from the feature in question;
 
 change layer:
 
-* feature satisfying general requirements:
-
-  * every polygon has distinct code in the initial year and in the final year,
-  * AND every two neigbouring polygons have distinct code in the initial year or in the final year;
+The requirement level rules are similar to those of reference layer, the only difference is that by the class is actually meant a tuple of initial year class and reference year class.
 
 
 Riparian zones
 --------------
 
 Features being completely covered by Urban Atlas Core Region are completely removed from the check.
+Feature is completely covered by an Urban Atlas Core Region if it has the attribute ``ua`` set to non-null value.
 
 * feature satisfying general requirements:
 
@@ -62,9 +68,6 @@ Features being completely covered by Urban Atlas Core Region are completely remo
     * ``Different water levels``;
     * ``Flooded area``;
 
-Notes:
-
-* non-null value of the attribute ``ua`` declares that the feature is completely covered by an Urban Atlas Core Region.
 
 
 Natura 2000
