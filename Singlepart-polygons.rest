@@ -1,0 +1,17 @@
+Singlepart polygons
+===================
+
+The QC tool does not allow multi-part geometries.
+
+All layers in all vector products:
+
+* feature satisfying general requirements:
+
+  * feature is a single-part polygon; a single-part polygon may contain holes, but may not contain multiple exterior rings.
+
+Reference:
+
+* OGC Simple feature access specification, http://www.opengeospatial.org/standards/sfa,
+
+  * chapter 6.1.11 Polygon,
+  * chapter 6.1.13 MultiSurface.
