@@ -27,57 +27,47 @@ The allowed format for products:
 * Natura 2000: shapefiles;
 
 
-vector.attribute. Attribute table contains prescribed attributes
---------------------------------------------------
+vector.attribute. Attribute table check
+---------------------------------------
 
 See dedicated page [[Attributes]].
 
 
-vector.epsg: CRS of layer expressed as EPSG code match reference EPSG code
------------------------------------------------------------------
+vector.epsg: CRS (Projection) check
+-----------------------------------
 
 See dedicated page [[CRS]].
 
 
 vector.unique: Unique attribute check
----------------------------
+-------------------------------------
 
 See dedicated page [[Unique attributes]].
 
 
 vector.enum: Valid codes
----------------
+------------------------
 
 See dedicated page [[Valid codes]].
 
 
-vector.change: Features have distinct code in initial and final year
---------------------------------------------------------------------
+vector.change: Distinct codes in change layer
+---------------------------------------------
 
 See dedicated page [[Change codes]].
 
 
 vector.non_probable_changes: Non-probable changes
-------------------------
+-------------------------------------------------
 
 See dedicated page [[Non-probable changes]].
 
 
-vector.singlepart: No multipart polygons
-----------------------------------------
+vector.singlepart: Singlepart polygon check
+-------------------------------------------
 
-All layers in all vector products except Urban Atlas boundary layer:
+See dedicated page [[Singlepart polygons]].
 
-* feature satisfying general requirements:
-
-  * feature is a single-part polygon; a single-part polygon may contain holes, but may not contain multiple exterior rings.
-
-Reference:
-
-* OGC Simple feature access specification, http://www.opengeospatial.org/standards/sfa,
-
-  * chapter 6.1.11 Polygon,
-  * chapter 6.1.13 MultiSurface.
 
 vector.geometry: Geometries are valid
 -------------------------------------
