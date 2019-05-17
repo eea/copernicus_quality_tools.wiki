@@ -99,6 +99,11 @@ vector.mmu: Minimum mapping unit
 
 See dedicated page [[Vector minimum mapping unit]].
 
+vector.max_area: Maximum mapping unit
+-------------------------------------
+
+See dedicated page [[Vector maximum mapping unit]].
+
 
 vector.mmw: Minimum mapping width
 ---------------------------------
@@ -116,6 +121,11 @@ vector.neighbour: No neighbouring polygons with the same code
 -------------------------------------------------------------
 
 See dedicated page [[Neighbouring polygons]].
+
+vector.layer_area: Vector and raster layer area comparison
+----------------------------------------------------------
+
+See dedicated page [[Vector and raster layer area]].
 
 
 vector.inspire: Metadata
