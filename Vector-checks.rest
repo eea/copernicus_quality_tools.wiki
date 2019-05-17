@@ -72,11 +72,8 @@ See dedicated page [[Singlepart polygons]].
 vector.geometry: Geometries are valid
 -------------------------------------
 
-* feature satisfying general requirements:
+See dedicated page [[Geometries]].
 
-  * Feature with valid geometries as defined by Open Geospatial Consortium's OpenGIS specification. See https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity
-
-* For each feature with invalid geometry, the invalid geometry reason (i.e. self-intersection) and invalid geometry location can be found in the attachment error table.
 
 vector.gap: There is no gap in the AOI
 --------------------------------------
