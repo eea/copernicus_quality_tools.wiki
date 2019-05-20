@@ -11,6 +11,7 @@
     * [[Non-probable changes]]
     * [[Vector gaps]]
     * [[Vector minimum mapping unit]]
+    * [[Vector maximum mapping unit]]
     * [[Vector minimum mapping width]]
     * [[Overlapping polygons]]
     * [[Neighbouring polygons]]
