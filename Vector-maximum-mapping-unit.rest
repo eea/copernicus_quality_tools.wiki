@@ -1,0 +1,15 @@
+Vector Maximum mapping unit
+===========================
+
+`Area` refers to the value in the `area` attribute.
+
+
+Small Woody Features, vector layer:
+-----------------------------------
+
+* feature satisfying general requirements:
+
+  * feature having code = 1 (linear structures) or code = 3 (other woody features)
+  * feature having code = 2 and area <= 5000 m2;
+
+* All other features are reported as errors.
