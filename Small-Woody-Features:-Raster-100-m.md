@@ -11,4 +11,73 @@ raster.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Requirements**: ^swf_2015_100m_(?P<aoi_code>[a-z0-9]+)_03035_v[0-9]{1}_[0-9]{1}.tif$
+**Naming convention**: ^swf_2015_100m_(?P<aoi_code>[a-z0-9]+)_03035_v[0-9]{1}_[0-9]{1}.tif$
+
+raster.format
+=============
+**Check description**: Delivery content uses specific file format
+
+**Obligatory check**: This check cannot be skipped
+
+**Accepted layer format**: tif
+
+raster.epsg
+===========
+**Check description**: Raster uses specific EPSG code
+
+**Optional check**: This check can be skipped
+
+**Accepted EPSG code**: 3035 (ETRS89 ETRS-LAEA equal-area projection)
+
+raster.pixel_size
+=================
+**Check description**: Pixel has specific size
+
+**Optional check**: This check can be skipped
+
+**Accepted pixel size**: 100 m
+
+raster.origin
+=============
+**Check description**: Bounding box upper left corner is positioned on grid
+
+**Optional check**: This check can be skipped
+
+**Requirements**: Upper-left X, Y coordinates of the raster must be divisible by raster cell size with no remainder. Upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder. 
+
+raster.bit_depth
+================
+**Check description**: Raster datatype is of specific bit depth
+
+**Optional check**: This check can be skipped
+
+**Allowed data type**: Byte (values from 0 to 255)
+
+raster.compress
+===============
+
+**Check description**: Raster uses specific compression formats
+
+**Optional check**: This check can be skipped
+
+**Allowed compression type**: LZW
+
+raster.value
+============
+
+**Check description**: Pixels have specific values
+
+**Optional check**: This check can be skipped
+
+**Allowed raster values**: 0-100, 254, 255
+
+raster.inspire
+==============
+
+**Check description**: Metadata are in accord with INSPIRE specification
+
+**Optional check**: This check can be skipped
+
+**Requirements**: Layer must contain a valid INSPIRE compliant XML metadata file and INSPIRE mapping tables. 
+
+
