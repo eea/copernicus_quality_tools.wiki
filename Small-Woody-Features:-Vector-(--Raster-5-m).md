@@ -13,14 +13,6 @@ vector.naming
 
 **Requirements**: swf_2015_005m_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_
 
-vector.format
-=============
-**Check description**: Delivery content uses specific file format
-
-**Obligatory check**: This check cannot be skipped
-
-**Accepted layer formats**: gdb, shp
-
 vector.attribute
 ================
 **Check description**: Attribute table is composed of prescribed attributes
