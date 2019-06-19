@@ -6,14 +6,21 @@ raster.unzip
 
 **Obligatory check**: This check cannot be skipped
 
-
 raster.naming
 =============
 **Check description**: Naming is in accord with specification
 
 **Obligatory check**: This check cannot be skipped
 
-**Naming convention**: ^swf_2015_100m_eu_03035_v[0-9]{1}_[0-9]{1}.tif$
+**Naming convention**: "^swf_2015_100m_(?P<aoi_code>[a-z0-9]+)_ 03035_v[0-9]{1}_[0-9]{1}.tif$"
+
+* Beginning of the name must start with: swf_2015_100m_
+* Followed by: AOI code 
+* Followed by: EPSG code
+* Followed by: version
+* Extension: .tif
+
+example: swf_2015_100m_eu_03035_v1_1.tif
 
 raster.format
 =============
