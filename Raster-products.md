@@ -23,6 +23,7 @@ See dedicated page [[HRL Water & Wetness]]
 
 HRL Small Woody Features
 ------------------------
+Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
 
 See dedicated page [[Small Woody Features: Raster 100 m]]
 
