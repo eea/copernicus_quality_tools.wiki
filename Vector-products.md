@@ -23,5 +23,6 @@ See dedicated page [[Urban Atlas]]
 
 Small Woody Features: Vector (+ Raster 5 m)
 -------------------------------------------
+Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
 
 See dedicated page [[Small Woody Features: Vector (+ Raster 5 m)]]
