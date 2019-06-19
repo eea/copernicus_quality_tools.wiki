@@ -82,39 +82,33 @@ vector.layer_area
 
 **Optional check**: This check can be skipped
 
-**Requirements**: x
+**Requirements**: The difference in area of vector (codes 1, 2, 3) and raster (codes 1, 3) layer must be within threshold. 
 
- {
-      "check_ident": "qc_tool.vector.layer_area",
-      "required": false,
-      "parameters": {
-        "layers": ["swf_raster", "swf_vec"],
-        "vector_layer": "swf_vec",
-        "vector_code_column_name": "code",
-        "vector_codes": ["1", "2", "3"],
-        "raster_layer": "swf_raster",
-        "raster_codes": [1, 3]
-      }
+Area difference = (sum of raster area - sum of vector area) / sum of vector area
+
+* Area difference > 0.001 ... error
+* Area difference < 0.001 and > 0.0005 ... warning
+* Area difference < 0.0005 ... ok
 
 vector.compactness
 ==================
-**Check description**: x
+**Check description**: Polygon shape of linear and patchy features is assessed
 
 **Optional check**: This check can be skipped
 
-**Requirements**: x
+**Requirements**: Compactness of linear features must be smaller than threshold, compactness of patchy features must be larger than threshold. 
 
- {
-      "check_ident": "qc_tool.vector.compactness",
-      "required": false,
-      "parameters": {
-        "layers": ["swf_vec"],
-        "code_column_name": "code",
-        "area_column_name": "area",
-        "linear_code": "1",
-        "patchy_code": "2",
-        "threshold": 0.75
-      }
+compactness = 4 x pi x (area/perimeter^2)
+
+Linear features: 
+
+* compactness > 0.75 ... error
+* compactness <= 0.75 ... ok
+
+Patchy features: 
+
+* compactness <= 0.75 ... error
+* compactness > 0.75 ... ok
 
 vector.mmu
 ==========
