@@ -208,10 +208,14 @@ raster.naming
 * Beginning of the name must start with: swf_2015_005m_
 * Followed by: Country code 
 * Followed by: EPSG code
-* Followed by: Division of the large regions
+* Followed by: Division of the large regions (see picture below)
 * Extension: .tif
 
 example: swf_2015_005m_PL_03035_71_v1_1.tif
+
+![Divisions of the Large Regions](https://github.com/eea/copernicus_quality_tools/blob/master/documentation/Divisions_of_the_large_regions.png)
+
+_Division of the Large Regions_
 
 raster.format
 =============
