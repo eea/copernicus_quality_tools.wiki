@@ -15,6 +15,18 @@ vector.naming
 
 **Requirements**: swf_2015_005m_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_
 
+  "check_ident": "qc_tool.vector.naming",
+      "required": true,
+      "parameters": {
+        "reference_year": "2015",
+        "formats": [
+          ".gdb",
+          ".shp"
+        ],
+        "layer_names": {
+          "swf_vec": "swf_2015_vec_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_"
+        }
+
 vector.attribute
 ================
 **Check description**: Attribute table is composed of prescribed attributes
@@ -72,6 +84,18 @@ vector.layer_area
 
 **Requirements**: x
 
+ {
+      "check_ident": "qc_tool.vector.layer_area",
+      "required": false,
+      "parameters": {
+        "layers": ["swf_raster", "swf_vec"],
+        "vector_layer": "swf_vec",
+        "vector_code_column_name": "code",
+        "vector_codes": ["1", "2", "3"],
+        "raster_layer": "swf_raster",
+        "raster_codes": [1, 3]
+      }
+
 vector.compactness
 ==================
 **Check description**: x
@@ -79,6 +103,18 @@ vector.compactness
 **Optional check**: This check can be skipped
 
 **Requirements**: x
+
+ {
+      "check_ident": "qc_tool.vector.compactness",
+      "required": false,
+      "parameters": {
+        "layers": ["swf_vec"],
+        "code_column_name": "code",
+        "area_column_name": "area",
+        "linear_code": "1",
+        "patchy_code": "2",
+        "threshold": 0.75
+      }
 
 vector.mmu
 ==========
