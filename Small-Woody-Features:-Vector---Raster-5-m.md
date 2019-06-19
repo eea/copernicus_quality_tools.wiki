@@ -22,11 +22,15 @@ vector.naming
 * Beginning of the name must start with: swf_2015_vec_
 * Followed by: Country code 
 * Followed by: EPSG code
-* Followed by: Division of the large regions
+* Followed by: Division of the large regions (see picture below)
 * Extension: .gdb / .shp
 
 example: swf_2015_vec_PL_03035_71_v1_1.shp
  
+![Divisions of the Large Regions](https://github.com/eea/copernicus_quality_tools/blob/master/documentation/Divisions_of_the_large_regions.png)
+
+_Division of the Large Regions_
+
 vector.attribute
 ================
 **Check description**: Attribute table is composed of prescribed attributes
