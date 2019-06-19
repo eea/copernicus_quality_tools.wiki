@@ -19,7 +19,10 @@ vector.attribute
 
 **Obligatory check**: This check cannot be skipped
 
-**Vector layers specifications**: 
+**Vector layers specifications**: The following columns need to be present using the column name and type as stated below: 
+* code: string
+* area: real
+* class_name: string
 
 vector.epsg
 ===========
@@ -59,6 +62,22 @@ vector.geometry
 
 **Requirements**: Feature with valid geometry as defined by Open Geospatial Consortium’s OpenGIS specifications. 
 
+vector.layer_area
+=================
+**Check description**: Vector and raster layer have similar area
+
+**Optional check**: This check can be skipped
+
+**Requirements**: x
+
+vector.compactness
+==================
+**Check description**: x
+
+**Optional check**: This check can be skipped
+
+**Requirements**: x
+
 vector.mmu
 ==========
 **Check description**: Minimum mapping unit
@@ -66,6 +85,7 @@ vector.mmu
 **Optional check**: This check can be skipped
 
 **Allowed values**: 
+
 -	Features of code = 1 (linear structures) or code = 3 (other woody features)
 -	Features of code = 2 and area > 200 m2
 -	Any other features are reported as errors
@@ -77,9 +97,34 @@ vector.max_area
 **Optional check**: This check can be skipped
 
 **Allowed values**: 
+
 -	Features of code = 1 (linear structures) or code = 3 (other woody features)
 -	Features of code = 2 and area <= 5000 m2
 -	Any other features are reported as errors
+
+vector.mmw
+==========
+**Check description**: x
+
+**Optional check**: This check can be skipped
+
+**Requirements**: x
+
+vector.mxmw
+===========
+**Check description**: x
+
+**Optional check**: This check can be skipped
+
+**Allowed values**: x
+
+vector.mml
+==========
+**Check description**: x
+
+**Optional check**: This check can be skipped
+
+**Allowed values**: x
 
 vector.overlap
 ==============
@@ -97,31 +142,10 @@ vector.neighbour
 
 **Requirements**: Every couple of neighbouring features in the same layer must be of distinct classes. 
 
-vector.layer_area
-=================
-**Check description**: Vector and raster layer have similar area
-
-**Optional check**: This check can be skipped
-
-**Vector layers specifications**: 
-
 vector.inspire
 ==============
 **Check description**: Metadata are in accord with INSPIRE specification
 
 **Optional check**: This check can be skipped
 
-**Requirements**: Delivery must contain an INSPIRE compliant XML metadata document. 
-
-vector.compactness
-==================
-**Check description**: 
-
-**Optional check**: This check can be skipped
-
-**Vector layers specifications**: 
-
-
-
-
-
+**Requirements**: Delivery must contain an INSPIRE compliant XML metadata document.
