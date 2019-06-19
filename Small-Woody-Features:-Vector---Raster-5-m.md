@@ -209,15 +209,16 @@ raster.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Naming convention**: ^swf_2015_005m_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_“}
+**Naming convention**: ^swf_2015_005m_[a-z_]+__0?3035 _ (?P<aoi_code>[0-9]+)_“}
 
-<product_code>_<reference_year>_<resolution>_<country_code>_<epsg_code>_<version>.tif
+* Beginning of the name must start with: swf_2015_005m_
+* Followed by: Country code 
+* Followed by: EPSG code
+* Followed by: Division of the large regions
+* Followed by: version
+* Extension: .tif
 
-"check_ident": "qc_tool.raster.naming",
-      "required": true,
-      "parameters": {
-        "layer_names":{"swf_raster": "swf_2015_005m_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_"},
-        "extensions": [".tif"]
+example: swf_2015_005m_PL_03035_71_v1_1.tif
 
 raster.format
 =============
