@@ -13,7 +13,7 @@ raster.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Naming convention**: ^swf_2015_100m_(?P<aoi_code>[a-z0-9]+)_03035_v[0-9]{1}_[0-9]{1}.tif$
+**Naming convention**: ^swf_2015_100m_eu_03035_v[0-9]{1}_[0-9]{1}.tif$
 
 raster.format
 =============
