@@ -21,7 +21,7 @@ Urban Atlas
 
 See dedicated page [[Urban Atlas]]
 
-Small Woody Features: Vector (& Raster 5 m)
+Small Woody Features: Vector (+ Raster 5 m)
 -------------------------------------------
 
-See dedicated page [[Small Woody Features: Vector (& Raster 5 m)]]
+See dedicated page [[Small Woody Features: Vector (+ Raster 5 m)]]
