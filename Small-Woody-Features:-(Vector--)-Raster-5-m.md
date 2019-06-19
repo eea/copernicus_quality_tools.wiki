@@ -17,6 +17,11 @@ raster.naming
 
 <product_code>_<reference_year>_<resolution>_<country_code>_<epsg_code>_<version>.tif
 
+"check_ident": "qc_tool.raster.naming",
+      "required": true,
+      "parameters": {
+        "layer_names":{"swf_raster": "swf_2015_005m_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_"},
+        "extensions": [".tif"]
 
 raster.format
 =============
