@@ -87,7 +87,7 @@ vector.mmu
 **Allowed values**: 
 
 -	Features of code = 1 (linear structures) or code = 3 (other woody features)
--	Features of code = 2 and area > 200 m2
+-	Features of code = 2 (patchy structures) and area >= 200 m2
 -	Any other features are reported as errors
 
 vector.max_area
@@ -99,32 +99,32 @@ vector.max_area
 **Allowed values**: 
 
 -	Features of code = 1 (linear structures) or code = 3 (other woody features)
--	Features of code = 2 and area <= 5000 m2
+-	Features of code = 2 (patchy structures) and area <= 5000 m2
 -	Any other features are reported as errors
 
 vector.mmw
 ==========
-**Check description**: x
+**Check description**: Minimum mapping width
 
 **Optional check**: This check can be skipped
 
-**Requirements**: x
+**Allowed values**: Features of code = 2 (patchy structures) >= 10
 
 vector.mxmw
 ===========
-**Check description**: x
+**Check description**: Maximum mapping width
 
 **Optional check**: This check can be skipped
 
-**Allowed values**: x
+**Allowed values**: Features of code = 1 (linear structures) <= 30
 
 vector.mml
 ==========
-**Check description**: x
+**Check description**: minimum mapping length
 
 **Optional check**: This check can be skipped
 
-**Allowed values**: x
+**Allowed values**: Features of code = 1 (linear structures) >= 50
 
 vector.overlap
 ==============
