@@ -159,9 +159,3 @@ Natura 2000
 References:
 
 * N2K technical specifications (short version), November 2015, https://land.copernicus.eu/user-corner/technical-library/n2k-technical-specifications;
-
-Small Woody Features, vector layer
-----------------------------------
-
-* ``id, Long(precision=9)``, identifier;
-* ``code, Long(precision=9)``, code of the woody feature (1, 2 or 3);
