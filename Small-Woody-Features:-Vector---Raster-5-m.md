@@ -17,20 +17,16 @@ vector.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Requirements**: swf_2015_005m_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_
+**Requirements**: swf_2015_vec_[a-z_]+_ 0?3035 _ (?P<aoi_code>[0-9]+)_
 
-  "check_ident": "qc_tool.vector.naming",
-      "required": true,
-      "parameters": {
-        "reference_year": "2015",
-        "formats": [
-          ".gdb",
-          ".shp"
-        ],
-        "layer_names": {
-          "swf_vec": "swf_2015_vec_[a-z_]+_0?3035_(?P<aoi_code>[0-9]+)_"
-        }
+* Beginning of the name must start with: swf_2015_vec_
+* Followed by: Country code 
+* Followed by: EPSG code
+* Followed by: Division of the large regions
+* Extension: .gdb / .shp
 
+example: swf_2015_vec_PL_03035_71_v1_1.shp
+ 
 vector.attribute
 ================
 **Check description**: Attribute table is composed of prescribed attributes
@@ -209,13 +205,12 @@ raster.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Naming convention**: ^swf_2015_005m_[a-z_]+__0?3035 _ (?P<aoi_code>[0-9]+)_“}
+**Naming convention**: ^swf_2015_005m_[a-z_]+__0?3035 _ (?P<aoi_code>[0-9]+)_}
 
 * Beginning of the name must start with: swf_2015_005m_
 * Followed by: Country code 
 * Followed by: EPSG code
 * Followed by: Division of the large regions
-* Followed by: version
 * Extension: .tif
 
 example: swf_2015_005m_PL_03035_71_v1_1.tif
