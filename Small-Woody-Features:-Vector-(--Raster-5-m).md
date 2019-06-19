@@ -1,3 +1,5 @@
+Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
+
 vector.unzip
 ============
 **Check description**: Delivery file can be unzipped
