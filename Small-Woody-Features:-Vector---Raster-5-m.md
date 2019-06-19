@@ -126,8 +126,8 @@ vector.mmu
 -	Features of code = 2 (patchy structures) and area >= 200 m2
 -	Any other features are reported as errors
 
-vector.max_area
-===============
+vector.mxmu
+===========
 **Check description**: Maximum mapping unit
 
 **Optional check**: This check can be skipped
