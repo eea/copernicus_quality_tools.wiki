@@ -17,12 +17,12 @@ vector.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Requirements**: swf_2015_vec_[a-z_]+_ 0?3035 _ (?P<aoi_code>[0-9]+)_
+**Requirements**: swf_2015_vec_(?P<country_code>[a-z]{2})_ 0?3035_0*(?P<aoi_code>[0-9]+)_
 
 * Beginning of the name must start with: swf_2015_vec_
-* Followed by: Country code 
+* Followed by: Country code (Allowed values: al, at, ba, be, bg, ch, cy, cz, de, dk, ee, es, fi, fo, fr, gb, gr, hr, hu, ie, is, it, ks, lt, lv, me, mk, nl, no, pl, pt, ro, rs, se, si, sk, tr)
 * Followed by: EPSG code
-* Followed by: Division of the large regions (see picture below)
+* Followed by: AOI code (Allowed values: 1-136) (see picture below)
 * Extension: .gdb / .shp
 
 example: swf_2015_vec_PL_03035_71_v1_1.shp
@@ -90,8 +90,8 @@ vector.layer_area
 
 Area difference = (sum of raster area - sum of vector area) / sum of vector area
 
-* Area difference > 0.001 ... error
-* Area difference < 0.001 and > 0.0005 ... warning
+* Area difference > 0.005 ... error
+* Area difference < 0.005 and > 0.0005 ... warning
 * Area difference < 0.0005 ... ok
 
 vector.compactness
@@ -203,12 +203,13 @@ raster.naming
 
 **Obligatory check**: This check cannot be skipped
 
-**Naming convention**: ^swf_2015_005m_[a-z_]+__0?3035 _ (?P<aoi_code>[0-9]+)_}
+**Naming convention**: ^swf_2015_005m_(?P<country_code>[a-z_]{2})__0?3035 _ (?P<aoi_code>[0-9]{3})_
 
 * Beginning of the name must start with: swf_2015_005m_
 * Followed by: Country code 
+(allowed values: al, at, ba, be, bg, ch, cy, cz, de, dk, ee, es, fi, fo, fr, gb, gr, hr, hu, ie, is, it, ks, lt, lv, me, mk, nl, no, pl, pt, ro, rs, se, si, sk, tr)
 * Followed by: EPSG code
-* Followed by: Division of the large regions (see picture below)
+* Followed by: AOI code (allowed values: 1-136) (see picture below)
 * Extension: .tif
 
 example: swf_2015_005m_PL_03035_71_v1_1.tif
