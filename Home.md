@@ -13,10 +13,7 @@
 
 ## Products
 * [[Vector products]]
-
 * [[Raster products]]
-
-    *  [[Small Woody Features: Raster 100 m]]
-
-    *  [[Small Woody Features: Vector + Raster 5 m]]
+  *  [[Small Woody Features: Raster 100m]]
+  *  [[Small Woody Features: Vector Raster 5m]]
 
