@@ -121,6 +121,18 @@ raster.value
 * the value of the pixel must be from the set ``0-100, 254, 255``.
 
 
+raster.gap
+----------
+
+**Check description**: There is no gap in the AOI.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* there must not be a pixel with value ``255`` inside AOI;
+
+
 vector.inspire
 --------------
 
