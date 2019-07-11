@@ -32,14 +32,14 @@ raster.naming
 
 **Naming convention**:
 
-* extension of the filename must be ``.tif``;
+* there must be exactly one raster file whose filename extension is ``.tif``;
 
-* there must be a filename matching regex: ``^swf_2015_005m_(?P<country_code>[a-z_]{2})__0?3035 _ (?P<aoi_code>[0-9]{3})_``;
+* the filename must match regex: ``^swf_2015_005m_(?P<country_code>[a-z_]{2})_0?3035_(?P<aoi_code>[0-9]{3})_``;
 
   * the name must start with ``swf_2015_005m_``;
   * followed by 2-letter country code, allowed codes are: ``al``, ``at``, ``ba``, ``be``, ``bg``, ``ch``, ``cy``, ``cz``, ``de``, ``dk``, ``ee``, ``es``, ``fi``, ``fo``, ``fr``, ``gb``, ``gr``, ``hr``, ``hu``, ``ie``, ``is``, ``it``, ``ks``, ``lt``, ``lv``, ``me``, ``mk``, ``nl``, ``no``, ``pl``, ``pt``, ``ro``, ``rs``, ``se``, ``si``, ``sk``, ``tr``;
   * followed by EPSG code ``3035``;
-  * followed by AOI code, allowed codes are ``1`` -- ``136``, see picture above;
+  * followed by AOI code, allowed codes are ``1`` -- ``136``, see the scheme in `AOIs`_;
   * the tail of the filename is irrelevant;
   * letter case is irrelevant;
   * example of filename: ``swf_2015_005m_PL_03035_71_v1_1.tif``;
@@ -48,71 +48,85 @@ raster.naming
 raster.format
 -------------
 
-**Check description**: Delivery content uses specific file format
+**Check description**: Delivery content uses specific file format.
 
 **Required check**, the check can not be skipped.
 
-**Accepted layer format**: tif
+**Requirements**:
+
+* the raster file must be GeoTIFF;
 
 
 raster.epsg
 -----------
 
-**Check description**: Raster uses specific EPSG code
+**Check description**: Raster uses specific EPSG code.
 
 **Optional check**, the check may be skipped.
 
-**Accepted EPSG code**: 3035 (ETRS89 ETRS-LAEA equal-area projection)
+**Requirements**:
+
+* the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
 
 
 raster.pixel_size
 -----------------
 
-**Check description**: Pixel has specific size
+**Check description**: Pixel has specific size.
 
 **Optional check**, the check may be skipped.
 
-**Accepted pixel size**: 5 m
+**Requirements**:
+
+* the pixel size must be exactly 5m;
 
 
 raster.origin
 -------------
 
-**Check description**: Bounding box upper left corner is positioned on grid
+**Check description**: Bounding box upper left corner is positioned on grid.
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: Upper-left X, Y coordinates of the raster must be divisible by raster cell size with no remainder. Upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder. 
+**Requirements**:
+
+* upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
 
 
 raster.bit_depth
 ----------------
 
-**Check description**: Raster datatype is of specific bit depth
+**Check description**: Raster datatype is of specific bit depth.
 
 **Optional check**, the check may be skipped.
 
-**Allowed data type**: Byte (values from 0 to 255)
+**Requirements**:
+
+* the pixel type must be Byte (8 bits per sample);
 
 
 raster.compress
 ---------------
 
-**Check description**: Raster uses specific compression formats
+**Check description**: Raster uses specific compression formats.
 
 **Optional check**, the check may be skipped.
 
-**Allowed compression type**: LZW
+**Requirements**:
+
+* the tiff file must use LZW compression;
 
 
 raster.value
 ------------
 
-**Check description**: Pixels have specific values
+**Check description**: Pixels have specific values.
 
 **Optional check**, the check may be skipped.
 
-**Allowed raster values**: 0, 1, 2, 3, 254, 255
+**Requirements**:
+
+* the value of the pixel must be from the set ``0, 1, 2, 3, 254, 255``.
 
 
 raster.colour
@@ -122,13 +136,15 @@ raster.colour
 
 **Optional check**, the check may be skipped.
 
-**Allowed colours**: 
+**Requirements**:
 
-* 0: [240, 240, 240]
-* 1: [215, 245, 0]
-* 3: [240, 200, 0]
-* 254: [153, 153, 153]
-* 255: [0, 0, 0]
+* the color palette must be set to:
+
+  * 0: rgb(240, 240, 240);
+  * 1: rgb(215, 245, 0);
+  * 3: rgb(240, 200, 0);
+  * 254: rgb(153, 153, 153);
+  * 255: rgb(0, 0, 0);
 
 
 Vector checks
@@ -152,14 +168,14 @@ vector.naming
 
 **Requirements**:
 
-* extension of the filename must be either ``.gdb`` or ``.shp``;
+* there must be exactly one vector datasource, the datasource must be either geodatabase (``.gdb``) or shapefile (``.shp``);
 
-* there must be exactly one vector layer matching regex: ``^swf_2015_vec_(?P<country_code>[a-z]{2})_ 0?3035_0*(?P<aoi_code>[0-9]+)_``;
+* the datasource must contain exactly one vector layer whose name matches regex: ``^swf_2015_vec_(?P<country_code>[a-z]{2})_0?3035_0*(?P<aoi_code>[0-9]+)_``;
 
   * the name must start with ``swf_2015_vec_``;
   * followed by 2-letter country code, allowed codes are: ``al``, ``at``, ``ba``, ``be``, ``bg``, ``ch``, ``cy``, ``cz``, ``de``, ``dk``, ``ee``, ``es``, ``fi``, ``fo``, ``fr``, ``gb``, ``gr``, ``hr``, ``hu``, ``ie``, ``is``, ``it``, ``ks``, ``lt``, ``lv``, ``me``, ``mk``, ``nl``, ``no``, ``pl``, ``pt``, ``ro``, ``rs``, ``se``, ``si``, ``sk``, ``tr``;
   * followed by EPSG code ``3035``;
-  * followed by AOI code, allowed codes are: ``1`` -- ``136``, see picture above;
+  * followed by AOI code, allowed codes are: ``1`` -- ``136``, see the scheme in `AOIs`_;
   * the tail of the layer name is irrelevant;
   * letter case is irrelevant;
   * example of layer name: ``swf_2015_vec_PL_03035_71_v1_1``;
