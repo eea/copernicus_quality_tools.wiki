@@ -141,8 +141,8 @@ raster.gap
 * there must not be a pixel with value ``255`` inside AOI;
 
 
-raster.colour
--------------
+raster.color
+------------
 
 **Check description**: Colour table is in accord with specification
 
