@@ -175,3 +175,106 @@ raster.pixel_size
 100 m (for layers Degree of Imperviousness (IMD): 2018, 100 m & Share of Built up (SBU): 2018, 100 m & Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m) 
 
 
+raster.origin
+-------------
+
+**Check description**: Bounding box upper left corner is positioned on grid.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
+
+
+raster.bit_depth
+----------------
+
+**Check description**: Raster datatype is of specific bit depth.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the pixel type must be Byte (8 bits per sample) (for layers Degree of Imperviousness, Built up, Share of Built up, Degree of Imperviousness Change Classified);
+* the pixel type must be int16 (?) (for layers Degree of Imperviousness Change)
+
+
+raster.compress
+---------------
+
+**Check description**: Raster uses specific compression formats.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must use LZW compression;
+
+
+raster.value
+------------
+
+**Check description**: Pixels have specific values.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+1.	Degree of Imperviousness (IMD): 2018, 10 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+2.	Built up (IBU): 2018, 10 m
+* the value of the pixel must be from the set ``0, 1, 254, 255``.
+
+3.	Degree of Imperviousness (IMD): 2018, 100 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+4.	Share of Built up (SBU): 2018, 100 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+5.	Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m
+* the value of the pixel must be from the set ``-100-100, 201, 254, 255``.
+
+6.	Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m
+* the value of the pixel must be from the set ``-100-100, 201, 254, 255``.
+
+7.	Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m
+* the value of the pixel must be from the set ``0, 1, 2, 10, 11, 12, 254, 255``.
+
+
+raster.colour
+----------
+
+**Check description**: 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* ;
+
+
+raster.gap
+----------
+
+**Check description**: There is no gap in the AOI.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* there must not be a pixel with value ``255`` inside AOI;
+
+
+vector.inspire
+--------------
+
+**Check description**: metadata are in accord with INSPIRE specification.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must contain an INSPIRE compliant XML metadata document;
+
