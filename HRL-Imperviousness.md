@@ -136,13 +136,13 @@ raster.format
 raster.attribute
 -------------
 
-**Check description**:xxx
+**Check description**: 
 
 **Required check**, the check may be skipped.
 
 **Requirements**:
 
-* xxx;
+* ;
 
 
 raster.epsg
