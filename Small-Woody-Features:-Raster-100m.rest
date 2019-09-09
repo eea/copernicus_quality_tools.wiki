@@ -43,7 +43,7 @@ raster.format
 
 **Check description**: Delivery content uses specific file format.
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 **Requirements**:
 
