@@ -13,7 +13,7 @@ raster.unzip
 
 **Check description**: Delivery file can be unzipped
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 
 raster.naming
@@ -21,7 +21,7 @@ raster.naming
 
 **Check description**: Naming is in accord with specification
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 **Naming convention**:
 
