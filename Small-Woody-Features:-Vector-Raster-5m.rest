@@ -20,7 +20,7 @@ raster.unzip
 
 **Check description**: Delivery file can be unzipped
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 
 raster.naming
@@ -28,11 +28,11 @@ raster.naming
 
 **Check description**: Naming is in accord with specification
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 **Naming convention**:
 
-* there must be exactly one raster file whose filename extension is ``.tif``;
+* there must be exactly one raster file which filename extension is ``.tif``;
 
 * the filename must match regex: ``^swf_2015_005m_(?P<country_code>[a-z_]{2})_0?3035_(?P<aoi_code>[0-9]{3})_``;
 
