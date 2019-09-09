@@ -25,7 +25,7 @@ raster.naming
 
 **Naming convention**:
 
-* there must be exactly one raster file which filename extension is ``.tif``;
+* there must be exactly one raster file with ``.tif`` filename extension;
 
 * the filename must match regex: ``^swf_2015_100m_(?P<country_code>eu)_03035_v[0-9]{1}_[0-9]{1}.tif$``;
 
