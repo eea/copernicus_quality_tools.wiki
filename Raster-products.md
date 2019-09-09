@@ -6,10 +6,10 @@ HRL Imperviousness
 
 See dedicated page [[HRL Imperviousness]]
 
-HRL Forest
+HRL Tree Cover & Forest
 ----------
 
-See dedicated page [[HRL Forest]]
+See dedicated page [[HRL Tree Cover & Forest]]
 
 HRL Grassland
 -------------
