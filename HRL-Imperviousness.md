@@ -120,3 +120,58 @@ raster.naming
   * followed by .tif extension;
   * letter case is irrelevant;
   * example of filename: ``imcc_1518_020m_eu_03035.tif``;
+
+raster.format
+-------------
+
+**Check description**: Delivery content uses specific file format.
+
+**Required check**, the check cannot be skipped.
+
+**Requirements**:
+
+* the raster file must be GeoTIFF;
+
+
+raster.attribute
+-------------
+
+**Check description**:xxx
+
+**Required check**, the check may be skipped.
+
+**Requirements**:
+
+* xxx;
+
+
+raster.epsg
+-----------
+
+**Check description**: Raster uses specific EPSG code.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
+
+
+raster.pixel_size
+-----------------
+
+**Check description**: Pixel has specific size.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the pixel size must be exactly: 
+
+10 m (for layers Degree of Imperviousness (IMD): 2018, 10 m & Built up (IBU): 2018, 10 m)
+
+20 m (for layers Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m & Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m) 
+
+100 m (for layers Degree of Imperviousness (IMD): 2018, 100 m & Share of Built up (SBU): 2018, 100 m & Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m) 
+
+
