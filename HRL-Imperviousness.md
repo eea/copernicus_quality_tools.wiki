@@ -145,6 +145,17 @@ raster.attribute
 * .tif.vat.dbf file with a raster attribute table is included in the delivery;
 
 
+The attribute table must always contain the following attributes: 
+
+
+* ``value``, corresponds to unique codes in the GeoTiff file
+* ``count``, corresponds to the number of raster cells belonging to each code.
+* ``area_km2``, the area in square kilometres covered by cells with the code.
+* ``area_perc``, the area in square kilometres covered by cells with the code, expressed as percent of total mapped area.
+* ``class_name``, a text description of the land use / landcover class corresponding to the code.
+
+
+
 raster.epsg
 -----------
 
