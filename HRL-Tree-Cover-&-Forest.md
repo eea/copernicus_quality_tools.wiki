@@ -283,3 +283,46 @@ raster.compress
 * the tiff file must use LZW compression;
 
 
+raster.value
+------------
+
+**Check description**: Pixels have specific values.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+1.	Tree Cover Density (TCD): 2018, 10 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+2.	Dominant Leaf Type (DLT): 2018, 10 m
+* the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
+
+3.	Forest Type (FTY): 2018, 10 m
+* the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
+
+4.	Forest Additional Support Layer (FADSL): 2018, 10 m
+* the value of the pixel must be from the set ``0, 3, 4, 5, 254, 255``.
+
+5.	Tree Cover Density (TCD): 2018, 100 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+6.	Broadleaved Cover Density (BCD): 2015 & 2018, 100 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+7.	Coniferous Cover Density (CCD): 2015 & 2018, 100 m
+* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+8.	Forest Type (FTY): 2018, 100 m
+* the value of the pixel must be from the set ``0, 1, 2, 3, 254, 255``.
+
+9.	Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m
+* the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
+
+10.	Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m
+* the value of the pixel must be from the set ``0, 1, 2, 3, 4, 10, 12, 254, 255``.
+
+11.	Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+* the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
+
+
