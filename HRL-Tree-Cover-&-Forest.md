@@ -247,3 +247,39 @@ raster.pixel_size
 100 m (for layers Tree Cover Density (TCD): 2018, 100 m & Broadleaved Cover Density (BCD): 2015, 2018, 100 m & Coniferous Cover Density (CCD): 2015, 2018, 100 m & Forest Type (FTY): 2018, 100 m) 
 
 
+raster.origin
+-------------
+
+**Check description**: Bounding box upper left corner is positioned on grid.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
+
+
+raster.bit_depth
+----------------
+
+**Check description**: Raster datatype is of specific bit depth.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the pixel type must be Byte (8 bits per sample);
+
+
+raster.compress
+---------------
+
+**Check description**: Raster uses specific compression formats.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must use LZW compression;
+
+
