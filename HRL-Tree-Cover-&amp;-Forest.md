@@ -12,3 +12,207 @@ There are several product layers which can be run through the QC Tool:
 11.	Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
 
 
+Raster checks
+=============
+
+
+raster.unzip
+------------
+
+**Check description**: Delivery file can be unzipped
+
+**Required check**, the check cannot be skipped.
+
+
+raster.naming
+-------------
+
+**Check description**: Naming is in accord with specification
+
+**Required check**, the check cannot be skipped.
+
+**Naming convention**: There must be exactly one raster file with ``.tif`` filename extension;
+
+1.	Tree Cover Density (TCD): 2018, 10 m
+
+* the filename must match regex: "^tcd_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``tcd_``;
+  * followed by a reference year, only ``2018`` reference year is allowed; 
+  * followed by the spatial resolution; only ``010m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``tcd_2018_010m_eu_03035.tif``;
+
+2.	Dominant Leaf Type (DLT): 2018, 10 m
+
+* the filename must match regex: "^dlt_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``dlt_``;
+  * followed by a reference year, only ``2018`` reference year is allowed; 
+  * followed by the spatial resolution; only ``010m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``dlt_2018_010m_eu_03035.tif``;
+
+3.	Forest Type (FTY): 2018, 10 m
+
+* the filename must match regex: "^fty_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``fty_``;
+  * followed by a reference year, only ``2018`` reference year is allowed; 
+  * followed by the spatial resolution; only ``010m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``fty_2018_010m_eu_03035.tif``;
+
+4.	Forest Additional Support Layer (FADSL): 2018, 10 m
+
+* the filename must match regex: "^fadsl_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``fadsl_``;
+  * followed by a reference year, only ``2018`` reference year is allowed; 
+  * followed by the spatial resolution; only ``010m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``fadsl_2018_010m_eu_03035.tif``;
+
+5.	Tree Cover Density (TCD): 2018, 100 m
+
+* the filename must match regex: "^tcd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``tcd_``;
+  * followed by reference years, only ``2018`` reference year is allowed; 
+  * followed by the spatial resolution; only ``100m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``tcd_2018_100m_eu_03035.tif``;
+
+6.	Broadleaved Cover Density (BCD): 2015 & 2018, 100 m
+
+* the filename must match regex: "^bcd_(?P<reference_year>2015)_100m_(?P<aoi_code>eu)_0?3035"
+"^bcd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
+
+
+  * the name must start with ``bcd_``;
+  * followed by reference years, only ``2015`` and ``2018`` reference years are allowed; 
+  * followed by the spatial resolution; only ``100m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``bcd_2018_100m_eu_03035.tif``;
+
+7.	Coniferous Cover Density (CCD): 2015 & 2018, 100 m
+
+* the filename must match regex: "^ccd_(?P<reference_year>2015)_100m_(?P<aoi_code>eu)_0?3035"
+"^ccd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
+
+
+  * the name must start with ``ccd_``;
+  * followed by reference years, only ``2015`` and ``2018`` reference years are allowed; 
+  * followed by the spatial resolution; only ``100m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``ccd_2018_100m_eu_03035.tif``;
+
+8.	Forest Type (FTY): 2018, 100 m
+
+* the filename must match regex: "^fty_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``fty_``;
+  * followed by reference years, only ``2018`` reference year is allowed; 
+  * followed by the spatial resolution; only ``100m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``fty_2018_100m_eu_03035.tif``;
+
+9.	Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m
+
+* the filename must match regex: "^tccm_1215_020m_(?P<aoi_code>eu)_0?3035"; 
+"^tccm_1518_020m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``tccm_``;
+  * followed by reference years, only ``1215`` and ``1518`` reference years are allowed meaning the change occurred between 2012 and 2015, and between 2015 and 2018; 
+  * followed by the spatial resolution; only ``020m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``tccm_1518_020m_eu_03035.tif``;
+
+10.	Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m
+
+* the filename must match regex: "^dltc_1215_020m_(?P<aoi_code>eu)_0?3035"; 
+"^dltc_1518_020m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``dltc_``;
+  * followed by reference years, only ``1215`` and ``1518`` reference years are allowed meaning the change occurred between 2012 and 2015, and between 2015 and 2018; 
+  * followed by the spatial resolution; only ``020m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``dltc_1518_020m_eu_03035.tif``;
+
+11.	Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+
+* the filename must match regex: "^tcddcl_(?P<reference_year>2012)_020m_(?P<aoi_code>eu)_0?3035"
+"^tcddcl_(?P<reference_year>2015)_020m_(?P<aoi_code>eu)_0?3035"
+
+  * the name must start with ``tcddcl_``;
+  * followed by reference years, only ``2012`` and ``2015`` reference years are allowed; 
+  * followed by the spatial resolution; only ``020m`` spatial resolution is allowed; 
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``tcddcl_2015_020m_eu_03035.tif``;
+
+raster.format
+-------------
+
+**Check description**: Delivery content uses specific file format.
+
+**Required check**, the check cannot be skipped.
+
+**Requirements**:
+
+* the raster file must be GeoTIFF;
+
+
+raster.attribute
+-------------
+
+**Check description**: Attribute table is composed of prescribed attributes. 
+
+**Required check**, the check may be skipped.
+
+**Requirements**:
+
+* .tif.vat.dbf file with a raster attribute table is included in the delivery;
+
+
+The attribute table must always contain the following attributes: 
+
+
+* ``value``, corresponds to unique codes in the GeoTiff file
+* ``count``, corresponds to the number of raster cells belonging to each code.
+* ``area_km2``, the area in square kilometres covered by cells with the code.
+* ``area_perc``, the area in square kilometres covered by cells with the code, expressed as percent of total mapped area.
+* ``class_name``, a text description of the land use / landcover class corresponding to the code.
+
