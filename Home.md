@@ -18,6 +18,6 @@
   *  [[HRL Tree Cover & Forest]]
   *  [[HRL Grassland]]
   *  [[HRL Water & Wetness]]
-  *  [[Small Woody Features: Raster 100m]]
-  *  [[Small Woody Features: Vector Raster 5m]]
+  *  [[HRL Small Woody Features: Raster 100m]]
+  *  [[HRL Small Woody Features: Vector Raster 5m]]
 
