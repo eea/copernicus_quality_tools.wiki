@@ -216,3 +216,34 @@ The attribute table must always contain the following attributes:
 * ``area_perc``, the area in square kilometres covered by cells with the code, expressed as percent of total mapped area.
 * ``class_name``, a text description of the land use / landcover class corresponding to the code.
 
+
+raster.epsg
+-----------
+
+**Check description**: Raster uses specific EPSG code.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
+
+
+raster.pixel_size
+-----------------
+
+**Check description**: Pixel has specific size.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the pixel size must be exactly: 
+
+10 m (for layers Tree Cover Density (TCD): 2018, 10 m & Dominant Leaf Type (DLT): 2018, 10 m & Forest Type (FTY): 2018, 10 m & Forest Additional Support Layer (FADSL): 2018, 10 m)
+
+20 m (for layers Tree Cover Change Mask (TCCM): 2012 – 2015, 2015 - 2018, 20 m & Dominant Leaf Type Change (DLTC): 2012 – 2015, 2015 – 2018, 20 m & Derived Correction Layers (TCDDCL): 2012, 2015, 20 m) 
+
+100 m (for layers Tree Cover Density (TCD): 2018, 100 m & Broadleaved Cover Density (BCD): 2015, 2018, 100 m & Coniferous Cover Density (CCD): 2015, 2018, 100 m & Forest Type (FTY): 2018, 100 m) 
+
+
