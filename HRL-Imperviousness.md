@@ -246,13 +246,83 @@ raster.value
 raster.colour
 ----------
 
-**Check description**: 
+**Check description**: Colour table is in accord with specification. 
 
 **Optional check**, the check may be skipped.
 
 **Requirements**:
 
-* ;
+* Colour table in a tif.clr format must be included in the delivery. Values from tif.clr colour table and GeoTiff colour table must match. 
+
+
+1.	Degree of Imperviousness (IMD): 2018, 10 m
+* 0: [240,240,240]
+* 1: [255,237,195]
+* 50: [175,74,51]
+* 100: [113,12,2]
+* 254: [153,153,153]
+* 255: [0,0,0]
+
+
+2.	Built up (IBU): 2018, 10 m
+* 0: [240,240,240]
+* 1: [255,178,0]
+* 254: [153,153,153]
+* 255: [0,0,0]
+
+
+3.	Degree of Imperviousness (IMD): 2018, 100 m
+* 0: [240,240,240]
+* 1: [255,237,195]
+* 50: [175,74,51]
+* 100: [113,12,2]
+* 254: [153,153,153]
+* 255: [0,0,0]
+
+
+4.	Share of Built up (SBU): 2018, 100 m
+* 0: [240,240,240]
+* 1: [251,255,214]
+* 30: [255,221,0]
+* 70: [255,178,0]
+* 100: [219,106,6]
+* 254: [153,153,153]
+* 255: [0,0,0]
+
+
+5.	Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m
+* -100: [3,102,0]
+* -10: [12,114,0]
+* -50: [63,178,0]
+* 0: [178,178,178]
+* 50: [255,191,0]
+* 100: [255,0,0]
+* 201: [240,240,240]
+* 254: [168,0,229]
+* 255: [0,0,0]
+
+
+6.	Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m
+* -100: [3,102,0]
+* -10: [12,114,0]
+* -50: [63,178,0]
+* 0: [178,178,178]
+* 50: [255,191,0]
+* 100: [255,0,0]
+* 201: [240,240,240]
+* 254: [168,0,229]
+* 255: [0,0,0]
+
+
+7.	Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m
+* 0: [3,102,0]
+* 1: [255,0,0]
+* 2: [0,100,0]
+* 10: [156,156,156]
+* 11: [255,191,0]
+* 12: [64,178,0]
+* 254: [255,0,255]
+* 255: [0,0,0]
 
 
 raster.gap
