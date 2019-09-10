@@ -136,13 +136,13 @@ raster.format
 raster.attribute
 -------------
 
-**Check description**: 
+**Check description**: Attribute table is composed of prescribed attributes. 
 
 **Required check**, the check may be skipped.
 
 **Requirements**:
 
-* ;
+* .tif.vat.dbf file with a raster attribute table is included in the delivery;
 
 
 raster.epsg
