@@ -15,6 +15,9 @@
 * [[Vector products]]
 * [[Raster products]]
   *  [[HRL Imperviousness]]
+  *  [[HRL Tree Cover & Forest]]
+  *  [[HRL Grassland]]
+  *  [[HRL Water & Wetness]]
   *  [[Small Woody Features: Raster 100m]]
   *  [[Small Woody Features: Vector Raster 5m]]
 
