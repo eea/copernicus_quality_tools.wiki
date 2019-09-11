@@ -426,3 +426,27 @@ raster.colour
 * 255: [0,0,0]
 
 
+raster.gap
+----------
+
+**Check description**: There is no gap in the AOI.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* there must not be a pixel with value ``255`` inside AOI;
+
+
+vector.inspire
+--------------
+
+**Check description**: metadata are in accord with INSPIRE specification.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must contain an INSPIRE compliant XML metadata document;
+
+
