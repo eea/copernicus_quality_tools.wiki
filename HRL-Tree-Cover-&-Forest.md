@@ -438,7 +438,7 @@ raster.gap
 * there must not be a pixel with value ``255`` inside AOI;
 
 
-vector.inspire
+raster.inspire
 --------------
 
 **Check description**: metadata are in accord with INSPIRE specification.
