@@ -12,21 +12,6 @@ The result values of the check are: ok, aborted.
 
 See dedicated page [[Naming conventions]].
 
-
-vector.format: File format is correct
--------------------------------------
-
-The check can not be skipped.
-The result values of the check are: ok, aborted.
-
-The allowed format for products:
-
-* CORINE Land Cover: geodatabase;
-* Urban Atlas: geodatabase or shapefiles;
-* Riparian zones: shapefiles;
-* Natura 2000: shapefiles;
-
-
 vector.attribute. Attribute table check
 ---------------------------------------
 
