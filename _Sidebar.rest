@@ -32,7 +32,7 @@
   * [[Raster products]]
 
     * [[HRL Imperviousness]]
-    * [[HRL Tree Cover and Forest]]
+    * [[HRL Tree Cover & Forest]]
     * [[HRL Grassland]]
     * [[HRL Water and Wetness]]
     * [[HRL Small Woody Features: Raster 100m]]
