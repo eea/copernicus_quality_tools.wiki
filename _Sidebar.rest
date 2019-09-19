@@ -29,6 +29,8 @@
 
   * [[Vector products]]
 
+    * [[HRL Small Woody Features: Vector Raster 5m]]
+
   * [[Raster products]]
 
     * [[HRL Imperviousness]]
