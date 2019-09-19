@@ -9,7 +9,7 @@ See dedicated page [[HRL Imperviousness]]
 HRL Tree Cover & Forest
 ----------
 
-See dedicated page [[HRL Tree Cover & Forest]]
+See dedicated page [[HRL Tree Cover and Forest]]
 
 HRL Grassland
 -------------
@@ -19,7 +19,7 @@ See dedicated page [[HRL Grassland]]
 HRL Water & Wetness
 -------------------
 
-See dedicated page [[HRL Water & Wetness]]
+See dedicated page [[HRL Water and Wetness]]
 
 HRL Small Woody Features
 ------------------------
