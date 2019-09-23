@@ -264,6 +264,35 @@ raster.colour
 * 255: [0,0,0]
 
 
+raster.tile
+--------------
+
+**Check description**: 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: ;
+
+
+raster.mmu
+--------------
+
+**Check description**: Patches with area smaller than specified MMU (minimum mapping unit) are identified. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+Grassland Change (GRAC): 2015 – 2018, 20 m
+* raster cell satisfying general requirements:
+  * cell with the value 255 (outside AoI)
+  * cell with the value 0 in patches with area greater or equal to 1 ha (patch of 25 cells);
+  * cell with the value 1 in patches with area greater or equal to 1 ha (patch of 25 cells);
+* raster cell satisfying exceptional requirements:
+  * cell with the value 254 (cloud or unclassified).
+  * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area);
+
+
 raster.gap
 ----------
 
