@@ -4,7 +4,7 @@ Naming conventions
 The delivery must contain all prescribed layers, see dedicated page [[Symbolic layer names]].
 
 If the delivery is supplied in the geodatabase format, there should be one only geodatabase in the zip file.
-The directory of the geodatabase may be located anywhere in the directory hierarchy, eg. all examples are valid: ``clc2012_mt.gdb``, ``mt/clc2012_mt.gdb``, ``2012/mt/clc2012_nt.gdb``. Each feature class inside the geodatabase corresponds to one layer.
+The directory of the geodatabase may be located anywhere in the directory hierarchy, eg. all examples are valid: ``clc2012_mt.gdb``, ``mt/clc2012_mt.gdb``, ``2012/mt/clc2012_mt.gdb``. Each feature class inside the geodatabase corresponds to one layer.
 
 If the delivery is supplied in the shapefile format, there may be multiple shapefiles in the zip file.
 Each shapefile corresponds to one layer.
