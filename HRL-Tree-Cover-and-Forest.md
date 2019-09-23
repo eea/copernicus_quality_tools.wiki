@@ -426,6 +426,37 @@ raster.colour
 * 255: [0,0,0]
 
 
+raster.tile
+--------------
+
+**Check description**: 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: ;
+
+
+raster.mmu
+--------------
+
+**Check description**: Patches with area smaller than specified MMU (minimum mapping unit) are identified. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+Regarding Layers: 3. Forest Type (FTY): 2018, 10 m, 9. Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m, 10. Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m, 11. Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+
+
+* raster cell satisfying general requirements:
+  * cell with the value 255 (outside AoI);
+  * cell with the value 0 in patches with area greater or equal to 0.52 ha (patch of 13 cells);
+  * cell belonging to a forest patch with area greater or equal to 0.52 ha (patch of 13 cells);
+* raster cell satisfying exceptional requirements:
+  * cell with the value 254 (cloud or unclassified).
+  * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area).
+Forest patch is a patch composed of neighbouring cells having the values 1 or 2.;
+
+
 raster.gap
 ----------
 
