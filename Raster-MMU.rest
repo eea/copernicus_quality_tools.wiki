@@ -41,7 +41,7 @@ HRL Forest type (20m) product
   * cell with the value ``254`` (cloud or unclassified).
   * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area).
 
-Forest patch is a patch composed of neigbouring cells having the values ``1`` or ``2``.
+Forest patch is a patch composed of neighbouring cells having the values ``1`` or ``2``.
 
 Reference:
 
