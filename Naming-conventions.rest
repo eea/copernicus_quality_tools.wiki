@@ -51,72 +51,48 @@ Reference:
 * Corine land cover 2012, Final validation report, Issue 1.4, https://land.copernicus.eu/user-corner/technical-library/clc-2012-validation-report-1;
 
 
-Urban Atlas, geodatabase, full product
---------------------------------------
+Urban Atlas
+-----------
 
-The geodatabase must have specified structure with one feature dataset inside the geodatabase and five layers inside the feature dataset:
+Each Urban Atlas product must be in geodatabase format. The geodatabase must contain one feature dataset with one feature class:
 
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>.gdb/
-      +-- <FUAcode>_<FUAname>/
-          +-- boundary2012_<FUAcode>_<FUAname>
-          +-- <FUAcode>_<FUAname>_ua2012
-          +-- <FUAcode>_<FUAname>_ua2006_revised
-          +-- <FUAcode>_<FUAname>_ua2006_2012
-          +-- <FUAcode>_<FUAname>_change_2006_2012
-
-where:
-  * ``<FUAcode>`` is the code of the functional urban area,
-  * ``<FUAname>`` is the name of the functional urban area,
-  * ``boundary2012_<FUAcode>_<FUAname>`` is the ``boundary layer``,
-  * ``<FUAcode>_<FUAname>_ua2012`` is the ``reference layer``,
-  * ``<FUAcode>_<FUAname>_ua2006_revised`` is the ``revised layer``,
-  * ``<FUAcode>_<FUAname>_ua2006_2012`` is the ``combined layer``,
-  * ``<FUAcode>_<FUAname>_change_2006_2012`` is the ``change layer``
-
-Urban Atlas, geodatabase, without revised layer
------------------------------------------------
-
-The geodatabase must have specified structure with one feature dataset inside the geodatabase and two layers inside the feature dataset:
+Urban Atlas 2012
+----------------
 
 .. code-block::
 
-  +-- <FUAcode>_<FUAname>.gdb/
-      +-- <FUAcode>_<FUAname>/
-          +-- boundary2012_<FUAcode>_<FUAname>
-          +-- <FUAcode>_<FUAname>_ua2012
-          
+  +-- <FUAcode>_<FUAname>_UA2012.gdb/      (Geodatabase name)
+      +-- <FUAcode>_<FUAname>_UA2012/      (Feature dataset name)
+          +-- <FUAcode>_<FUAname>_UA2012   (Feature class name)
+
+Urban Atlas 2018
+----------------
+
+.. code-block::
+
+  +-- <FUAcode>_<FUAname>_UA2018.gdb/      (Geodatabase name)
+      +-- <FUAcode>_<FUAname>_UA2018/      (Feature dataset name)
+          +-- <FUAcode>_<FUAname>_UA2018   (Feature class name)
+
+Urban Atlas Change 2012 - 2018
+------------------------------
+
+.. code-block::
+
+  +-- <FUAcode>_<FUAname>_Change_2012_2018.gdb/      (Geodatabase name)
+      +-- <FUAcode>_<FUAname>_Change_2012_2018/      (Feature dataset name)
+          +-- <FUAcode>_<FUAname>_Change_2012_2018   (Feature class name)
 where:
   * ``<FUAcode>`` is the code of the functional urban area,
   * ``<FUAname>`` is the name of the functional urban area,
-  * ``boundary2012_<FUAcode>_<FUAname>`` is the ``boundary layer``,
-  * ``<FUAcode>_<FUAname>_ua2012`` is the ``reference layer``,
 
-Urban Atlas, shapefile, full product
-------------------------------------
+example:
 
-The delivery must contain five shapefile layers with specified names 
+.. code-block::
 
-where:
-  * ``boundary2012_<FUAcode>_<FUAname>.shp`` is the ``boundary layer``,
-  * ``<FUAcode>_<FUAname>_ua2012.shp`` is the ``reference layer``,
-  * ``<FUAcode>_<FUAname>_ua2006_revised.shp`` is the ``revised layer``,
-  * ``<FUAcode>_<FUAname>_ua2006_2012.shp`` is the ``combined layer``,
-  * ``<FUAcode>_<FUAname>_change_2006_2012.shp`` is the ``change layer``
-
-Urban Atlas, shapefile, without revised layer
----------------------------------------------
-
-The delivery must contain two shapefile layers with specified names 
-
-where:
-  * ``boundary2012_<FUAcode>_<FUAname>.shp`` is the ``boundary layer``,
-  * ``<FUAcode>_<FUAname>_ua2012.shp`` is the ``reference layer``,
-
-Reference for urban atlas:
-
-* Mapping guide v4.7 for a European Urban Atlas, https://land.copernicus.eu/user-corner/technical-library/urban-atlas-2012-mapping-guide-new;
+  +-- DK001L2_KOBENHAVN_UA2012.gdb/
+      +-- DK001L2_KOBENHAVN_UA2012/
+          +-- DK001L2_KOBENHAVN_UA2012
 
 Riparian zones
 --------------
