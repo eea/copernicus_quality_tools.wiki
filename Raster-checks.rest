@@ -94,7 +94,7 @@ raster.bit_depth: Raster datatype is of specific bit depth
 ----------------------------------
 
 The GeoTiff file in the raster delivery must conform to required data type.
-The required data type for all products is ``Byte`` (values from 0 to 255).
+The required data type is ``Byte`` (values from 0 to 255) or ``Int16`` (values from -32768 to +32767)
 
 
 raster.compress: Raster uses specific compression formats.
@@ -116,6 +116,11 @@ raster.gap: There is no gap in the AOI
 The AOI is defined by the boundary package, see [[Boundaries]].
 There must be no cell having the value set to ``NoData`` inside the AOI.
 
+
+raster.tile: The GeoTiff raster file is stored in tiled format
+------------------------
+
+The data inside the GeoTiff raster file must be stored in tiles. The number of rows and columns in one tile must not be greater than the ``max_blocksize`` setting. Recommended tile size is ``256 x 256`` or ``512 x 512`` pixels. For more detail about tiled GeoTiff format, see the Cloud-Optimized GeoTiff specification (https://www.cogeo.org/).
 
 raster.mmu: Minimum mapping unit
 -------------------------
