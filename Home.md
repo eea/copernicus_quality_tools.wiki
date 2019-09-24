@@ -1,4 +1,4 @@
-# Copernicus QC Tool Documentation
+# CLMS QC Tool Documentation
 
 ## User guide
 * [[Using the QC tool]]
