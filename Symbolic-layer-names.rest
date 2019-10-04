@@ -23,6 +23,13 @@ HRL Small Woody Features vector+ 5m raster
 * vector (swf_vec);
 * raster 5m (swf_ras);
 
+HRL Small Woody Features 100m raster
+------------------------------------------
+
+* small woody features raster (swf_100m);
+* additional woody features raster (awf_100m);
+* small + additional woody features raster (swfawf_100m);
+
 
 Urban Atlas 2012 Status
 -----------------------
