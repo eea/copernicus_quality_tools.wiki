@@ -17,15 +17,27 @@ Corine land cover
 * change / clc-changes.
 
 
-Urban Atlas
------------
+HRL Small Woody Features vector+ 5m raster
+------------------------------------------
 
-* boundary;
-* revised;
-* extension;
-* combined;
-* reference / current;
-* change.
+* vector (swf_vec);
+* raster 5m (swf_ras);
+
+
+Urban Atlas 2012 Status
+-----------------------
+
+* reference;
+
+Urban Atlas 2018 Status
+-----------------------
+
+* reference;
+
+Urban Atlas 2012-2018 Change
+----------------------------
+
+* change;
 
 
 Natura 2000
