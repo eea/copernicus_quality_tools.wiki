@@ -17,8 +17,8 @@ The required files for all products are:
 * Attribute table file, ``.tif.vat.dbf``;
 * Metadata file, ``.xml``;
 
-One delivery can contain only one .tif file.
-The .tif file must be a GeoTiff raster with a single band.
+The number of .tif files in the delivery must be equal to the number of layers in the product naming convention.
+Each .tif file must be a GeoTiff raster with a single band.
 
 
 raster.naming: File names match file naming conventions
