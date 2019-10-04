@@ -9,7 +9,7 @@ EEA-MSGI has been developed by EEA to meet needs and demands for interoperabilit
 EEA’s standard for metadata is a profile of the ISO 19115 standard for geographic metadata and contains more elements than the minimum required to comply the INSPIRE metadata regulation.
 Detailed conceptual specifications on EEA-MSGI and other relevant information on metadata can be found online at http://www.eionet.europa.eu/gis. 
 
-INSPIRE compliancy of the XML document is checked using the European Commission `INSPIRE Geoportal Harvesting Checker <http://inspire-geoportal.ec.europa.eu/validator2/>`_.
+INSPIRE compliancy of the XML document is checked using the European Commission `INSPIRE Validator API v2 <http://inspire.ec.europa.eu/validator/>`_ for conformance class: `INSPIRE Profile based on EN ISO 19115 and EN ISO 19119`.
 
 The metadata document must be compliant with specifications: ISO TC 211, ISO 19115 and the EEA Metadata Standard for Geographic Information (EEA-MSGI).
 
