@@ -13,6 +13,8 @@
 
 ## Products
 * [[Vector products]]
+  *  [[Urban Atlas]]
+  *  [[HRL Small Woody Features: Vector Raster 5m]]
 * [[Raster products]]
   *  [[HRL Imperviousness]]
   *  [[HRL Tree Cover and Forest]]
