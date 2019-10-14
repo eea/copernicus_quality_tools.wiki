@@ -86,7 +86,7 @@ raster.attribute
 
 **Check description**: Attribute table is composed of prescribed attributes. 
 
-**Required check**, the check may be skipped.
+**Optional check**, the check may be skipped.
 
 **Requirements**:
 
