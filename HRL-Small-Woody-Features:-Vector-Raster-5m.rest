@@ -168,7 +168,7 @@ vector.unzip
 
 **Check description**: Delivery file can be unzipped.
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 
 vector.naming
@@ -176,7 +176,7 @@ vector.naming
 
 **Check description**: Naming is in accord with specification.
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 **Requirements**:
 
@@ -198,7 +198,7 @@ vector.attribute
 
 **Check description**: Attribute table is composed of prescribed attributes.
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 **Requirements**:
 
@@ -221,7 +221,7 @@ vector.epsg
 
 **Check description**: Layers use specific EPSG codes.
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 **Requirements**:
 
@@ -233,7 +233,7 @@ vector.import2pg
 
 **Check description**: The layers can be imported into PostGIS database.
 
-**Required check**, the check can not be skipped.
+**Required check**, the check cannot be skipped.
 
 
 vector.enum
