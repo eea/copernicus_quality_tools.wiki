@@ -1,7 +1,11 @@
 Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
 
-The product is composed of exactly one raster layer.
-The raster layer must be provided in GeoTIFF format.
+The product is composed of exactly three rasters:
+- Density of small woody features (swf)
+- Density of additional woody features (awf)
+- Density of small+additional woody features (swfawf)
+
+The three rasters must be provided in one ZIP file in GeoTIFF format.
 
 
 Raster checks
@@ -25,9 +29,9 @@ raster.naming
 
 **Naming convention**:
 
-* there must be exactly one raster file with ``.tif`` filename extension;
+* there must be exactly three raster file with ``.tif`` filename extension;
 
-* the filename must match regex: ``^swf_2015_100m_(?P<country_code>eu)_03035_v[0-9]{1}_[0-9]{1}.tif$``;
+* the filename of SWF raster must match regex: ``^swf_2015_100m_(?P<country_code>eu)_03035_v[0-9]{1}_[0-9]{1}.tif$``;
 
   * the name must start with ``swf_2015_100m_``;
   * followed by 2-letter country code, only ``eu`` country code is allowed;
@@ -36,6 +40,26 @@ raster.naming
   * followed by .tif extension;
   * letter case is irrelevant;
   * example of filename: ``swf_2015_100m_eu_03035_v1_1.tif``;
+
+* the filename of AWF raster must match regex: ``^awf_2015_100m_(?P<country_code>eu)_03035_v[0-9]{1}_[0-9]{1}.tif$``;
+
+  * the name must start with ``awf_2015_100m_``;
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by delivery version e.g. ``v1_0``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``awf_2015_100m_eu_03035_v1_1.tif``;
+
+* the filename of SWF+AWF raster must match regex: ``^swfawf_2015_100m_(?P<country_code>eu)_03035_v[0-9]{1}_[0-9]{1}.tif$``;
+
+  * the name must start with ``awf_2015_100m_``;
+  * followed by 2-letter country code, only ``eu`` country code is allowed;
+  * followed by EPSG code ``03035``;
+  * followed by delivery version e.g. ``v1_0``;
+  * followed by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``swfawf_2015_100m_eu_03035_v1_1.tif``;
 
 
 raster.format
@@ -47,7 +71,7 @@ raster.format
 
 **Requirements**:
 
-* the raster file must be GeoTIFF;
+* each raster file must be GeoTIFF;
 
 
 raster.epsg
@@ -59,7 +83,7 @@ raster.epsg
 
 **Requirements**:
 
-* the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
+* each raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
 
 
 raster.pixel_size
@@ -71,7 +95,7 @@ raster.pixel_size
 
 **Requirements**:
 
-* the pixel size must be exactly 100m;
+* the pixel of all rasters size must be exactly 100m;
 
 
 raster.origin
@@ -107,7 +131,7 @@ raster.compress
 
 **Requirements**:
 
-* the tiff file must use LZW compression;
+* the tiff files must use LZW compression;
 
 
 raster.value
@@ -119,7 +143,7 @@ raster.value
 
 **Requirements**:
 
-* the value of the pixel must be from the set ``0-100, 254, 255``.
+* the values of the pixel must be from the set ``0-100, 254, 255``.
 
 
 raster.gap
@@ -143,4 +167,4 @@ vector.inspire
 
 **Requirements**:
 
-* the tiff file must contain an INSPIRE compliant XML metadata document;
+* Each tiff file must contain an INSPIRE compliant XML metadata document;
