@@ -115,6 +115,8 @@ raster.gap: There is no gap in the AOI
 
 The AOI is defined by the boundary package, see [[Boundaries]].
 There must be no cell having the value set to ``NoData`` inside the AOI.
+If gaps are found, the raster.gap check creates a raster attachment file with all gaps inside the AOI set to ``1``.
+If the number of detected gaps is < ``1,000,000`` pixels, then an additional vector attachment file with vector boundaries of gap areas is also provided.
 
 
 raster.tile: The GeoTiff raster file is stored in tiled format
