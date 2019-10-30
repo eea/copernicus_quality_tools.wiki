@@ -23,7 +23,7 @@ Set of valid codes for attributes ``code_06`` and ``code_12``:
 Urban Atlas
 -----------
 
-Set of valid codes for attribute ``code2006``:
+1. Set of valid codes for attribute ``code2012``:
 
 .. code-block::
 
@@ -31,13 +31,13 @@ Set of valid codes for attribute ``code2006``:
   12100, 12210, 12220, 12230, 12300, 12400,
   13100, 13300, 13400,
   14100, 14200,
-  20000,
-  30000,
+  21000, 22000, 23000, 24000, 25000,  
+  31000, 32000, 33000, 
   40000,
   50000,
   91000, 92000;
 
-Set of valid codes for attribute ``code2012``:
+2. Set of valid codes for attribute ``code2018``:
 
 .. code-block::
 
@@ -51,6 +51,41 @@ Set of valid codes for attribute ``code2012``:
   50000,
   91000, 92000;
 
+3. Set of valid codes for Street Tree Layer 2018 (STL):
+
+.. code-block::
+
+  0, 1, 91000, 92000
+
+4. UA Change 2012-2018... change layer
+
+   Set of valid codes for attribute ``code2012``:
+
+.. code-block::
+
+  11100, 11210, 11220, 11230, 11240, 11300,
+  12100, 12210, 12220, 12230, 12300, 12400,
+  13100, 13300, 13400,
+  14100, 14200,
+  21000, 22000, 23000, 24000, 25000,
+  31000, 32000, 33000,
+  40000,
+  50000,
+  91000, 92000;  
+
+Set of valid codes for attribute ``code2018``:
+
+.. code-block::
+
+  11100, 11210, 11220, 11230, 11240, 11300,
+  12100, 12210, 12220, 12230, 12300, 12400,
+  13100, 13300, 13400,
+  14100, 14200,
+  21000, 22000, 23000, 24000, 25000,
+  31000, 32000, 33000,
+  40000,
+  50000,
+  91000, 92000;
 
 Riparian zones
 --------------
