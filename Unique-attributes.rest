@@ -16,11 +16,10 @@ All layers:
 Urban Atlas
 -----------
 
-reference, combined and change layers:
+reference, revised and change layers:
 
 * ``ident, String(length=30)``, e.g. 16-DK001L2;
 
-The revised layer does not have any unique attribute.
 
 
 Riparian zones
