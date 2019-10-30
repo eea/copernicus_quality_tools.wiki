@@ -65,6 +65,10 @@ revised and reference layers:
   * feature touching a feature of the class ``1.2.2.x`` by a line and having area >= 500m2;
   * feature touching a feature of the class ``1.2.2.x`` by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
 
+street tree layer (STL): 
+
+* mmu: 500
+
 change layer:
 
 * feature satisfying general requirements:
@@ -75,15 +79,6 @@ change layer:
 * feature satisfying exceptional requirements:
 
   * feature of the class ``1.2.2.x`` in any year;
-
-There is no need to check combined layer.
-Combined layer is composed of stable features and change features.
-Stable feature is of the same class in the revised and reference years, change feature contrary.
-Stable feature originate in revised or reference layer, however, the feature may be a result of cropping origin feature by some change part.
-Because of this, the check clauses relevant to revised or reference layers can not be applied here.
-On the other side, change features extracted from combined layer makes change layer.
-While it is supposed that layers are consistent one against another, layer coming from change features extracted from combined layer must be the same as already existing separate change layer.
-As separate change layer has its own check, there is no need to check the same thing twice.
 
 Reference:
 
