@@ -38,7 +38,7 @@ Each product also include 2 documents in pdf format:
 -	Delivery report: name ending with „_delivery_report.pdf“
 
 **Naming convention**: 
-1.	Urban Atlas 2012 status (UA)
+1.	Urban Atlas 2012 status (UA)... revised layer
 
 The filename must match regex: 
 
@@ -62,7 +62,7 @@ The filename must match regex:
 * the name must start with 2-letter country code
 
 
-2.	Urban Atlas 2018 status (UA)
+2.	Urban Atlas 2018 status (UA)... reference layer
 
 The filename must match regex: 
 
@@ -92,7 +92,7 @@ The filename must match regex:
 
 "(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018_stl$"
 
-4.	Urban Atlas Change 2012-2018
+4.	Urban Atlas Change 2012-2018... change layer
 
 The filename must match regex: 
 
@@ -124,7 +124,7 @@ vector.attribute
 **Required check**, the check cannot be skipped. 
 
 **Requirements**: 
-1.	Urban Atlas 2012 status (UA)
+1.	Urban Atlas 2012 status (UA)... revised layer
 
 
 Required attributes: 
@@ -141,7 +141,7 @@ Required attributes:
 
 Ignored: “shape_area“, “shape_length“
 
-2.	Urban Atlas 2018 status (UA)
+2.	Urban Atlas 2018 status (UA)... reference layer
 
 
 Required attributes: 
@@ -172,7 +172,7 @@ Required attributes:
 
 Ignored: “shape_area“, “shape_length“
 
-4.	Urban Atlas Change 2012-2018
+4.	Urban Atlas Change 2012-2018... change layer
 
 
 Required attributes: 
@@ -399,7 +399,7 @@ vector.mmu
 
 **Requirements**:  
 
-Urban Atlas 2012 status (UA) & Urban Atlas 2018 status   
+1) Urban Atlas 2012 status (UA)... revised layer & 2) Urban Atlas 2018 status... reference layer
 
 Feature satisfying general requirements:  
 
@@ -418,11 +418,11 @@ Feature satisfying warning requirements:
 * Feature touching a feature of the class 1.2.2.x by a line and having area >= 500m2;  
 * Feature touching a feature of the class 1.2.2.x by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
 
-Street Tree Layer 2018 (STL)  
+3) Street Tree Layer 2018 (STL)  
 
 * mmu: 500
 
-Urban Atlas Change 2012-2018
+4) Urban Atlas Change 2012-2018... change layer
 
 Feature satisfying general requirements:  
 
@@ -442,7 +442,7 @@ vector.mmw
 
 **Requirements**:
 
-Revised and reference layers:  
+1) Urban Atlas 2012 status (UA)… revised layer & 2) Urban Atlas 2018 status (UA)… reference layer
  
 Feature satisfying general requirements:   
 * Feature with minimum width greater than 10 metres  
@@ -472,12 +472,13 @@ vector.neighbour
 **Requirements**:
 Feature of the class 1.2.2.x are completely removed from the check.   
 
-Revised, reference layer:   
+1. Urban Atlas 2012 status (UA)… revised layer & 2. Urban Atlas 2018 status (UA)… reference layer
 
 Feature satisfying general requirements: 
 * All neighbouring features have class distinct from the feature in question; 
 
-Change layer: 
+4. Urban Atlas Change 2012-2018… change layer
+
 * The requirement level rules are similar to those of reference layer; the only difference is that by the class is actually meant a tuple of initial year class and reference year class. ;
 
 
@@ -492,6 +493,6 @@ vector.inspire
 
 All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
-* Geodatabase deliveries: one XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. clc2012_mt.gdb.xml;
-* Geodatabase deliveries:
+*one XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. clc2012_mt.xml;
+
 
