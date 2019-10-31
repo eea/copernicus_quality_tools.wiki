@@ -151,72 +151,65 @@ vector.attribute
 **Required check**, the check cannot be skipped. 
 
 **Requirements**: 
-1.	Urban Atlas 2012 status (UA)... revised layer
-
-
-Required attributes: 
-* “country“: “string“, (length=50), country 2-letter code, e.g. DK
-* “fua_name“: “string“, 
-* “fua_code“: “string“, 
-* “code_2012“: “string“, (length=7), LULC class, e.g. 50000
-* “class_2012“: “string“,
-* “prod_date“: “string“, (length=4), map production year, e.g. 2015
-* “identifier“: “string“, (length=30), unique identifier, e.g. 16-DK001L2
-* “perimeter“: “real“, 
-* “area“: “real“, 
-
-
-Ignored: “shape_area“, “shape_length“
-
-2.	Urban Atlas 2018 status (UA)... reference layer
-
+1. Urban Atlas 2012 status (UA)... revised layer
 
 Required attributes: 
-* “country“: “string“, (length=50), country 2-letter code, e.g. DK
-* “fua_name“: “string“, 
-* “fua_code“: “string“, 
-* “code_2018“: “string“, (length=7), LULC class, e.g. 50000
-* “class_2018“: “string“, 
-* “prod_date“: “string“, (length=4), map production year, e.g. 2015
-* “identifier“: “string“, (length=30), unique identifier, e.g. 16-DK001L2
-* “perimeter“: “real“, 
-* “area“: “real“, 
+ * ``“country“: “string“, (length=50)``, country 2-letter code, e.g. DK
+ * ``“fua_name“: “string“``, 
+ * ``“fua_code“: “string“``, 
+ * ``“code_2012“: “string“``, (length=7), LULC class, e.g. 50000
+ * ``“class_2012“: “string“``,
+ * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
+ * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
+ * ``“perimeter“: “real“``, 
+ * ``“area“: “real“``, 
 
 
-Ignored: “shape_area“, “shape_length“
+Ignored: ``“shape_area“``, ``“shape_length“``
 
-3. 	Street Tree Layer 2018 (STL)
-
-
-Required attributes: 
-* “country“: “string“, (length=50), country 2-letter code, e.g. DK
-* “fua_name“: “string“, 
-* “fua_code“: “string“, 
-* “stl“: “integer“, 
-* “perimeter“: “real“, 
-* “area“: “real“, 
-
-
-Ignored: “shape_area“, “shape_length“
-
-4.	Urban Atlas Change 2012-2018... change layer
-
+2.Urban Atlas 2018 status (UA)... reference layer
 
 Required attributes: 
-* “country“: “string“, (length=50), country 2-letter code, e.g. DK
-* “fua_name“: “string“, 
-* “fua_code“: “string“, 
-* “code_2012“: “string“, (length=7), LULC class, e.g. 50000
-* “class_2012“: “string“, 
-* “code_2018“: “string“, (length=7), LULC class, e.g. 50000
-* “class_2018“: “string“, 
-* “prod_date“: “string“, (length=4), map production year, e.g. 2015
-* “identifier“: “string“, (length=30), unique identifier, e.g. 16-DK001L2
-* “perimeter“: “real“, 
-* “area“: “real“, 
+ * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
+ * ``“fua_name“: “string“``, 
+ * ``“fua_code“: “string“``, 
+ * ``“code_2018“: “string“``, (length=7), LULC class, e.g. 50000
+ * ``“class_2018“: “string“``, 
+ * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
+ * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
+ * ``“perimeter“: “real“``, 
+ * ``“area“: “real“``, 
 
+Ignored: ``“shape_area“``, ``“shape_length“``
 
-Ignored: “shape_area“, “shape_length“
+3. Street Tree Layer 2018 (STL)
+
+Required attributes: 
+ * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
+ * ``“fua_name“: “string“``, 
+ * ``“fua_code“: “string“``, 
+ * ``“stl“: “integer“``, 
+ * ``“perimeter“: “real“``, 
+ * ``“area“: “real“``, 
+
+Ignored: ``“shape_area“``, ``“shape_length“``
+
+4. Urban Atlas Change 2012-2018... change layer
+
+Required attributes: 
+ * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
+ * ``“fua_name“: “string“``, 
+ * ``“fua_code“: “string“``, 
+ * ``“code_2012“: “string“``, (length=7), LULC class, e.g. 50000
+ * ``“class_2012“: “string“``, 
+ * ``“code_2018“: “string“``, (length=7), LULC class, e.g. 50000
+ * ``“class_2018“: “string“``, 
+ * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
+ * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
+ * ``“perimeter“: “real“``, 
+ * ``“area“: “real“``, 
+
+Ignored: ``“shape_area“``, ``“shape_length“``
 
 vector.epsg
 ----------------
@@ -246,23 +239,10 @@ vector.unique
 **Optional check**, the check may be skipped.
 
 **Requirements**:  
-The value in the column 'identifier' must be unique for each input/row. 
+The value in the column 'identifier' must be unique for each input/row (regarding revised, reference and change layers). 
 
-1. Urban Atlas 2012 status (UA)… revised layer  
 Parameters:   
-“layers“: [“revised“]  
-“unique_keys“: [“identifier“]  
-  
-2. Urban Atlas 2018 status (UA)… reference layer  
-Parameters:   
-“layers“: [“reference“]  
-“unique_keys“: [“identifier“]  
-
-4. Urban Atlas Change 2012-2018… change layer  
-Parameters:   
-“layers“: [“change“]  
-“unique_keys“: [“identifier“]  
-;
+ * “unique_keys“: [“identifier“];
 
 vector.enum
 -----------------
@@ -276,58 +256,70 @@ vector.enum
 1. Urban Atlas 2012 status (UA)… revised layer
 
 Set of valid codes for attribute code_2012:   
-11100, 11210, 11220, 11230, 11240, 11300,  
-12100, 12210, 12220, 12230, 12300, 12400,  
-13100, 13300, 13400,  
-14100, 14200,  
-21000, 22000, 23000, 24000, 25000,  
-31000, 32000, 33000  
-40000,  
-50000,  
-91000, 92000;  
 
+.. code-block::
+
+ 11100, 11210, 11220, 11230, 11240, 11300,  
+ 12100, 12210, 12220, 12230, 12300, 12400,  
+ 13100, 13300, 13400,  
+ 14100, 14200,  
+ 21000, 22000, 23000, 24000, 25000,  
+ 31000, 32000, 33000  
+ 40000,  
+ 50000,  
+ 91000, 92000;  
+ 
 2. Urban Atlas 2018 status (UA)… reference layer
 
 Set of valid codes for attribute code_2018:   
-11100, 11210, 11220, 11230, 11240, 11300,  
-12100, 12210, 12220, 12230, 12300, 12400,  
-13100, 13300, 13400,  
-14100, 14200,  
-21000, 22000, 23000, 24000, 25000,  
-31000, 32000, 33000  
-40000,  
-50000,  
-91000, 92000;  
+
+.. code-block::
+
+ 11100, 11210, 11220, 11230, 11240, 11300,  
+ 12100, 12210, 12220, 12230, 12300, 12400,  
+ 13100, 13300, 13400,  
+ 14100, 14200,  
+ 21000, 22000, 23000, 24000, 25000,  
+ 31000, 32000, 33000  
+ 40000,  
+ 50000,  
+ 91000, 92000;  
 
 3. 	Street Tree Layer 2018 (STL)
 
 Set of valid codes for stl :   
-0, 1, 91000, 92000, 
+
+``0, 1, 91000, 92000``
 
 4. Urban Atlas Change 2012-2018… change layer
 
 Set of valid codes for attribute code_2012:  
-11100, 11210, 11220, 11230, 11240, 11300,  
-12100, 12210, 12220, 12230, 12300, 12400,  
-13100, 13300, 13400,  
-14100, 14200,  
-21000, 22000, 23000, 24000, 25000,  
-31000, 32000, 33000  
-40000,  
-50000,  
-91000, 92000;  
+
+.. code-block::
+
+ 11100, 11210, 11220, 11230, 11240, 11300,  
+ 12100, 12210, 12220, 12230, 12300, 12400,  
+ 13100, 13300, 13400,  
+ 14100, 14200,  
+ 21000, 22000, 23000, 24000, 25000,  
+ 31000, 32000, 33000  
+ 40000,  
+ 50000,  
+ 91000, 92000;  
 
 Set of valid codes for attribute code_2018:  
-11100, 11210, 11220, 11230, 11240, 11300,  
-12100, 12210, 12220, 12230, 12300, 12400,  
-13100, 13300, 13400,  
-14100, 14200,  
-21000, 22000, 23000, 24000, 25000,  
-31000, 32000, 33000  
-40000,  
-50000,  
-91000, 92000;  
-; 
+
+.. code-block::
+
+ 11100, 11210, 11220, 11230, 11240, 11300,  
+ 12100, 12210, 12220, 12230, 12300, 12400,  
+ 13100, 13300, 13400,  
+ 14100, 14200,  
+ 21000, 22000, 23000, 24000, 25000,  
+ 31000, 32000, 33000  
+ 40000,  
+ 50000,  
+ 91000, 92000;  
 
 
 vector.change 
@@ -350,19 +342,22 @@ vector.non_probable
 Features where class change can be found in the list of non-probable changes are reported as warning features. This check is informative and always results in OK status. 
 
 List of non-probable changes:   
-* 11100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 11210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 11230 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 11240 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 11300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 12100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 12210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 12220 ->                                    31000, 32000, 33000, 40000, 50000;  
-* 12230 ->                                    31000, 32000, 33000, 40000, 50000;  
-* 12300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 12400 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
-* 20000 ->                                                         40000, 50000;  
-* 30000 ->                                                         40000, 50000;  
+
+.. code-block::
+
+ 11100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 11210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 11230 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 11240 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 11300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 12100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 12210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 12220 ->                                    31000, 32000, 33000, 40000, 50000;  
+ 12230 ->                                    31000, 32000, 33000, 40000, 50000;  
+ 12300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 12400 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 20000 ->                                                         40000, 50000;  
+ 30000 ->                                                         40000, 50000;  
 
 
 vector.singlepart
@@ -374,8 +369,8 @@ vector.singlepart
 
 **Requirements**:
 All layers of all vector products, feature satisfying general requirements:   
-Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. 
-;
+
+Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
 
 
 vector.geometry
@@ -387,8 +382,9 @@ vector.geometry
 
 **Requirements**:   
 Feature satisfying general requirements: 
-* Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
-* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+
+   - Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
+   - For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
 
 NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
 ;
