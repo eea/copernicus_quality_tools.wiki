@@ -2,8 +2,9 @@ URBAN ATLAS
 
 
 The Urban Atlas provides pan-European comparable land use and land cover data for Functional Urban Areas (FUA). 
-Urban Atlas 2006: 319 FUAs with more than 100,000 inhabitants
-Urban Atlas 2012: 785 FUAs covering EU28 + EFTA countries + West Balkans + Turkey
+Urban Atlas 2006: 319 FUAs with more than 100,000 inhabitants  
+Urban Atlas 2012: 785 FUAs covering EU28 + EFTA countries + West Balkans + Turkey  
+
 There are several product layers which can be run through the QC Tool: 
 1.	Urban Atlas 2012 status (UA)… revised layer
 2.	Urban Atlas 2018 status (UA)… reference layer
@@ -38,13 +39,15 @@ Each product also include 2 documents in pdf format:
 -	Delivery report: name ending with „_delivery_report.pdf“
 
 **Naming convention**: 
-1.	Urban Atlas 2012 status (UA)... revised layer
+1) Urban Atlas 2012 status (UA)... revised layer
 
 The filename must match regex: 
 
-*<FUAcode>_<FUAname>_UA2012.gdb/      (Geodatabase name)  
-*<FUAcode>_<FUAname>_UA2012/          (Feature dataset name)  
-*<FUAcode>_<FUAname>_UA2012           (Feature class name)  
+.. code-block::
+
+  <FUAcode>_<FUAname>_UA2012.gdb/      (Geodatabase name)  
+  <FUAcode>_<FUAname>_UA2012/          (Feature dataset name)  
+  <FUAcode>_<FUAname>_UA2012           (Feature class name)  
 
 <FUAcode> is the code of the functional urban area;  
 <FUAname> is the name of the functional urban area;  
@@ -69,7 +72,7 @@ Example of filename:
 DK001L2_UA2012.gdb
 
 
-2.	Urban Atlas 2018 status (UA)... reference layer
+2) Urban Atlas 2018 status (UA)... reference layer
 
 The filename must match regex: 
 
@@ -99,7 +102,7 @@ letter 'L'
 Example of filename: 
 DK001L2_UA2018.gdb
 
-3. 	Street Tree Layer 2018
+3) Street Tree Layer 2018
 
 The filename must match regex:
 
@@ -113,7 +116,7 @@ letter 'L'
 Example of filename: 
 DK001L2_UA2018_stl.gdb
 
-4.	Urban Atlas Change 2012-2018... change layer
+4) Urban Atlas Change 2012-2018... change layer
 
 The filename must match regex: 
 
