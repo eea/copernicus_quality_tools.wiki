@@ -37,17 +37,17 @@ The requirement level rules are similar to those of reference layer, the only di
 Urban Atlas
 -----------
 
-Features of the class ``1.2.2.x`` are completely removed from the check.
+This check does not apply to features of class 1.2.2.x where neighbouring polygons with the same code are allowed. 
 
-revised, reference layer:
+1. Urban Atlas 2012 status (UA)… revised layer & 2. Urban Atlas 2018 status (UA)… reference layer
 
-* feature satisfying general requirements:
+Feature satisfying general requirements: 
 
-  * all neighbouring features have class distinct from the feature in question;
+* All neighbouring features have class distinct from the feature in question; 
 
-change layer:
+4. Urban Atlas Change 2012-2018… change layer
 
-The requirement level rules are similar to those of reference layer, the only difference is that by the class is actually meant a tuple of initial year class and reference year class.
+* The requirement level rules are similar to those of reference layer; the only difference is that by the class is actually meant a tuple of initial year class and reference year class. ;
 
 
 Riparian zones
