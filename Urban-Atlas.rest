@@ -74,75 +74,73 @@ Example of filename:
 
 The filename must match regex: 
 
-*<FUAcode>_<FUAname>_UA2018.gdb/      (Geodatabase name)  
-*<FUAcode>_<FUAname>_UA2018/          (Feature dataset name)  
-*<FUAcode>_<FUAname>_UA2018           (Feature class name)  
+.. code-block::
 
-<FUAcode> is the code of the functional urban area;  
-<FUAname> is the name of the functional urban area;  
+  +-- <FUAcode>_<FUAname>_UA2018.gdb/      (Geodatabase name),      e.g.: DK001L2_KOBENHAVN_UA2012.gdb/ 
+      +-- <FUAcode>_<FUAname>_UA2018/      (Feature dataset name),  e.g.: DK001L2_KOBENHAVN_UA2012
+          +-- <FUAcode>_<FUAname>_UA2018   (Feature class name),    e.g.: DK001L2_KOBENHAVN_UA2012
 
-example of filename: 
-
-DK001L2_KOBENHAVN_UA2012.gdb/  
-DK001L2_KOBENHAVN_UA2012/  
-DK001L2_KOBENHAVN_UA2012 
+where
+ * <FUAcode> is the code of the functional urban area;  
+ * <FUAname> is the name of the functional urban area;  
 
 The filename must match regex:
 
-"(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018$"
+``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018$``
 
 * the name must start with an 'aoi code' which consists of: 
-2 letters
-3 numbers
-letter 'L'
-1 number
+   - 2 letters
+   - 3 numbers
+   - letter 'L'
+   - 1 number
 * the name must end with '_ua2018'
+
 Example of filename: 
-DK001L2_UA2018.gdb
+``DK001L2_UA2018.gdb``
 
 *3) Street Tree Layer 2018*
 
 The filename must match regex:
 
-"(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018_stl$"
+``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018_stl$``
+
 * the name must start with an 'aoi code' which consists of: 
-2 letters
-3 numbers
-letter 'L'
-1 number
+   - 2 letters
+   - 3 numbers
+   - letter 'L'
+   - 1 number
 * the name must end with '_ua2018_stl'
+
 Example of filename: 
-DK001L2_UA2018_stl.gdb
+``DK001L2_UA2018_stl.gdb``
 
 *4) Urban Atlas Change 2012-2018... change layer*
 
 The filename must match regex: 
 
-*<FUAcode>_<FUAname>_Change_2012_2018.gdb/      (Geodatabase name)  
-*<FUAcode>_<FUAname>_Change_2012_2018/          (Feature dataset name)  
-*<FUAcode>_<FUAname>_Change_2012_2018           (Feature class name)  
+.. code-block::
 
-<FUAcode> is the code of the functional urban area;  
-<FUAname> is the name of the functional urban area;  
+  +-- <FUAcode>_<FUAname>_Change_2012_2018.gdb/      (Geodatabase name),      e.g.: DK001L2_KOBENHAVN_Change_2012_2018.gdb/
+      +-- <FUAcode>_<FUAname>_Change_2012_2018/      (Feature dataset name),  e.g.: DK001L2_KOBENHAVN_Change_2012_2018/
+          +-- <FUAcode>_<FUAname>_Change_2012_2018   (Feature class name),    e.g.: DK001L2_KOBENHAVN_Change_2012_2018
 
-example of filename: 
-
-DK001L2_KOBENHAVN_Change_2012_2018.gdb/  
-DK001L2_KOBENHAVN_Change_2012_2018/  
-DK001L2_KOBENHAVN_Change_2012_2018 
+where:
+  * ``<FUAcode>`` is the code of the functional urban area,
+  * ``<FUAname>`` is the name of the functional urban area,
 
 The filename must match regex:
 
-"(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_Change_2012_2018$"
+``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_Change_2012_2018$``
 
 * the name must start with an 'aoi code' which consists of: 
-2 letters
-3 numbers
-letter 'L'
-1 number
+   - 2 letters
+   - 3 numbers
+   - letter 'L'
+   - 1 number
 * the name must end with '_Change_2012_2018'
+
 Example of filename: 
-DK001L2_Change_2012_2018.gdb
+``DK001L2_Change_2012_2018.gdb``
 
 
 vector.attribute
