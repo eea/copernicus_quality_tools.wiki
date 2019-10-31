@@ -381,10 +381,11 @@ vector.geometry
 **Optional check**, the check may be skipped.
 
 **Requirements**:   
+
 Feature satisfying general requirements: 
 
-   - Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
-   - For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+* Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
+* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
 
 NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
 ;
@@ -397,9 +398,10 @@ vector.area
 
 **Optional check**, the check may be skipped.
 
-**Requirements**:
-“unit”: 1, (value is in m2)
-“tolerance”: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
+**Requirements**: 
+
+* “unit”: 1, (value is in m2)
+* “tolerance”: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
 vector.gap
@@ -410,7 +412,7 @@ vector.gap
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-* AOI is defined by the boundary layer which is inherent part of the delivery. 
+AOI is defined by the boundary layer which is inherent part of the delivery. 
 Gaps check is not applicable to the change layer;
 
 
@@ -470,9 +472,11 @@ vector.mmw
 1) Urban Atlas 2012 status (UA)… revised layer & 2) Urban Atlas 2018 status (UA)… reference layer
  
 Feature satisfying general requirements:   
+
 * Feature with minimum width greater than 10 metres  
 
 Feature satisfying exceptional requirements:   
+
 * Linear structures (class 1.2.2.x) having a minimum width smaller than 10 m over a distance of up to 50 m. ;
 
 
@@ -484,6 +488,7 @@ vector.overlap
 **Optional check**, the check may be skipped.
 
 **Requirements**:
+
 There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
 
 
@@ -495,11 +500,13 @@ vector.neighbour
 **Optional check**, the check may be skipped.
 
 **Requirements**:
+
 This check does not apply to features of class 1.2.2.x where neighbouring polygons with the same code are allowed. 
 
 1. Urban Atlas 2012 status (UA)… revised layer & 2. Urban Atlas 2018 status (UA)… reference layer
 
 Feature satisfying general requirements: 
+
 * All neighbouring features have class distinct from the feature in question; 
 
 4. Urban Atlas Change 2012-2018… change layer
@@ -518,6 +525,6 @@ vector.inspire
 
 All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
-*one XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. DK001L2_UA2012.xml;
+One XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. DK001L2_UA2012.xml;
 
 
