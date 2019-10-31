@@ -57,9 +57,16 @@ DK001L2_KOBENHAVN_UA2012
 
 The filename must match regex:
 
-“^(?P<aoi_code>[a-z]{2}[0-9]{3}l[0-9]{1})_.*_ua2012(_revised)?$”
+“^(?P<aoi_code>[a-z]{2}[0-9]{3}L[0-9]{1})_.*_ua2012(_revised)?$”
 
-* the name must start with 2-letter country code
+* the name must start with an 'aoi code' which consists of: 
+2 letters
+3 numbers
+letter 'L'
+1 number
+* the name must end with '_ua2012' or '_ua2012_revised'
+Example of filename: 
+DK001L2_UA2012.gdb
 
 
 2.	Urban Atlas 2018 status (UA)... reference layer
@@ -83,14 +90,28 @@ The filename must match regex:
 
 "(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018$"
 
-  * the name must start with 2-letter country code
-
+* the name must start with an 'aoi code' which consists of: 
+2 letters
+3 numbers
+letter 'L'
+1 number
+* the name must end with '_ua2018'
+Example of filename: 
+DK001L2_UA2018.gdb
 
 3. 	Street Tree Layer 2018
 
 The filename must match regex:
 
 "(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018_stl$"
+* the name must start with an 'aoi code' which consists of: 
+2 letters
+3 numbers
+letter 'L'
+1 number
+* the name must end with '_ua2018_stl'
+Example of filename: 
+DK001L2_UA2018_stl.gdb
 
 4.	Urban Atlas Change 2012-2018... change layer
 
@@ -113,7 +134,14 @@ The filename must match regex:
 
 "(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_Change_2012_2018$"
 
-  * the name must start with 2-letter country code
+* the name must start with an 'aoi code' which consists of: 
+2 letters
+3 numbers
+letter 'L'
+1 number
+* the name must end with '_Change_2012_2018'
+Example of filename: 
+DK001L2_Change_2012_2018.gdb
 
 
 vector.attribute
@@ -214,11 +242,12 @@ vector.import2pg
 vector.unique
 -------------------
 
-**Check description**: Unique attribute check. 
+**Check description**: Unique attribute check.  
 
 **Optional check**, the check may be skipped.
 
-**Requirements**:
+**Requirements**:  
+The value in the column 'identifier' must be unique for each input/row. 
 
 1. Urban Atlas 2012 status (UA)… revised layer  
 Parameters:   
@@ -369,13 +398,13 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 vector.area
 ------------------------
 
-**Check description**: x. 
+**Check description**: Calculated area and value in the column 'area' coincide. 
 
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-“unit”: 1, 
-“tolerance”: 0.5;
+“unit”: 1, (value is in m2)
+“tolerance”: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
 vector.gap
@@ -404,8 +433,8 @@ vector.mmu
 Feature satisfying general requirements:  
 
 * Feature of the class 1.2.2.x;  
-* Feature of the class 1 having area >= 0.25ha;  
-* Feature of the class 2-5 having area >= 1ha;  
+* Feature of the class 1 having area >= 2500 m2;  
+* Feature of the class 2-5 having area >= 10000 m2;  
 * Feature of the class 9;  
 
 Feature satisfying exceptional requirements:  
@@ -420,14 +449,15 @@ Feature satisfying warning requirements:
 
 3) Street Tree Layer 2018 (STL)  
 
-* mmu: 500
+* mmu: 500 m2
+The mmu within the STL layer only apply to polygons with code = 1. 
 
 4) Urban Atlas Change 2012-2018... change layer
 
 Feature satisfying general requirements:  
 
-* Feature of the class 1 in the final year having area >= 0.1ha;  
-* Feature of the class 2-5 in the final year having area >= 0.25ha;  
+* Feature of the class 1 in the final year having area >= 1000 m2;  
+* Feature of the class 2-5 in the final year having area >= 2500 m2;  
 
 Feature satisfying exceptional requirements:  
 * Feature of the class 1.2.2.x in any year;  
@@ -470,7 +500,7 @@ vector.neighbour
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-Feature of the class 1.2.2.x are completely removed from the check.   
+This check does not apply to features of class 1.2.2.x where neighbouring polygons with the same code are allowed. 
 
 1. Urban Atlas 2012 status (UA)… revised layer & 2. Urban Atlas 2018 status (UA)… reference layer
 
@@ -493,6 +523,6 @@ vector.inspire
 
 All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
-*one XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. clc2012_mt.xml;
+*one XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. DK001L2_UA2012.xml;
 
 
