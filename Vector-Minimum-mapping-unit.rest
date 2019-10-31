@@ -46,39 +46,39 @@ Reference:
 Urban Atlas
 -----------
 
-revised and reference layers:
+1) Urban Atlas 2012 status (UA)... revised layer & 2) Urban Atlas 2018 status... reference layer
 
-* feature satisfying general requirements:
+Feature satisfying general requirements:  
 
-  * feature of the class ``1.2.2.x``;
-  * feature of the class ``1`` having area >= 0.25ha;
-  * feature of the class ``2-5`` having area >= 1ha;
-  * feature of the class ``9``;
+* Feature of the class 1.2.2.x;  
+* Feature of the class 1 having area >= 2500 m2;  
+* Feature of the class 2-5 having area >= 10000 m2;  
+* Feature of the class 9;  
 
-* feature satisfying exceptional requirements:
+Feature satisfying exceptional requirements:  
 
-  * feature touching a feature of the class ``9`` by a line;
-  * feature touching the boundary by a line and having area >= 100m2;
+* Feature touching a feature of the class 9 by a line;  
+* Feature touching the boundary by a line and having area >= 100m2;
 
-* feature satisfying warning requirements:
+Feature satisfying warning requirements:  
 
-  * feature touching a feature of the class ``1.2.2.x`` by a line and having area >= 500m2;
-  * feature touching a feature of the class ``1.2.2.x`` by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
+* Feature touching a feature of the class 1.2.2.x by a line and having area >= 500m2;  
+* Feature touching a feature of the class 1.2.2.x by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
 
-street tree layer (STL): 
+3) Street Tree Layer 2018 (STL)  
 
-* mmu: 500
+* mmu: 500 m2
+The mmu within the STL layer only apply to polygons with code = 1. 
 
-change layer:
+4) Urban Atlas Change 2012-2018... change layer
 
-* feature satisfying general requirements:
+Feature satisfying general requirements:  
 
-  * feature of the class ``1`` in the final year having area >= 0.1ha;
-  * feature of the class ``2-5`` in the final year having area >= 0.25ha;
+* Feature of the class 1 in the final year having area >= 1000 m2;  
+* Feature of the class 2-5 in the final year having area >= 2500 m2;  
 
-* feature satisfying exceptional requirements:
-
-  * feature of the class ``1.2.2.x`` in any year;
+Feature satisfying exceptional requirements:  
+* Feature of the class 1.2.2.x in any year;  
 
 Reference:
 
