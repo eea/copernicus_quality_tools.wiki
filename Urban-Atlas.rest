@@ -255,7 +255,7 @@ vector.enum
 
 1. Urban Atlas 2012 status (UA)… revised layer
 
-Set of valid codes for attribute code_2012:   
+Set of valid codes for attribute ``code_2012``:   
 
 .. code-block::
 
@@ -271,7 +271,7 @@ Set of valid codes for attribute code_2012:
  
 2. Urban Atlas 2018 status (UA)… reference layer
 
-Set of valid codes for attribute code_2018:   
+Set of valid codes for attribute ``code_2018``:   
 
 .. code-block::
 
@@ -287,13 +287,13 @@ Set of valid codes for attribute code_2018:
 
 3. 	Street Tree Layer 2018 (STL)
 
-Set of valid codes for stl :   
+Set of valid codes for ``stl`` :   
 
 ``0, 1, 91000, 92000``
 
 4. Urban Atlas Change 2012-2018… change layer
 
-Set of valid codes for attribute code_2012:  
+Set of valid codes for attribute ``code_2012``:  
 
 .. code-block::
 
@@ -307,7 +307,7 @@ Set of valid codes for attribute code_2012:
  50000,  
  91000, 92000;  
 
-Set of valid codes for attribute code_2018:  
+Set of valid codes for attribute ``code_2018``:  
 
 .. code-block::
 
@@ -392,7 +392,7 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 
 
 vector.area
-------------------------
+-----------
 
 **Check description**: Calculated area and value in the column 'area' coincide. 
 
@@ -400,12 +400,12 @@ vector.area
 
 **Requirements**: 
 
-* “unit”: 1, (value is in m2)
-* “tolerance”: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
+* ``unit``: 1, (value is in m2)
+* ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
 vector.gap
---------------
+----------
 
 **Check description**: There is no gap in the AOI. 
 
