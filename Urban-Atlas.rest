@@ -220,7 +220,7 @@ vector.epsg
 
 **Requirements**:
 
-* The vector must be assigned spatial reference system EPSG: 3035 (ETRS89 ETRS-LAEA equal-area projection);
+* The vector must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
 
 
 vector.import2pg
