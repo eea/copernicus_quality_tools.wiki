@@ -5,4 +5,4 @@ The CORINE Land Cover inventory was initiated in 1985 (reference year 1990), upd
 The documentation is written with the following layers as examples: 
  * 1: CLC 2012
  * 2: CLC 2018
- * 3: CLC Change 2012-2018
+
