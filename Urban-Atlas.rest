@@ -324,8 +324,7 @@ Set of valid codes for attribute ``code_2018``:
 
 vector.change 
 ----------------------
-**Check description**: Features in UA_2012 and UA_2018 layers have different codes. 
-
+**Check description**: Features have different codes in UA_2012 and UA_2018 attributes.
 **Optional check**, the check may be skipped.
 
 **Requirements**:
@@ -525,6 +524,13 @@ vector.inspire
 
 All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
-One XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase, e.g. DK001L2_UA2012.xml;
+Each delivery must contain a 'Metadata' subdirectory with one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
+
+.. code-block::
+
+  +-- DK001L2_UA2012.gdb      (Geodatabase name),
+  +-- Metadata/               (Metadata subfolder),
+          +-- DK001L2_UA2012.xml   (INSPIRE XML metadata document)
+
 
 
