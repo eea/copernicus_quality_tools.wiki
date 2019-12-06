@@ -230,6 +230,26 @@ vector.import2pg
 
 **Required check**, the check cannot be skipped. 
 
+vector.inspire
+------------------
+
+**Check description**: Metadata. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* All vector deliveries must contain an INSPIRE compliant XML metadata document. 
+
+* Each delivery must contain a 'Metadata' subdirectory with one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
+
+.. code-block::
+
+  +-- DK001L2_UA2012.gdb      (Geodatabase name),
+  +-- Metadata/               (Metadata subfolder),
+          +-- DK001L2_UA2012.xml   (INSPIRE XML metadata document)
+
+
 
 vector.unique
 -------------------
@@ -512,25 +532,6 @@ Feature satisfying general requirements:
 
 * The requirement level rules are similar to those of reference layer; the only difference is that by the class is actually meant a tuple of initial year class and reference year class. ;
 
-
-vector.inspire
-------------------
-
-**Check description**: Metadata. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-All vector deliveries must contain an INSPIRE compliant XML metadata document. 
-
-Each delivery must contain a 'Metadata' subdirectory with one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
-
-.. code-block::
-
-  +-- DK001L2_UA2012.gdb      (Geodatabase name),
-  +-- Metadata/               (Metadata subfolder),
-          +-- DK001L2_UA2012.xml   (INSPIRE XML metadata document)
 
 
 
