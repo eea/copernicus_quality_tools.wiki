@@ -184,6 +184,7 @@ Required attributes:
  * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
  * ``“perimeter“: “real“``, 
  * ``“area“: “real“``, 
+ * ``“comment“: “string“``, MMU area size exception comments.
 
 
 Ignored: ``“shape_area“``, ``“shape_length“``
@@ -200,6 +201,7 @@ Required attributes:
  * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
  * ``“perimeter“: “real“``, 
  * ``“area“: “real“``, 
+ * ``“comment“: “string“``, MMU area size exception comments.
 
 Ignored: ``“shape_area“``, ``“shape_length“``
 
@@ -228,7 +230,8 @@ Required attributes:
  * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
  * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
  * ``“perimeter“: “real“``, 
- * ``“area“: “real“``, 
+ * ``“area“: “real“``,
+ * ``“comment“: “string“``, MMU area size exception comments. 
 
 Ignored: ``“shape_area“``, ``“shape_length“``
 
@@ -478,6 +481,16 @@ Feature satisfying exceptional requirements:
 
 * Feature touching a feature of the class 9 by a line;  
 * Feature touching the boundary by a line and having area >= 100m2;
+* Feature with one of the following comments in the COMMENT attribute:
+
+.. code-block::
+
+  Area size exception (at Urban Atlas FUA boundary)
+  Area size exception (at Urban Atlas FUA boundary); Areas related to boundary update
+  Area size exception (at Urban Atlas FUA boundary); Areas related to change
+  Area size exception (inside Urban Atlas FUA boundary)
+  Area size exception (inside Urban Atlas FUA boundary); Areas related to change
+
 
 Feature satisfying warning requirements:  
 
@@ -497,7 +510,18 @@ Feature satisfying general requirements:
 * Feature of the class 2-5 in the final year having area >= 2500 m2;  
 
 Feature satisfying exceptional requirements:  
-* Feature of the class 1.2.2.x in any year;  
+* Feature of the class 1.2.2.x in any year;
+* Feature with one of the following comments in the COMMENT attribute:
+
+.. code-block::
+
+  Area size exception (at Urban Atlas FUA boundary)
+  Area size exception (at Urban Atlas FUA boundary); Areas related to boundary update
+  Area size exception (at Urban Atlas FUA boundary); Areas related to change
+  Area size exception (inside Urban Atlas FUA boundary)
+  Area size exception (inside Urban Atlas FUA boundary); Areas related to change
+
+
 
 
 vector.mmw
