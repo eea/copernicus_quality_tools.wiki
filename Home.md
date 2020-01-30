@@ -15,6 +15,7 @@
 * [[Vector products]]
   *  [[CORINE Land Cover]]
   *  [[Urban Atlas]]
+  *  [[Coastal Zones]]
   *  [[Riparian Zones]]
   *  [[Natura 2000]]
   *  [[HRL Small Woody Features: Vector Raster 5m]]
