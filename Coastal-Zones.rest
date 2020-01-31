@@ -1,7 +1,6 @@
 COASTAL ZONES
 =============
 
-The Coastal zones ...  
 
 There are three product layers which can be run through the QC Tool: 
  * 1: Coastal Zones 2012 status (cz_2012) … initial status layer
@@ -20,7 +19,7 @@ vector.unzip
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Coastal Zones product must be inside a .zip file. The QC Tool will automatically recognize the product based on zip file name - the following naming is recommended:
+**Requirements**: Each Coastal Zones product layer must be delivered in a separate .zip file. The QC Tool will automatically recognize the product based on zip file name - the following naming is recommended:
 
 -	CZ_2012_<DU_ID>_3035_<VERSION>.zip for Coastal Zones 2012 status
 -	CZ_2018_<DU_ID>_3035_<VERSION>.zip for Coastal Zones 2018 status
@@ -114,6 +113,10 @@ where
 vector.attribute
 #################
 
+**Check description**: Attribute table check. 
+
+**Required check**, the check cannot be skipped. 
+
 **Requirements**: 
 
 1. **Coastal Zones 2012 status (CZ_2012)**... initial status layer
@@ -172,5 +175,58 @@ Required attributes:
  * ``“area_ha“: “real“``, area of polygon in hectares
 
 
-Ignored: ``“shape_area“``, ``“shape_length“``
+Ignored: ``“shape_area“``, ``“shape_length“``  
+
+--------------------------
+
+
+#################
+vector.epsg
+#################
+
+**Check description**: CRS (Projection) check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**:
+
+* The vector must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);  
+
+--------------------------
+
+
+#################
+vector.import2pg
+#################
+
+**Check description**: Data can be imported into database
+
+**Required check**, the check cannot be skipped.   
+
+--------------------------
+
+
+#################
+vector.inspire
+#################
+
+**Check description**: Metadata. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* All vector deliveries must contain an INSPIRE compliant XML metadata document. 
+
+* Each delivery must contain a 'Metadata' subdirectory with one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
+
+.. code-block::
+
+  +-- CZ_2018_DU001_3035_V1_0.gpkg          (Geopackage name),
+  +-- Metadata/                             (Metadata subfolder),
+          +-- CZ_2018_DU001_3035_V1_0.xml   (INSPIRE XML metadata document)
+
+
+
+
 
