@@ -139,6 +139,8 @@ Ignored: ``“shape_area“``, ``“shape_length“``
 
 
 2. Coastal Zones 2018 status (CZ_2018)... final status layer
+************************************************************
+
 
 Required attributes: 
  * ``“id“: “string“, (length=50)``, unique feature identifier
@@ -156,6 +158,8 @@ Ignored: ``“shape_area“``, ``“shape_length“``
 
 
 3. Coastal Zones Change 2012-2018 (CZ_Change_2012_2018)... change layer
+***********************************************************************
+
 
 Required attributes: 
  * ``“id“: “string“, (length=50)``, unique feature identifier
