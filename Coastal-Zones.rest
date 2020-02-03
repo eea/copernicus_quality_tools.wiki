@@ -222,14 +222,32 @@ vector.inspire
 
 * All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
+* The INSPIRE compliance of the metadata is checked with the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
+
 * Each delivery must contain a 'Metadata' subdirectory with one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
 
 .. code-block::
 
   +-- CZ_2018_DU001_3035_V1_0.gpkg          (Geopackage name),
   +-- Metadata/                             (Metadata subfolder),
-          +-- CZ_2018_DU001_3035_V1_0.xml   (INSPIRE XML metadata document)
+          +-- CZ_2018_DU001_3035_V1_0.xml   (INSPIRE XML metadata document)   
 
+--------------------------
+
+
+#################
+vector.unique
+#################
+
+**Check description**: Unique attribute check. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:  
+The value in the column 'id' must be unique for each row in the attribute table. 
+
+Parameters:   
+ * “unique_keys“: [“id“];
 
 
 
