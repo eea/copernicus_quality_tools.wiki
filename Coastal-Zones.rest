@@ -348,8 +348,79 @@ Set of valid codes for attributes ``code_4_12`` and ``code_4_18``:
  8110, 8120, 8130, 
  8210, 8220, 8230, 8240,
  8310, 8320, 8330,
- 8410, 8420
+ 8410, 8420   
 
+--------------------------
+
+
+#################
+vector.change
+#################
+
+**Check description**: Change layer has distinct codes in initial and final year. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+The value in the column 'code_4_12' must be different from the value of column 'code_4_18'. 
+This check is only applicable for Coastal Zones Change 2012-2018 (cz_change_2012_2018) product.
+
+Parameters:   
+ * “initial_code_column_name“: “code_4_12“;   
+ * “final_code_column_name“: “code_4_18“;   
+
+--------------------------
+
+
+#################
+vector.singlepart
+#################
+
+**Check description**: Singlepart polygon check.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+All layers of all vector products, feature satisfying general requirements:   
+
+Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
+
+--------------------------
+
+
+#################
+vector.geometry
+#################
+
+**Check description**: Geometries are valid.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+Feature satisfying general requirements: 
+
+* Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
+* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+
+NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
+;
+
+
+--------------------------
+
+
+#################
+vector.area
+#################
+
+**Check description**: Calculated area and value in the column 'area_ha' coincide. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: 
+
+* ``unit``: 10000, (value is in ha)
+* ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
 
