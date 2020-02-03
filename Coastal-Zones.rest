@@ -423,6 +423,28 @@ vector.area
 * ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
+--------------------------
+
+
+#################
+vector.gap
+#################
+
+**Check description**: There is no gap in the AOI.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: 
+AOI is defined by the AOI file ``aoi_cz_2018.gpkg`` in the boundary package. All areas in the AOI with ``du_id`` equal to ``du_id`` in the layer file name must be covered by polygons.
+
+**Remarks**: 
+vector.gap check is not applicable for the change product layer (cz_change_2012_2018).
+
+
+
+
+
+
 
 
 
