@@ -464,18 +464,8 @@ Feature satisfying general requirements:
 Feature satisfying exceptional requirements:  
 
 * Feature touching the boundary by a line and having area >= 0.1 ha;  
-* Linear feature (road, railway, river) touching another feature of class (1210, 1220, 8110, 8120) by line and having area >= 0.1 ha;
-* Urban feature (except road or railway feature) touching touching road or railway feature and having area >= 0.25 ha;
-
-* Feature with one of the following comments:
-
-.. code-block::
-
-  Area size exception (at Coastal Zones AoI boundary)
-  Area size exception (inside Coastal Zones AoI boundary)
-  Flooded area 2012
-  Flooded area 2018
-  Different water level
+* Linear feature (road, railway, river) touching another linear feature (road, railway, river) by line and having area >= 0.1 ha;
+* Urban feature (except linear features) touching touching road or railway feature and having area >= 0.25 ha;
 
 Notes:
 * Linear feature (road, railway, river) has code 1210 or 1220 or 8110 or 8120
@@ -491,22 +481,8 @@ Feature satisfying general requirements:
 
 Feature satisfying exceptional requirements:  
 
-* Feature touching the boundary by a line and having area >= 0.05 ha;
+* Feature having area >= 0.05 ha and touching the boundary by a line;
 * Feature having area >= 0.05 ha and participating in *complex change* if the total area of all the participating features is >= 0.5 ha;
-
-* Feature with one of the following comments:
-
-.. code-block::
-
-  Area size exception (at Coastal Zones AoI boundary)
-  Area size exception (inside Coastal Zones AoI boundary)
-  Flooded area 2012
-  Flooded area 2018
-  Different water level
-  Splitted change
-  Areas related to change
-
-
 
 
 --------------------------
@@ -522,9 +498,10 @@ vector.mmw
 
 **Requirements**:
 
-Feature satisfying general requirements:  
+* if negative buffer applied on a geometry generates more than one geometry, such corresponding feature is reported as warning; the buffer size is 10 / 2 m;
+* only linear features are checked;
+* linear features have code 1210 or 1220 or 8110 or 8120;
 
-* Feature having width >= 10 m; 
 
 
 
