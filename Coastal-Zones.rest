@@ -522,6 +522,10 @@ vector.mmw
 
 **Requirements**:
 
+Feature satisfying general requirements:  
+
+* Feature having width >= 10 m; 
+
 
 
 
