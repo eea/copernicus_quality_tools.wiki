@@ -290,15 +290,32 @@ Set of valid codes for attribute ``maes_4_18``:
 vector.nodata
 #############
 
-TO BE ADDED
+**Check description**:
 
----------------
+**Optional check**, the check may be skipped.
+
+* layers: „rpz“
+* nodata_column_name: „nodata_2012“
+* nodata_value: 1
+* dep_column_name: „maes_1_12“, „maes_2_12“, „maes_3_12“, „maes_4_12“
+* dep_value: 0
+
+-------------------------------------
 
 #############
 vector.nodata
 #############
 
-TO BE ADDED
+**Check description**:
+
+**Optional check**, the check may be skipped.
+
+* layers: „rpz“
+* nodata_column_name: „nodata_2018“
+* nodata_value: 1
+* dep_column_name: „maes_1_18“, „maes_2_18“, „maes_3_18“, „maes_4_18“
+* dep_value: 0
+
 
 -------------------
 
