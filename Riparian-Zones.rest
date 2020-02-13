@@ -321,16 +321,6 @@ vector.nodata (2018)
 * dep_value: 0
 
 
--------------------
-
-#############
-vector.change 
-#############
-
-**Check description**: Features in column ``maes_4_12`` (initial code column name) and ``maes_4_18`` (final code column name) have different codes. 
-
-**Optional check**, the check may be skipped.
-
 ---------------------
 
 #############
@@ -413,7 +403,7 @@ There are several exceptions:
 
 2) If one of the following values is present in the ``maes_4_18`` column [1210, 1220, 6220, 9110, 9120], the minimum mapping unit is 0.1 ha. This is relevant for the linear features. 
 
-3) If one of the following comments is present in the ``comments`` column: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)], the rule of minimum mapping unit does not apply. 
+3) If one of the following comments is present in the ``comments_18`` column: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)], the rule of minimum mapping unit does not apply. 
 
 
 * ``area_column_name``: ``area_ha``
@@ -421,7 +411,7 @@ There are several exceptions:
 * ``code_column_name``: ``maes_4_18``
 * ``urban_feature_codes``: [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400]
 * ``linear_feature_codes``: [1210, 1220, 6220, 9110, 9120]
-* ``exception_comments``: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)]
+* ``comment_18``: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)]
 
 ---------------
 
@@ -471,9 +461,9 @@ Exceptions- such polygons can be neighbouring if:
 
 1) There the value in ``initial_ua_column_name`` = ``ua_12`` and the value in ``final_ua_column_name`` = ``ua_18``
 
-2) One of the following comments is present in the ``comments`` column: [“Braided river”, “Different water levels”, “Flooded area”]
+2) One of the following comments is present in the ``comments_18`` column: [“Braided river”, “Different water levels”, “Flooded area”]
 
 * ``code_column_names``: [``maes_4_12``, ``maes_4_18``]
 * ``initial_ua_column_name``: ``ua_12``
 * ``final_ua_column_name``: ``ua_18``
-* ``exception_comments``: [“Braided river”, “Different water levels”, “Flooded area”]
+* ``comments_18``: [“Braided river”, “Different water levels”, “Flooded area”]
