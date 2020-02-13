@@ -10,13 +10,18 @@ This Help manual provides documentation about the QC Tool and guidance to the us
 
 QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.cz/
 
-* [[User Guide]]
+* **User Guide**
+(This section describes the basic functions of the tool and how to use it.)
+
   *  [[Starting the Tool]]
   *  [[Data Preparation & Upload]]
   *  [[Running the Quality Control Jobs]]
   *  [[Results & Assessment]]
   *  [[Troubleshooting / Known Issues]]
-* [[Admin Guide]]
+
+* **Admin Guide**
+(This section talks about the extended functionality of users signed in as administrators.)
+
   *  [[Admin Functions]]
   *  [[Boundaries]]
 * [[Using the QC tool]]
