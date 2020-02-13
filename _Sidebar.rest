@@ -1,4 +1,19 @@
 * [[Home]]
+* [[How To Use QC Tool]]
+
+  * [[User Guide]]
+
+    * [[Starting the Tool]]
+    * [[Data Preparation & Upload]]
+    * [[Running the Quality Control Jobs]]
+    * [[Results & Assessment]]
+    * [[Troubleshooting / Known Issues]]
+
+  * [[Admin Guide]]
+
+    * [[Admin Functions]]
+    * [[Boundaries]]
+
 * Checks
 
   * [[Vector checks]]
