@@ -466,4 +466,4 @@ Exceptions- such polygons can be neighbouring if:
 * ``code_column_names``: [``maes_4_12``, ``maes_4_18``]
 * ``initial_ua_column_name``: ``ua_12``
 * ``final_ua_column_name``: ``ua_18``
-* ``comments_18``: [“Braided river”, “Different water levels”, “Flooded area”]
+* ``comment_18``: [“Braided river”, “Different water levels”, “Flooded area”]
