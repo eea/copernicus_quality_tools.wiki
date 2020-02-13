@@ -1,7 +1,7 @@
 * [[Home]]
 * How To Use QC Tool
 
-  * [[User Guide]]
+  * User Guide
 
     * [[Starting the Tool]]
     * [[Data Preparation & Upload]]
@@ -9,7 +9,7 @@
     * [[Results & Assessment]]
     * [[Troubleshooting / Known Issues]]
 
-  * [[Admin Guide]]
+  * Admin Guide
 
     * [[Admin Functions]]
     * [[Boundaries]]
