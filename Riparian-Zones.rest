@@ -196,7 +196,7 @@ Set of valid codes for attribute ``maes_3_12``:
  410, 421, 422, 
  511, 512, 520, 
  610, 621, 622, 631, 632, 633, 
- 710, 721, 722, 731, 732, 733, 
+ 710, 721, 722,  
  811, 812, 813, 821, 822, 
  911, 912, 913, 921, 922, 923, 924, 
  1000
@@ -216,7 +216,7 @@ Set of valid codes for attribute ``maes_4_12``:
  4100, 4210, 4220, 
  5110, 5120, 5200, 
  6100, 6210, 6220, 6310, 6320, 6330, 
- 7100, 7210, 7220, 7310, 7320, 7330, 
+ 7100, 7210, 7220,  
  8110, 8120, 8130, 8210, 8220, 
  9110, 9120, 9130, 9210, 9220, 9230, 9240, 
  10000
@@ -258,7 +258,7 @@ Set of valid codes for attribute ``maes_3_18``:
  410, 421, 422, 
  511, 512, 520, 
  610, 621, 622, 631, 632, 633, 
- 710, 721, 722, 731, 732, 733, 
+ 710, 721, 722,  
  811, 812, 813, 821, 822, 
  911, 912, 913, 921, 922, 923, 924, 
  1000
@@ -278,7 +278,7 @@ Set of valid codes for attribute ``maes_4_18``:
  4100, 4210, 4220, 
  5110, 5120, 5200, 
  6100, 6210, 6220, 6310, 6320, 6330, 
- 7100, 7210, 7220, 7310, 7320, 7330, 
+ 7100, 7210, 7220,  
  8110, 8120, 8130, 8210, 8220, 
  9110, 9120, 9130, 9210, 9220, 9230, 9240, 
  10000
@@ -287,12 +287,14 @@ Set of valid codes for attribute ``maes_4_18``:
 --------------------
 
 #############
-vector.nodata
+vector.nodata (2012)
 #############
 
-**Check description**:
+**Check description**: The consistency of NoData value across dependent columns within the attributes. 
 
 **Optional check**, the check may be skipped.
+
+**Requirements**: If ``nodata_value`` = 1, then the values in the following dependent columns have to = 0 (``maes_1_12`` = 0, ``maes_2_12`` = 0, ``maes_3_12`` = 0, ``maes_4_12`` = 0). 
 
 * layers: „rpz“
 * nodata_column_name: „nodata_2012“
@@ -303,12 +305,14 @@ vector.nodata
 -------------------------------------
 
 #############
-vector.nodata
+vector.nodata (2018)
 #############
 
-**Check description**:
+**Check description**: The consistency of NoData value across dependent columns within the attributes.
 
 **Optional check**, the check may be skipped.
+
+**Requirements**: If ``nodata_value`` = 1, then the values in the following dependent columns have to = 0 (``maes_1_18`` = 0, ``maes_2_18`` = 0, ``maes_3_18`` = 0, ``maes_4_18`` = 0). 
 
 * layers: „rpz“
 * nodata_column_name: „nodata_2018“
@@ -383,12 +387,13 @@ vector.area
 vector.gap
 #############
 
-**Check description**: There is no gap in the AOI. 
+**Check description**: There is no gap in the AOI within each boundary unit.  
 
 **Optional check**, the check may be skipped.
 
-**Requirements**:
-``boundary_unit_column_name``: ``du_id``
+**Requirements**: Each catchment area is described by a unique ``du_id`` value. Within each catchment area there should be no gap. 
+
+* ``boundary_unit_column_name``: ``du_id``
 
 ------------------
 
@@ -400,7 +405,16 @@ vector.mmu
 
 **Optional check**, the check may be skipped.
 
-**Requirements**:  
+**Requirements**:  The minimum mapping unit is 0.5 ha. 
+
+There are several exceptions: 
+
+1) If one of the following values is present in the ``maes_4_18`` column [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400], the minimum mapping unit is 0.25 ha. This is relevant for the urban areas. 
+
+2) If one of the following values is present in the ``maes_4_18`` column [1210, 1220, 6220, 9110, 9120], the minimum mapping unit is 0.1 ha. This is relevant for the linear features. 
+
+3) If one of the following comments is present in the ``comments`` column: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)], the rule of minimum mapping unit does not apply. 
+
 
 * ``area_column_name``: ``area_ha``
 * ``area_ha``: 0.5
@@ -424,8 +438,6 @@ vector.mmw
 Feature satisfying general requirements:   
 
 * Feature with minimum width greater than 10 metres  
-* ``code_column_name``: null
-* ``filter_code``: null
 
 ------------------
 
@@ -452,6 +464,14 @@ vector.neighbour
 **Optional check**, the check may be skipped.
 
 **Requirements**:
+
+Two polygons which have the same values in column ``maes_4_12`` and also in column ``maes_4_18`` cannot be neighbouring. 
+
+Exceptions- such polygons can be neighbouring if: 
+
+1) There the value in ``initial_ua_column_name`` = ``ua_12`` and the value in ``final_ua_column_name`` = ``ua_18``
+
+2) One of the following comments is present in the ``comments`` column: [“Braided river”, “Different water levels”, “Flooded area”]
 
 * ``code_column_names``: [``maes_4_12``, ``maes_4_18``]
 * ``initial_ua_column_name``: ``ua_12``
