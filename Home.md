@@ -7,6 +7,9 @@ QC Tool has been developed by the ETC ULS partner Gisat s.r.o.
 This Help manual provides documentation about the QC Tool and guidance to the users of this online tool. 
 
 ## How to use QC Tool
+
+QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.cz/
+
 * [[User Guide]]
   *  [[Starting the Tool]]
   *  [[Data Preparation & Upload]]
