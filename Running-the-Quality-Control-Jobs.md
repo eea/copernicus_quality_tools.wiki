@@ -19,3 +19,6 @@ This option is designed for running quality check for multiple layers belonging 
 * Click ‘Run QC’ which will start the QC Job (‘c’ Picture 2)
 * An informative message appears saying that ‘X QC Jobs have been added to queue’, click Ok and you will be redirected back to the list of uploaded files. The ‘QC Status’ of the file will be either ‘waiting’ or ‘running’ (‘E’ on picture 1)
 * Once the QC is completed, the final status (‘passed’, ‘failed’ or ‘partial’) is shown in the ‘QC Status’ field (‘F’ on picture 1)
+
+
+![](https://github.com/eea/copernicus_quality_tools/blob/master/documentation/2_runningQCjobs.png)
