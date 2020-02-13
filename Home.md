@@ -14,9 +14,9 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
 (This section describes the basic functions of the tool and how to use it.)
 
   *  [[Starting the Tool]]
-  *  Data Preparation & Upload
+  *  [[Data Preparation & Upload]]
   *  [[Running the Quality Control Jobs]]
-  *  Results & Assessment
+  *  [[Results & Assessment]]
   *  [[Troubleshooting / Known Issues]]
 
 * **Admin Guide**
