@@ -1,6 +1,21 @@
 # CLMS QC Tool Documentation
 
-## User guide
+QC Tool is an online tool designed to quality-check map layers to be submitted to the EEA. All map layers published by the EEA need to follow certain common specifications and formats. QC Tool can check that the map layers conform to those technical standards and therefore it facilitates the process of acceptance of new map layers/products by the EEA and minimises the number of times when layers need to be returned to the producer in order to be corrected before final acceptance. 
+
+QC Tool has been developed by the ETC ULS partner Gisat s.r.o. 
+
+This Help manual provides documentation about the QC Tool and guidance to the users of this online tool. 
+
+## How to use QC Tool
+* [[User Guide]]
+  *  [[Starting the Tool]]
+  *  [[Data Preparation & Upload]]
+  *  [[Running the Quality Control Jobs]]
+  *  [[Results & Assessment]]
+  *  [[Troubleshooting / Known Issues]]
+* [[Admin Guide]]
+  *  [[Admin Functions]]
+  *  [[Boundaries]]
 * [[Using the QC tool]]
 * [[Administration]]
 
