@@ -1,5 +1,5 @@
 * [[Home]]
-* [[How To Use QC Tool]]
+* How To Use QC Tool
 
   * [[User Guide]]
 
