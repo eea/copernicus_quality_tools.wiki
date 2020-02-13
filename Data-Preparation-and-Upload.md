@@ -6,3 +6,8 @@
 * The QC tool tries to recognize the product based on uploaded ZIP file name.
 
 
+![](https://github.com/eea/copernicus_quality_tools/blob/master/documentation/1_Data_prep_upload.png)
+
+
+
+
