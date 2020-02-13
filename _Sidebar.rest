@@ -4,9 +4,9 @@
   * User Guide
 
     * [[Starting the Tool]]
-    * [[Data Preparation & Upload]]
+    * [[Data Preparation and Upload]]
     * [[Running the Quality Control Jobs]]
-    * [[Results & Assessment]]
+    * [[Results and Assessment]]
     * [[Troubleshooting / Known Issues]]
 
   * Admin Guide
