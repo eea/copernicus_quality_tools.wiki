@@ -25,8 +25,6 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
   *  [[Admin Functions]]
   *  [[Boundaries]]
 
-* [[Administration]]
-
 ## Checks
 * [[Vector checks]]
 * [[Raster checks]]
