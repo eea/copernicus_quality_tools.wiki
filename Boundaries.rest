@@ -1,5 +1,6 @@
 Boundaries
 ==========
+When signed in on the homepage as administrator, there is a boundaries link redirecting to a boundary management form. Use the ‘Upload boundary package’ button to add a Zip file with all required AOI boundaries. To obtain the boundary package, please contact the EEA staff. 
 
 Completeness checks (r10 and v10) perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
 Each product may have a distinct set of AOI's.
