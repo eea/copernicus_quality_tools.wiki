@@ -281,20 +281,23 @@ Feature satisfying exceptional requirements:
  * Feature touching the boundary by a line and having area >= 0.1 ha;  
  * Feature participating in a complex change if the total area of all the participating features is >= 0.5 ha;  
  * Linear feature (road, railway, river) having area >= 0.1 ha;  
- * Urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25 ha;  
+ * Urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25 ha;
+ * Feature with one or more exception comments in the "comment_18" attribute;  
 
 Exception comments: 
  * Area size exception (at Natura2000 AoI boundary), 
- * Area size exception (inside Natura2000 AoI boundary); Areas related to change, 
- * Area size exception (inside Natura2000 AoI boundary); Splitted change, 
- * Area size exception (inside Natura2000 AoI boundary); Braided River System, 
- * Area size exception (inside Natura2000 AoI boundary); Temporal fluctuation of water level, 
+ * Area size exception (inside Natura2000 AoI boundary), 
+ * Areas related to change, 
+ * Splitted change, 
+ * Braided River System, 
+ * Temporal fluctuation of water level 
 
 
 Notes: 
  * Linear feature (road, railway, river) has code 1.2.1.x or 1.2.2.x or 9.1.1 or 9.1.2; 
  * Road or railway feature has code 1.2.1.x or 1.2.2.x; 
  * Urban feature has code 1.x. 
+ * There may be multiple comments in the "comment_18" attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
 
 
 vector.mmw
