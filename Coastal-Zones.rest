@@ -458,11 +458,11 @@ vector.mmu
 
 Feature satisfying general requirements:  
 
-* Feature having area >= 0.5 ha; 
+* Feature of class 7230 (Intertidal flats) and 8420 (coastal waters) having area >= 25 ha.
+* Feature of any other class having area >= 0.5 ha; 
 
 Feature satisfying exceptional requirements:  
 
-* Feature of class 7230 (Intertidal flats) and 8420 (Coastal waters) having area >= 0.25 ha;
 * Feature touching the boundary by a line and having area >= 0.1 ha;  
 * Linear feature (road, railway, river) touching another linear feature (road, railway, river) by line and having area >= 0.1 ha;
 * Urban feature (except linear features) touching touching road or railway feature and having area >= 0.25 ha;
@@ -484,11 +484,11 @@ Feature satisfying exceptional requirements:
 
 Feature satisfying general requirements:  
 
-* Feature having area >= 0.5 ha; 
+* Feature of class 7230 (Intertidal flats) and 8420 (coastal waters) having area >= 25 ha.
+* Feature of any other class having area >= 0.5 ha; 
 
 Feature satisfying exceptional requirements:  
 
-* Feature of class 7230 (Intertidal flats) and 8420 (Coastal waters) having area >= 0.25 ha;
 * Feature having area >= 0.05 ha and touching the boundary by a line;
 * Feature having area >= 0.05 ha and participating in *complex change* if the total area of all the participating features is >= 0.5 ha;
 * Feature with one or more of the following comments in “comment“ attribute:
