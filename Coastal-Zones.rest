@@ -466,7 +466,7 @@ Feature satisfying exceptional requirements:
 * Feature touching the boundary by a line and having area >= 0.1 ha;  
 * Linear feature (road, railway, river) touching another linear feature (road, railway, river) by line and having area >= 0.1 ha;
 * Urban feature (except linear features) touching touching road or railway feature and having area >= 0.25 ha;
-* Feature with one or more of the following comments in the "comment" attribute:
+* Feature with one or more of the following comments in the "comment_12" or "comment_18" attribute:
 
 .. code-block::
 
