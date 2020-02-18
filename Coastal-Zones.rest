@@ -48,14 +48,14 @@ If the delivery is in Geopackage format, filename must match regex:
 
 .. code-block::
 
-  +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.zip     (Geopackage name),      e.g.: CZ_2012_DU001_3035_V1_0.gpkg
-      +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.zip,           e.g.: CZ_2012_DU001_3035_V1_0 
+  +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.gpkg     (Geopackage name),      e.g.: CZ_2012_DU001_3035_V1_0.gpkg
+      +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>,           e.g.: CZ_2012_DU001_3035_V1_0 
 
 If the delivery is in Geodatabase format, filename must match regex: 
 
 .. code-block::
 
-  +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.zip     (Geodatabase name),      e.g.: CZ_2012_DU001_3035_V1_0.gdb/  
+  +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.gdb     (Geodatabase name),      e.g.: CZ_2012_DU001_3035_V1_0.gdb/  
       +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>/    (Feature dataset name),  e.g.: CZ_2012_DU001_3035_V1_0/  
           +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>   (Feature class name),    e.g.: CZ_2012_DU001_3035_V1_0  
 
@@ -69,14 +69,14 @@ If the delivery is in Geopackage format, filename must match regex:
 
 .. code-block::
 
-  +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.zip     (Geopackage name),      e.g.: CZ_2018_DU001_3035_V1_0.gpkg
-      +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.zip,           e.g.: CZ_2018_DU001_3035_V1_0 
+  +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>.gpkg     (Geopackage name),      e.g.: CZ_2018_DU001_3035_V1_0.gpkg
+      +-- CZ_2012_<DELIVERY_UNIT>_3035_<VERSION>,           e.g.: CZ_2018_DU001_3035_V1_0 
 
 If the delivery is in Geodatabase format, filename must match regex: 
 
 .. code-block::
 
-  +-- CZ_2018_<DELIVERY_UNIT>_3035_<VERSION>.zip     (Geodatabase name),      e.g.: CZ_2018_DU001_3035_V1_0.gdb/  
+  +-- CZ_2018_<DELIVERY_UNIT>_3035_<VERSION>.gdb     (Geodatabase name),      e.g.: CZ_2018_DU001_3035_V1_0.gdb/  
       +-- CZ_2018_<DELIVERY_UNIT>_3035_<VERSION>/    (Feature dataset name),  e.g.: CZ_2018_DU001_3035_V1_0/  
           +-- CZ_2018_<DELIVERY_UNIT>_3035_<VERSION>   (Feature class name),    e.g.: CZ_2018_DU001_3035_V1_0  
 
@@ -90,14 +90,14 @@ If the delivery is in Geopackage format, filename must match regex:
 
 .. code-block::
 
-  +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>.zip     (Geopackage name),      e.g.: CZ_Change_2012_2018_DU001_3035_V1_0.gpkg
-      +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>.zip,           e.g.: CZ_Change_2012_2018_DU001_3035_V1_0 
+  +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>.gpkg     (Geopackage name),      e.g.: CZ_Change_2012_2018_DU001_3035_V1_0.gpkg
+      +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>,           e.g.: CZ_Change_2012_2018_DU001_3035_V1_0 
 
 If the delivery is in Geodatabase format, filename must match regex: 
 
 .. code-block::
 
-  +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>.zip     (Geodatabase name),      e.g.: CZ_Change_2012_2018_DU001_3035_V1_0.gdb/  
+  +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>.gdb     (Geodatabase name),      e.g.: CZ_Change_2012_2018_DU001_3035_V1_0.gdb/  
       +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>/    (Feature dataset name),  e.g.: CZ_Change_2012_2018_DU001_3035_V1_0/  
           +-- CZ_Change_2012_2018_<DELIVERY_UNIT>_3035_<VERSION>   (Feature class name),    e.g.: CZ_Change_2012_2018_DU001_3035_V1_0  
 
