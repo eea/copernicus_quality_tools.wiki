@@ -261,6 +261,12 @@ vector.enum
 
 **Optional check**, the check may be skipped.
 
+Set of valid codes for attributes ``nodata_12`` and ``nodata_18``:   
+
+.. code-block::
+
+ 0, 1 
+
 Set of valid codes for attributes ``code_1_12`` and ``code_1_18``:   
 
 .. code-block::
