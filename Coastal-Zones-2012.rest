@@ -4,9 +4,8 @@ Coastal zones 2012
 
 This product consists of a single status layer.
 
-The product definition contains following checks:
 
-.. contents:: Check configuration
+.. contents:: The product definition contains following checks:
     :depth: 1
 
 *************
@@ -155,7 +154,7 @@ vector.enum
 
 **Optional check**, the check may be skipped.
 
-Set of valid codes for attributes ``nodata_12`` and ``nodata_18``:   
+Set of valid codes for attribute ``nodata_12``:   
 
 .. code-block::
 
