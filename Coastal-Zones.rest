@@ -20,7 +20,9 @@ vector.unzip
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Coastal Zones product layer must be delivered in a separate .zip file. The QC Tool will automatically recognize the product based on zip file name - the following naming is recommended:
+**Requirements**: Each Coastal Zones product layer must be delivered in a separate .zip file.
+
+**Note**: The QC Tool will automatically recognize each product based on zip file name - the following naming is recommended:
 
 -	CZ_2012_<DU_ID>_3035_<VERSION>.zip for Coastal Zones 2012 status
 -	CZ_2018_<DU_ID>_3035_<VERSION>.zip for Coastal Zones 2018 status
