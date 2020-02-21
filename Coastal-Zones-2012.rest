@@ -110,3 +110,26 @@ vector.import2pg
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
+
+***************
+vector.inspire
+***************
+
+**Check description**: Metadata. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* The delivery must contain a ``Metadata`` subdirectory with one XML metadata document named ``<layer_name>.xml`` where layer_name is the name of the geodatabase or geopackage, e.g. 
+
+.. code-block::
+
+  +-- CZ_2018_DU001_3035_V1_0.gpkg          (Geopackage name),
+  +-- Metadata/                             (Metadata subfolder),
+          +-- CZ_2018_DU001_3035_V1_0.xml   (INSPIRE XML metadata document)   
+
+* The XML metadata document must be compliant with INSPIRE metadata specifications. 
+
+* The INSPIRE compliance of the metadata is checked with the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
+
