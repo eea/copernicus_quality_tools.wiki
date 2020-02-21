@@ -50,8 +50,8 @@ where
   
   Example - Geopackage (.gpkg) delivery
 
-  +-- CZ_2012_DU001_3035_V1_0.gpkg.gpkg     (Geopackage name)
-      +-- CZ_2012_DU001_3035_V1_0           (Layer name) 
+  +-- CZ_2012_DU001_3035_V1_0.gpkg     (Geopackage name)
+      +-- CZ_2012_DU001_3035_V1_0      (Layer name) 
 
 
 
@@ -65,4 +65,48 @@ where
 
 **Note**: Layer naming is case-insensitive, both ``CZ_2012_DU001_3035_V1_0`` and ``cz_2012_du001_3035_v1_0`` are valid layer names.
 
+****************
+vector.attribute
+****************
 
+**Check description**: Attribute table check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: The layer must have required attributes with expected data type.
+
+Required attributes: 
+ * ``“id“: “string“,``, unique feature identifier
+ * ``“du“: “string“``, coastal zones delivery unit ID, should match the “du“ of AOI in the boundary package
+ * ``“code_1_12“: “integer“``, LCLU class code level 1
+ * ``“code_2_12“: “integer“``, LCLU class code level 2
+ * ``“code_3_12“: “integer“``, LCLU class code level 3
+ * ``“code_4_12“: “integer“``, LCLU class code level 4
+ * ``“comment_12“: “string“``, MMU area size exception comment
+ * ``“nodata_12“: “integer“``, indicator that polygon was not mapped in 2012 (0 or 1)
+ * ``“area_ha“: “real“``, area of polygon in hectares
+ 
+
+Ignored attributes: ``“shape_area“``, ``“shape_length“``
+
+**Note**: Attribute naming is case-insensitive, both ``CODE_1_12`` and ``code_1_12`` is a valid attribute names. Extra attributes not in ``Required`` and ``Ignored`` list are not allowed.
+
+***********
+vector.epsg
+***********
+
+**Check description**: CRS (Projection) check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**:
+
+* The vector must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);  
+
+****************
+vector.import2pg
+****************
+
+**Check description**: Data can be imported into database
+
+**Required check**, the check cannot be skipped. 
