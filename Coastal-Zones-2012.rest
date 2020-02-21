@@ -90,7 +90,7 @@ Ignored attributes:
  * ``“shape_area“``
  * ``“shape_length“``
 
-**Note**: Attribute naming is case-insensitive, both ``CODE_1_12`` and ``code_1_12`` is a valid attribute names. Extra attributes not in ``Required`` and ``Ignored`` list are not allowed.
+**Note**: Attribute naming is case-insensitive, both ``CODE_1_12`` and ``code_1_12`` is a valid attribute name. Extra attributes not in ``Required`` and ``Ignored`` list are not allowed.
 
 ***********
 vector.epsg
@@ -126,9 +126,9 @@ vector.inspire
 
 .. code-block::
 
-  +-- CZ_2018_DU001_3035_V1_0.gpkg          (Geopackage name),
+  +-- CZ_2012_DU001_3035_V1_0.gpkg          (Geopackage name),
   +-- Metadata/                             (Metadata subfolder),
-          +-- CZ_2018_DU001_3035_V1_0.xml   (INSPIRE XML metadata document)   
+          +-- CZ_2012_DU001_3035_V1_0.xml   (INSPIRE XML metadata document)   
 
 * The XML metadata document must be compliant with INSPIRE metadata specifications. 
 
@@ -215,7 +215,7 @@ Set of valid codes for attribute ``code_3_12``:
  831, 832, 833,
  841, 842
 
-Set of valid codes for attributes ``code_4_12``: 
+Set of valid codes for attribute ``code_4_12``: 
 
 .. code-block::
 
@@ -335,7 +335,6 @@ Feature satisfying exceptional requirements:
  Splitted change
  Areas related to change
  Flooded area 2012
- Flooded area 2018
  Different water level
 
 **Notes**:
