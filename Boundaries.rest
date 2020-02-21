@@ -89,10 +89,10 @@ When looking for the country AOI the ``countrycode`` in the name of the geodatab
 The spatial reference system (SRS) of the shapefile must match the spatial reference system of the delivery.
 
 
-Boundary for vector products - Natura 2000 and Riparian zones
--------------------------------------------------------------
+Boundary for vector products - all other vector products
+--------------------------------------------------------
 
-Every such product has associated one shapefile containing single polygon geometries covering all the AOIs.
+Every such product has associated one shapefile or geopackage containing single polygon geometries covering all the AOIs.
 The file must be named:
 
 .. code-block::
@@ -101,26 +101,18 @@ The file must be named:
 
 where ``product`` is an identifier of the product:
 
-* ``rpz`` for Riparian zones;
+* ``rpz`` for Riparian zones 2012;
+* ``rpz_2018`` for Riparian zones 2018;
 * ``n2k`` for Natura 2000.
+* ``ua``  for Urban Atlas 2012, Urban Atlas 2018, Urban Atlas 2018 STL
+* ``cz``  for Coastal Zones 2012 and Coastal Zones 2018
 
 A collection of all the features demarcating the area of particular AOI forms one *boundary unit*.
 What AOI the feature is part of is determined by the value of the dedicated attribute:
 
 * Riparian zones: ``du_id`` denoting delivery unit;
 * Natura 2000: ``id`` denoting Natura 2000 site.
+* Coastal zones: ``du`` denoting delivery unit;
+* Urban atlas: ``fua`` denoting functional urban area;
 
 As one delivery may elaborate more than one AOI, the datasource contains the same dedicated attribute which enables to identify the AOI particular feature is member of.
-
-
-Boundary for urban atlas
-------------------------
-
-Urban atlas products have boundary file included as part of the delivery.
-So, the v10 completeness check uses such included file and no external boundary file is needed.
-
-
-Notes
------
-
-Some files in the boundary package have legal restrictions (typically national boundary maps).
