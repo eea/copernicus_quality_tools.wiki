@@ -1,0 +1,68 @@
+###################
+Coastal zones 2012
+###################
+
+This product consists of a single status layer.
+
+The product definition contains following checks:
+
+.. contents:: Check configuration
+    :depth: 1
+
+*************
+vector.unzip
+*************
+
+**Check description**: Delivery file can be unzipped. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: The product must be delivered in a .zip file.
+
+**Note**: If the .zip file name starts with ``CZ_2012`` (e.g. ``CZ_2012_DU001_3035_V1_0.zip``), then the QC Tool will automatically recognize the product as ``Coastal Zones 2012``.
+
+*************
+vector.naming
+*************
+
+**Check description**: Naming is in accord with specification. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: The product must be in a geopackage (gpkg) with one layer or a geodatabase (gdb) with one feature class.
+
+
+Naming convention 
+=================
+
+The layer name must match expression:
+
+.. code-block::
+
+  cz_2012_<DELIVERY_UNIT>_3035_<VERSION> 
+
+where
+ * ``<DELIVERY_UNIT>`` is the code of the delivery unit, e.g. ``DU001``;  
+ * ``<VERSION>`` is the delivery version, e.g. ``V1_0``, ``V1_1``, ``V2_0``;  
+
+
+.. code-block::
+  
+  Example - Geopackage (.gpkg) delivery
+
+  +-- CZ_2012_DU001_3035_V1_0.gpkg.gpkg     (Geopackage name)
+      +-- CZ_2012_DU001_3035_V1_0           (Layer name) 
+
+
+
+.. code-block::
+
+  Example - Geodatabase (.gdb) delivery
+
+  +-- CZ_2012_DU001_3035_V1_0.gdb/     (Geodatabase name)
+      +-- CZ_2012_DU001_3035_V1_0/     (Feature dataset name)
+          +-- CZ_2012_DU001_3035_V1_0/ (Feature class name)
+
+**Note**: Layer naming is case-insensitive, both ``CZ_2012_DU001_3035_V1_0`` and ``cz_2012_du001_3035_v1_0`` are valid layer names.
+
+
