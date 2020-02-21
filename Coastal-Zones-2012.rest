@@ -86,7 +86,9 @@ Required attributes:
  * ``“area_ha“: “real“``, area of polygon in hectares
  
 
-Ignored attributes: ``“shape_area“``, ``“shape_length“``
+Ignored attributes: 
+ * ``“shape_area“``
+ * ``“shape_length“``
 
 **Note**: Attribute naming is case-insensitive, both ``CODE_1_12`` and ``code_1_12`` is a valid attribute names. Extra attributes not in ``Required`` and ``Ignored`` list are not allowed.
 
