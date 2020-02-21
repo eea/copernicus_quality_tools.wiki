@@ -133,3 +133,16 @@ vector.inspire
 
 * The INSPIRE compliance of the metadata is checked with the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
 
+*************
+vector.unique
+*************
+
+**Check description**: Unique attribute check. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:  
+The value in the column 'id' must be unique for each row in the attribute table. 
+
+Parameters:   
+ * ``unique_keys``: ``[“id“]``   
