@@ -456,7 +456,7 @@ vector.gap
 
 **Requirements**:
 AOI is defined by the boundary layer which is inherent part of the delivery. 
-Gaps check is not applicable to the change layer;
+Gaps check is not applicable to the change and STL products;
 
 
 vector.mmu
