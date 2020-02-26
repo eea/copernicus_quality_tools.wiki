@@ -75,20 +75,20 @@ vector.attribute
 **Requirements**: The layer must have required attributes with expected data type.
 
 Required attributes: 
- * ``“id“: “string“,``, unique feature identifier
+ * ``“id“: “string“, (length=50)``, unique feature identifier
  * ``“du“: “string“``, coastal zones delivery unit ID, should match the “du“ of AOI in the boundary package
- * ``“code_1_12“: “integer“``, LCLU class code level 1
- * ``“code_2_12“: “integer“``, LCLU class code level 2
- * ``“code_3_12“: “integer“``, LCLU class code level 3
- * ``“code_4_12“: “integer“``, LCLU class code level 4
- * ``“code_1_18“: “integer“``, LCLU class code level 1
- * ``“code_2_18“: “integer“``, LCLU class code level 2
- * ``“code_3_18“: “integer“``, LCLU class code level 3
- * ``“code_4_18“: “integer“``, LCLU class code level 4
- * ``“changecode“: “string“``, change code
- * ``“comment“: “string“``, MMU area size exception comment
+ * ``“code_1_12“: “integer“``, LCLU class code level 1, 2012
+ * ``“code_2_12“: “integer“``, LCLU class code level 2, 2012
+ * ``“code_3_12“: “integer“``, LCLU class code level 3, 2012
+ * ``“code_4_12“: “integer“``, LCLU class code level 4, 2012
+ * ``“code_1_18“: “integer“``, LCLU class code level 1, 2018
+ * ``“code_2_18“: “integer“``, LCLU class code level 2, 2018
+ * ``“code_3_18“: “integer“``, LCLU class code level 3, 2018
+ * ``“code_4_18“: “integer“``, LCLU class code level 4, 2018
  * ``“nodata_12“: “integer“``, indicator that polygon was not mapped in 2012 (0 or 1)
  * ``“nodata_18“: “integer“``, indicator that polygon was not mapped in 2018 (0 or 1)
+ * ``“comment“: “string“``, area size exception comment
+ * ``“changecode“: “string“``, "CODE4_12"_"CODE4_18" e.g. "2110_1111"
  * ``“area_ha“: “real“``, area of polygon in hectares
  
 
@@ -162,19 +162,19 @@ vector.enum
 
 **Optional check**, the check may be skipped.
 
-Set of valid codes for attribute ``nodata_12``:   
+Set of valid codes for attributes ``nodata_12`` and ``nodata_18``:   
 
 .. code-block::
 
  0, 1 
 
-Set of valid codes for attribute ``code_1_12``:   
+Set of valid codes for attributes ``code_1_12`` and ``code_1_18``:   
 
 .. code-block::
 
  0, 1, 2, 3, 4, 5, 6, 7, 8  
 
-Set of valid codes for attribute ``code_2_12``:   
+Set of valid codes for attributes ``code_2_12`` and ``code_2_18``:   
 
 .. code-block::
 
@@ -188,7 +188,7 @@ Set of valid codes for attribute ``code_2_12``:
  71, 72, 
  81, 82, 83, 84  
 
-Set of valid codes for attribute ``code_3_12``:  
+Set of valid codes for attributes ``code_3_12`` and ``code_3_18``:  
 
 .. code-block::
 
@@ -221,7 +221,7 @@ Set of valid codes for attribute ``code_3_12``:
  831, 832, 833,
  841, 842
 
-Set of valid codes for attribute ``code_4_12``: 
+Set of valid codes for attributes ``code_4_12`` and ``code_4_18``: 
 
 .. code-block::
 
@@ -258,6 +258,21 @@ Set of valid codes for attribute ``code_4_12``:
  8310, 8320, 8330,
  8410, 8420
 
+
+*****************
+vector.change
+*****************
+
+**Check description**: Features have distinct code in initial and final year.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+Features satisfying general requirements:   
+
+Feature has distinct code in ``code_4_12`` and ``code_4_18`` columns.
+
+
 *****************
 vector.singlepart
 *****************
@@ -292,25 +307,15 @@ Feature satisfying general requirements:
 vector.area
 ************
 
-**Check description**: Calculated area and value in the column 'area_ha' coincide. 
+**Check description**: Calculated area and value in the column ``area_ha`` coincide. 
 
 **Optional check**, the check may be skipped.
 
 **Requirements**: 
 
 * ``unit``: 10000, (value is in ha)
-* ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
+* ``tolerance``: 0.5 (calculated area and value in the column ``area_ha`` do not differ by more than 0.5 m2)
 
-***********
-vector.gap
-***********
-
-**Check description**: There is no gap in the AOI.
-
-**Optional check**, the check may be skipped.
-
-**Requirements**: 
-AOI is defined by the AOI file ``aoi_cz.gpkg`` in the boundary package. All areas in the AOI with ``du`` equal to ``du`` in the layer file name must be covered by polygons.
 
 ***********
 vector.mmu
@@ -328,11 +333,11 @@ Feature satisfying general requirements:
 * Feature of ``any other class`` having area >= 0.5 ha; 
 
 Feature satisfying exceptional requirements:  
-
-* Feature touching the boundary by a line and having area >= 0.1 ha;  
+ 
 * Linear feature (road, railway, river) touching another linear feature (road, railway, river) by line and having area >= 0.1 ha;
 * Urban feature (except linear features) touching touching road or railway feature and having area >= 0.25 ha;
-* Feature with one or more of the following comments in the ``comment_12`` attribute:
+* Feature having area >= 0.05 ha and participating in *complex change* if the total area of all the participating features is >= 0.5 ha;
+* Feature with one or more of the following comments in the ``comment`` attribute:
 
 .. code-block::
 
@@ -374,7 +379,7 @@ vector.neighbour
 
 **Requirements**:
 
-* All neighbouring features must have distinct ``code_4_12`` class code.
+* All neighbouring features must have distinct combination of (``code_4_12``, ``code_4_18``).
 
 ***************
 vector.overlap
