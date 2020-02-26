@@ -3,7 +3,6 @@ Coastal zones
 =============
 
 There are three products which can be run through the QC Tool: 
-
  * [[Coastal Zones 2012]] (cz_2012)
  * [[Coastal Zones 2018]] (cz_2018)
  * [[Coastal Zones Change 2012-2018]] (cz_change_2012_2018)
