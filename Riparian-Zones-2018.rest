@@ -2,7 +2,7 @@ Riparian Zones 2018 (RPZ_2018)
 
 Riparian Zones represent transitional areas occurring between land and freshwater ecosystems, characterised by distinctive hydrology, soil and biotic conditions and strongly influenced by the stream water. 
 
-Riparian Zones Land Cover/ Land Use layer (One product with one *combined rpz layer* containing status data for both 2012 and 2018) can be checked by using the QC Tool. 
+Riparian Zones Land Cover/ Land Use layer (One product with one **combined rpz layer** containing status data for both 2012 and 2018) can be checked by using the QC Tool. 
 
 
 Vector checks
@@ -30,7 +30,7 @@ vector.naming
 
 **Naming convention**: 
 
-The filename must match regex: 
+The layer name  must match regex: 
 
 ``^rpz_(?P<aoi_code>du[0-9]{3})[a-z]_lclu_2018_2012_v[0-9]{2}$``
 
