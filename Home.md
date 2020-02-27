@@ -41,6 +41,8 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
      * [[Coastal Zones 2018]]
      * [[Coastal Zones Change 2012-2018]]
   *  [[Riparian Zones]]
+     * [[Riparian Zones 2012]]
+     * [[Riparian Zones 2018]]
   *  [[Natura 2000]]
   *  [[HRL Small Woody Features: Vector Raster 5m]]
 * [[Raster products]]
