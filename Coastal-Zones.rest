@@ -2,6 +2,9 @@
 Coastal zones
 =============
 
+This is a new thematic hotspot product which monitors landscape dynamics in coastal zones in a spatially explicit manner. Thematic hotspot products are a set of very high spatial and thematic resolution LC/LU maps targeted at areas faced with specific environmental challenges and issues. 
+Coastal Zones product will cover all European coastal territory to a landward distance of 10 km. 
+
 There are three products which can be run through the QC Tool: 
  * [[Coastal Zones 2012]] (cz_2012)
  * [[Coastal Zones 2018]] (cz_2018)
