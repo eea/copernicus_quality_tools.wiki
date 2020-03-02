@@ -1,5 +1,5 @@
 ==============
-Riparian zones
+Riparian Zones
 ==============
 
 Riparian Zones represent transitional areas occurring between land and freshwater ecosystems, characterised by distinctive hydrology, soil and biotic conditions and strongly influenced by the stream water. 
