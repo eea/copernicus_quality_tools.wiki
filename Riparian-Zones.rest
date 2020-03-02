@@ -4,4 +4,4 @@ Riparian zones
 
 There are two products which can be run through the QC Tool: 
  * [[Riparian Zones 2012]] (rpz_2012) (product with single 2012 status layer)
- * [[Riparian Zones 2018]] (rpz_2018) (product with 2012-2018 combined layer)
+ * [[Riparian Zones 2012-2018]] (rpz_2018) (product with 2012-2018 combined layer)
