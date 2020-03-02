@@ -44,19 +44,34 @@
 
   * [[Vector products]]
 
-    * [[CORINE Land Cover 2006-2012]]
-    * [[CORINE Land Cover 2012-2018]]
-    * [[Natura 2000 2006-2012]]
-    * [[Natura 2000 2012-2018]]
-    * [[Riparian Zones 2012]]
-    * [[Riparian Zones 2012-2018]]
-    * [[Coastal Zones 2012]]
-    * [[Coastal Zones 2018]]
-    * [[Coastal Zones Change 2012-2018]]
-    * [[Urban Atlas 2012]]
-    * [[Urban Atlas 2018]]
-    * [[Urban Atlas Change 2012-2018]]
-    * [[Urban Atlas 2018 Street Tree Layer]]
+    * [[CORINE Land Cover]]
+
+      * [[CORINE Land Cover 2006-2012]]
+      * [[CORINE Land Cover 2012-2018]]
+
+    * [[Natura 2000]]
+
+      * [[Natura 2000 2006-2012]]
+      * [[Natura 2000 2012-2018]]
+
+    * [[Riparian Zones]]
+
+      * [[Riparian Zones 2012]]
+      * [[Riparian Zones 2012-2018]]
+
+    * [[Coastal Zones]]
+
+      * [[Coastal Zones 2012]]
+      * [[Coastal Zones 2018]]
+      * [[Coastal Zones Change 2012-2018]]
+
+    * [[Urban Atlas]]
+
+      * [[Urban Atlas 2012]]
+      * [[Urban Atlas 2018]]
+      * [[Urban Atlas Change 2012-2018]]
+      * [[Urban Atlas 2018 Street Tree Layer]]
+
     * [[HRL Small Woody Features: Vector Raster 5m]]
 
   * [[Raster products]]
