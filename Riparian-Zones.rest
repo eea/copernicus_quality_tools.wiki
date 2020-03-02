@@ -2,6 +2,10 @@
 Riparian zones
 ==============
 
+Riparian Zones represent transitional areas occurring between land and freshwater ecosystems, characterised by distinctive hydrology, soil and biotic conditions and strongly influenced by the stream water. 
+
 There are two products which can be run through the QC Tool: 
- * [[Riparian Zones 2012]] (rpz_2012) (product with single 2012 status layer)
- * [[Riparian Zones 2012-2018]] (rpz_2018) (product with 2012-2018 combined layer)
+ * [[Riparian Zones 2012]] (rpz_2012) (product with a single 2012 status layer)
+ * [[Riparian Zones 2012-2018]] (rpz_2018) (product with a 2012-2018 combined layer)
+
+Each product consists of a single layer and is uploaded to the QC Tool as a separate delivery.
