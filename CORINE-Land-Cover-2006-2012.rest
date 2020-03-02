@@ -2,7 +2,7 @@
 CORINE Land Cover 2006-2012
 ############################
 
-This product consists of a single status layer.
+This product consists of a single combined layer.
 
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clc2012.json>`_ contains following checks:
@@ -38,7 +38,7 @@ The filename must match regex (example layer: clc18):
 * the name must start with ‘clc2018’
 * followed by an AOI code: 
 
-   - The AOI codes allowed are: 
+  * The AOI codes allowed are: 
 
 
 .. code-block::
