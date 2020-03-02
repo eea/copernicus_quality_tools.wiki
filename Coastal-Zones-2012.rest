@@ -75,7 +75,7 @@ vector.attribute
 **Requirements**: The layer must have required attributes with expected data type.
 
 Required attributes: 
- * ``“id“: “string“,``, unique feature identifier
+ * ``“id“: “integer“,``, unique feature identifier
  * ``“du“: “string“``, coastal zones delivery unit ID, should match the “du“ of AOI in the boundary package
  * ``“code_1_12“: “integer“``, LCLU class code level 1
  * ``“code_2_12“: “integer“``, LCLU class code level 2
