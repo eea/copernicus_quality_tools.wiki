@@ -52,9 +52,8 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
      * [[Urban Atlas 2018]]
      * [[Urban Atlas Change 2012-2018]]
      * [[Urban Atlas 2018 Street Tree Layer]]
-
-
   *  [[HRL Small Woody Features: Vector Raster 5m]]
+
 * [[Raster products]]
   *  [[HRL Imperviousness]]
   *  [[HRL Tree Cover and Forest]]
