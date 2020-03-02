@@ -8,9 +8,9 @@ The Urban Atlas provides pan-European comparable land use and land cover data fo
 * Urban Atlas 2012: 785 FUAs covering EU28 + EFTA countries + West Balkans + Turkey 
 
 There are four products which can be run through the QC Tool: 
- * [[Urban Atlas 2012]] (UA2012)
- * [[Urban Atlas 2018]] (UA2018)
- * [[Urban Atlas Change 2012-2018]] (Change_2012_2018)
- * [[Urban Atlas 2018 Street Tree Layer]] (STL)
+ * [[Urban Atlas 2012]] (ua2012)
+ * [[Urban Atlas 2018]] (ua2018)
+ * [[Urban Atlas Change 2012-2018]] (ua_change_2012_2018)
+ * [[Urban Atlas 2018 Street Tree Layer]] (ua2018_stl)
 
 Each product consists of a single layer and is uploaded to the QC Tool as a separate delivery.
