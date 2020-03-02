@@ -1,30 +1,26 @@
+############################
 CORINE Land Cover 2012-2018
-===========================
+############################
 
-The CORINE Land Cover inventory was initiated in 1985 (reference year 1990), updates have been produced in 2000, 2006, 2012, and 2018. It consists of an inventory of land cover in 44 classes. Time series are complemented by change layers which highlights changes in land cover between two reference years. 
+This product consists of a single combined layer.
 
-The documentation is written with the following product as an example: ``CLC 2018``
 
-Each product contains the following layers: 
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clc2018.json>`_ contains following checks:
+    :depth: 1
 
-* Initial layer (e.g. clc12)
-* Reference layer (e.g. clc18)
-* Change layer (e.g. cha18)
 
-Vector checks
-=============
-
+*************
 vector.unzip
------------------
+*************
 
 **Check description**: Delivery file can be unzipped. 
 
 **Required check**, the check cannot be skipped. 
 
 
-
+*************
 vector.naming
--------------------
+*************
 
 **Check description**: Naming is in accord with specification. 
 
@@ -42,7 +38,7 @@ The filename must match regex (example layer: clc18):
 * the name must start with ‘clc2018’
 * followed by an AOI code: 
 
-   - The AOI codes allowed are: 
+  * The AOI codes allowed are: 
 
 
 .. code-block::
@@ -73,8 +69,10 @@ Naming example:
 Boundary source: ``clc/boundary_clc_{aoi_code}.shp``
 
 
+*************
 vector.attribute
----------------------
+*************
+
 
 **Check description**: Attribute table check. 
 
@@ -106,9 +104,10 @@ Additional attributes for particular layers:
    - ``chtype: string(length=1)``
 
 
-
+*************
 vector.epsg
-----------------
+*************
+
 
 **Check description**: CRS (Projection) check. 
 
@@ -173,16 +172,20 @@ vector.epsg
  TR: epsg code missing (Lambert Conformal Conic)
 
 
+*************
 vector.import2pg
------------------------
+*************
+
 
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
 
 
+*************
 vector.unique
--------------------
+*************
+
 
 **Check description**: Unique attribute check.  
 
@@ -194,8 +197,11 @@ The value in the column 'id' must be unique for each input/row.
 Parameters:   
  * “unique_keys“: [“id“];
 
+
+*************
 vector.enum
------------------
+*************
+
 
 **Check description**: Valid codes. 
 
@@ -215,8 +221,11 @@ Set of valid codes for ``initial layer`` (attribute ``code_12``) and ``reference
  999
 
 
+*************
 vector.change
-----------------------
+*************
+
+
 **Check description**: Features in Initial and Reference layers have different codes. 
 
 **Optional check**, the check may be skipped.
@@ -226,8 +235,10 @@ This check is applicable to the change layer only. Features having the same code
 Exception: CLC products take into account technical change. The feature is a member of technical change if it has chtype attribute set to T. Such features are then reported as an exception instead of an error. 
 
 
+*************
 vector.singlepart
-----------------------
+*************
+
 
 **Check description**: Singlepart polygon check. 
 
@@ -239,8 +250,10 @@ All layers of all vector products, feature satisfying general requirements:
 Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
 
 
+*************
 vector.geometry
-----------------------
+*************
+
 
 **Check description**: Geometries are valid. 
 
@@ -257,8 +270,10 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 ;
 
 
+*************
 vector.area
-------------------------
+*************
+
 
 **Check description**: Calculated area and value in the column 'area' coincide. 
 
@@ -270,8 +285,10 @@ vector.area
 * ``tolerance``: 0.001 (calculated area and value in the column 'area' do not differ by more than 0.001 m2)
 
 
+*************
 vector.gap
---------------
+*************
+
 
 **Check description**: There is no gap in the AOI. 
 
@@ -282,8 +299,10 @@ AOI is defined by boundary package. For every delivery the AOI represents partic
 Gaps check is not applicable to the change layer. 
 
 
+*************
 vector.mmu
-----------------
+*************
+
 
 **Check description**: Minimum mapping unit. 
 
@@ -309,8 +328,10 @@ Feature satisfying exceptional requirements:
    - Feature participating in a ``complex change`` if the total area of all the participating features is >= 5 ha;  
 
 
+*************
 vector.mmw
------------------
+*************
+
 
 **Check description**: Minimum mapping width. 
 
@@ -323,8 +344,10 @@ Feature satisfying general requirements:
 * Feature with minimum width greater than 100 metres  
 
 
+*************
 vector.overlap
--------------------
+*************
+
 
 **Check description**: No overlapping polygons. 
 
@@ -335,8 +358,10 @@ vector.overlap
 There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
 
 
+*************
 vector.neighbour
------------------------
+*************
+
 
 **Check description**: No neighbouring polygons with the same code. 
 
@@ -366,9 +391,10 @@ Contrary to most of checks, a feature may satisfy more requirement levels, in th
 The requirement level rules are similar to those of reference layer, the only difference is that by the class is actually meant a tuple of initial year class and reference year class.
 
 
-
+*************
 vector.inspire
-------------------
+*************
+
 
 **Check description**: Metadata. 
 
