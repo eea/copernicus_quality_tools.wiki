@@ -4,17 +4,29 @@ Vector products
 CORINE Land Cover
 -----------------
 
-See dedicated page [[CORINE Land Cover]]
+See dedicated pages: 
+
+* [[CORINE Land Cover 2006-2012]]
+* [[CORINE Land Cover 2012-2018]]
+
 
 Natura 2000
 -----------
 
-See dedicated page [[Natura 2000]]
+See dedicated pages: 
+
+* [[Natura 2000 2006-2012]]
+* [[Natura 2000 2012-2018]]
+
 
 Riparian Zones
 --------------
 
-See dedicated page [[Riparian Zones]]
+See dedicated pages: 
+
+* [[Riparian Zones 2006-2012]]
+* [[Riparian Zones 2012-2018]]
+
 
 Coastal Zones
 -------------
@@ -25,12 +37,21 @@ See dedicated pages:
 * [[Coastal Zones 2018]]
 * [[Coastal Zones Change 2012-2018]]
 
+
 Urban Atlas
 -----------
 
-See dedicated page [[Urban Atlas]]
+See dedicated pages: 
+
+* [[Urban Atlas 2012]]
+* [[Urban Atlas 2018]]
+* [[Urban Atlas 2012-2018]]
+* [[Urban Atlas 2018 Street Tree Layer]]
+
 
 Small Woody Features
 --------------------
 
-See dedicated page [[HRL Small Woody Features: Vector Raster 5m]]
+See dedicated page: 
+
+* [[HRL Small Woody Features: Vector Raster 5m]]
