@@ -1,5 +1,5 @@
-URBAN ATLAS 2012-2018
-=====================
+URBAN ATLAS CHANGE 2012-2018
+============================
 
 The Urban Atlas provides pan-European comparable land use and land cover data for Functional Urban Areas (FUA). 
 
