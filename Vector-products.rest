@@ -1,7 +1,7 @@
 Vector products
 ===============
 
-CORINE Land Cover
+[[CORINE Land Cover]]
 -----------------
 
 See dedicated pages: 
@@ -10,7 +10,7 @@ See dedicated pages:
 * [[CORINE Land Cover 2012-2018]]
 
 
-Natura 2000
+[[Natura 2000]]
 -----------
 
 See dedicated pages: 
@@ -19,7 +19,7 @@ See dedicated pages:
 * [[Natura 2000 2012-2018]]
 
 
-Riparian Zones
+[[Riparian Zones]]
 --------------
 
 See dedicated pages: 
@@ -28,7 +28,7 @@ See dedicated pages:
 * [[Riparian Zones 2012-2018]]
 
 
-Coastal Zones
+[[Coastal Zones]]
 -------------
 
 See dedicated pages:
@@ -38,7 +38,7 @@ See dedicated pages:
 * [[Coastal Zones Change 2012-2018]]
 
 
-Urban Atlas
+[[Urban Atlas]]
 -----------
 
 See dedicated pages: 
