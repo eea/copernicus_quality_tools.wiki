@@ -163,46 +163,6 @@ vector.enum
 
 **Requirements**:
 
-1. Urban Atlas 2012 status (UA)… revised layer
-
-Set of valid codes for attribute ``code_2012``:   
-
-.. code-block::
-
- 11100, 11210, 11220, 11230, 11240, 11300,  
- 12100, 12210, 12220, 12230, 12300, 12400,  
- 13100, 13300, 13400,  
- 14100, 14200,  
- 21000, 22000, 23000, 24000, 25000,  
- 31000, 32000, 33000  
- 40000,  
- 50000,  
- 91000, 92000;  
- 
-2. Urban Atlas 2018 status (UA)… reference layer
-
-Set of valid codes for attribute ``code_2018``:   
-
-.. code-block::
-
- 11100, 11210, 11220, 11230, 11240, 11300,  
- 12100, 12210, 12220, 12230, 12300, 12400,  
- 13100, 13300, 13400,  
- 14100, 14200,  
- 21000, 22000, 23000, 24000, 25000,  
- 31000, 32000, 33000  
- 40000,  
- 50000,  
- 91000, 92000;  
-
-3. 	Street Tree Layer 2018 (STL)
-
-Set of valid codes for ``stl`` :   
-
-``0, 1, 91000, 92000``
-
-4. Urban Atlas Change 2012-2018… change layer
-
 Set of valid codes for attribute ``code_2012``:  
 
 .. code-block::
@@ -343,42 +303,6 @@ vector.mmu
 
 **Requirements**:  
 
-1) Urban Atlas 2012 status (UA)... revised layer & 2) Urban Atlas 2018 status... reference layer
-
-Feature satisfying general requirements:  
-
-* Feature of the class 1.2.2.x;  
-* Feature of the class 1 having area >= 2500 m2;  
-* Feature of the class 2-5 having area >= 10000 m2;  
-* Feature of the class 9;  
-
-Feature satisfying exceptional requirements:  
-
-* Feature touching a feature of the class 9 by a line;  
-* Feature touching the boundary by a line and having area >= 100m2;
-* Feature with one of the following comments in the COMMENT attribute:
-
-.. code-block::
-
-  Area size exception (at Urban Atlas FUA boundary)
-  Area size exception (at Urban Atlas FUA boundary); Areas related to boundary update
-  Area size exception (at Urban Atlas FUA boundary); Areas related to change
-  Area size exception (inside Urban Atlas FUA boundary)
-  Area size exception (inside Urban Atlas FUA boundary); Areas related to change
-
-
-Feature satisfying warning requirements:  
-
-* Feature touching a feature of the class 1.2.2.x by a line and having area >= 500m2;  
-* Feature touching a feature of the class 1.2.2.x by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
-
-3) Street Tree Layer 2018 (STL)  
-
-* mmu: 500 m2
-The mmu within the STL layer only apply to polygons with code = 1. 
-
-4) Urban Atlas Change 2012-2018... change layer
-
 Feature satisfying general requirements:  
 
 * Feature of the class 1 in the final year having area >= 1000 m2;  
@@ -395,27 +319,6 @@ Feature satisfying exceptional requirements:
   Area size exception (at Urban Atlas FUA boundary); Areas related to change
   Area size exception (inside Urban Atlas FUA boundary)
   Area size exception (inside Urban Atlas FUA boundary); Areas related to change
-
-
-*************
-vector.mmw
-*************
-
-**Check description**: Minimum mapping width. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-1) Urban Atlas 2012 status (UA)… revised layer & 2) Urban Atlas 2018 status (UA)… reference layer
- 
-Feature satisfying general requirements:   
-
-* Feature with minimum width greater than 10 metres  
-
-Feature satisfying exceptional requirements:   
-
-* Linear structures (class 1.2.2.x) having a minimum width smaller than 10 m over a distance of up to 50 m. ;
 
 
 *************
