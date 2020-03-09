@@ -399,25 +399,37 @@ vector.mmu
 
 **Optional check**, the check may be skipped.
 
-**Requirements**:  The minimum mapping unit is 0.5 ha. 
+**Requirements**:  
 
-There are several exceptions: 
+Feature satisfying general requirements:  
 
-1) If one of the following values is present in the ``maes_4_18`` column [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400], the minimum mapping unit is 0.25 ha. This is relevant for the urban areas. 
+* The minimum mapping unit is 0.5 ha
 
-2) If one of the following values is present in the ``maes_4_18`` column [1210, 1220, 6220, 9110, 9120], the minimum mapping unit is 0.1 ha. This is relevant for the linear features. 
+  .. code-block::
 
-3) If one of the following comments is present in the ``comment_18`` column: [``Area size exception (inside RZ_AoI / outside UA Core Region)``, ``Area size exception (at RZ_AoI / UA Core Region boundary)``], the rule of minimum mapping unit does not apply. 
+   area_column_name: area_ha = 0.5
 
-4) If one of the following values is present in the ``ua_18`` column: [``UA2018``, ``UA2012``, ``NoData``], the rule of minimum mapping unit does not apply.
+Feature satisfying exceptional requirements: 
 
+* If one of the following values is present in the ``maes_4_18`` column [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400], the minimum mapping unit is 0.25 ha. This is relevant for the urban areas. 
 
-* ``area_column_name``: ``area_ha``
-* ``area_ha``: 0.5
-* ``code_column_name``: ``maes_4_18``
-* ``urban_feature_codes``: [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400]
-* ``linear_feature_codes``: [1210, 1220, 6220, 9110, 9120]
-* ``comment_18``: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)]
+  .. code-block::
+
+   code_column_name: maes_4_18
+   urban_feature_codes: [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400]
+   urban_area_ha: 0.25
+
+* If one of the following values is present in the ``maes_4_18`` column [1210, 1220, 6220, 9110, 9120], the minimum mapping unit is 0.1 ha. This is relevant for the linear features. 
+
+  .. code-block::
+
+   code_column_name: maes_4_18
+   linear_feature_codes: [1210, 1220, 6220, 9110, 9120]
+   linear_area_ha: 0.1
+
+* If one of the following comments is present in the ``comment_18`` column: [``Area size exception (inside RZ_AoI / outside UA Core Region)``, ``Area size exception (at RZ_AoI / UA Core Region boundary)``], the rule of minimum mapping unit does not apply. 
+
+* If one of the following values is present in the ``ua_18`` column: [``UA2018``, ``UA2012``, ``NoData``], the rule of minimum mapping unit does not apply.
 
 ---------------
 
