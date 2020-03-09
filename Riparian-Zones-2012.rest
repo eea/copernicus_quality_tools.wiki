@@ -1,26 +1,25 @@
-Riparian Zones 2012 (RPZ_2012)
+####################################
+Riparian Zones 2012-2018 (RPZ_2018)
+####################################
 
-Riparian Zones represent transitional areas occurring between land and freshwater ecosystems, characterised by distinctive hydrology, soil and biotic conditions and strongly influenced by the stream water. 
-
-Riparian Zones Land Cover/ Land Use layer 2012 product contains a *single status layer*.
+This product consists of a single status layer.
 
 
-Vector checks
-=============
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/rpz_2012.json>`_ contains following checks:
+    :depth: 1
 
-#############
+*************
 vector.unzip
-#############
+*************
 
 **Check description**: Delivery file can be unzipped. 
 
 **Required check**, the check cannot be skipped. 
 
--------------------
 
-#############
+*************
 vector.naming
-#############
+*************
 
 **Check description**: Naming is in accord with specification. 
 
@@ -45,11 +44,10 @@ The boundary source is: ``boundary_rpz.shp``
 Example of filename: 
 ``rpz_du003_lclu2012_v01.gdb``
 
-----------------
 
-#############
+*************
 vector.attribute
-#############
+*************
 
 **Check description**: Attribute table check. 
 
@@ -73,11 +71,10 @@ Attributes to be ignored:
  * ``“shape_area“``
  * ``“shape_length“``
 
----------------
 
-#############
+*************
 vector.epsg
-#############
+*************
 
 **Check description**: CRS (Projection) check. 
 
@@ -87,21 +84,19 @@ vector.epsg
 
 The vector must be assigned spatial reference system EPSG: 3035 (ETRS89 ETRS-LAEA equal-area projection);
 
----------------
 
-#############
+*************
 vector.import2pg
-#############
+*************
 
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
 
---------------------
 
-#############
+*************
 vector.inspire
-#############
+*************
 
 **Check description**: Metadata. 
 
@@ -111,11 +106,10 @@ vector.inspire
 
 All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
------------------
 
-#############
+*************
 vector.unique
-#############
+*************
 
 **Check description**: Unique attribute check.  
 
@@ -127,11 +121,10 @@ The value in the column 'id' must be unique for each input/row.
 Parameters:   
  * ``"unique_keys": [“id“]``;
 
----------------------
 
-#############
+*************
 vector.enum
-#############
+*************
 
 **Check description**: Valid codes. 
 
@@ -205,12 +198,9 @@ There is an exception:
 If a non-NULL value is present in the ``ua`` column, the rule of valid codes does not apply.
 
 
---------------------
-
-
-#############
+*************
 vector.singlepart
-#############
+*************
 
 **Check description**: Singlepart polygon check. 
 
@@ -221,11 +211,10 @@ All features satisfying general requirements:
 
 Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
 
----------------------
 
-#############
+*************
 vector.geometry
-#############
+*************
 
 **Check description**: Geometries are valid. 
 
@@ -241,11 +230,10 @@ Feature satisfying general requirements:
 NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
 ;
 
----------------
 
-#############
+*************
 vector.area
-#############
+*************
 
 **Check description**: Calculated area and value in the column 'area' coincide. 
 
@@ -256,11 +244,10 @@ vector.area
 * ``unit``: 10000, (value is in ha)
 * ``tolerance``: 0.001 (calculated area and value in the column 'area' do not differ by more than 0.001 ha)
 
------------------
 
-#############
+*************
 vector.gap
-#############
+*************
 
 **Check description**: There is no gap in the AOI within each boundary unit.  
 
@@ -270,11 +257,10 @@ vector.gap
 
 * ``boundary_unit_column_name``: ``du_id``
 
-------------------
 
-#############
+*************
 vector.mmu
-#############
+*************
 
 **Check description**: Minimum mapping unit. 
 
@@ -311,11 +297,10 @@ Feature satisfying exceptional requirements:
 * If one of the following comments is present in the ``comment`` column: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)], the rule of minimum mapping unit does not apply. 
 * If a non-null value is present in the ``ua`` column, the rule of minimum mapping unit does not apply.
 
----------------
 
-#############
+*************
 vector.mmw
-#############
+*************
 
 **Check description**: Minimum mapping width. 
 
@@ -327,11 +312,10 @@ Feature satisfying general requirements:
 
 * Feature with minimum width greater than 10 metres  
 
-------------------
 
-#############
+*************
 vector.overlap
-#############
+*************
 
 **Check description**: No overlapping polygons. 
 
@@ -341,11 +325,10 @@ vector.overlap
 
 There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
 
--------------------
 
-#############
+*************
 vector.neighbour
-#############
+*************
 
 **Check description**: No neighbouring polygons with the same code. 
 
