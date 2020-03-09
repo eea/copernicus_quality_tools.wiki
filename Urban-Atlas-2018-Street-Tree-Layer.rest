@@ -35,79 +35,6 @@ Each product also include 2 documents in pdf format:
 
 **Naming convention**: 
 
-*1) Urban Atlas 2012 status (UA)... revised layer*
-
-If the delivery is in Geopackage format, filename must match regex: 
-
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>_UA2012.gpkg     (Geopackage name),      e.g.: DK001L2_KOBENHAVN_UA2012.gpkg
-      +-- <FUAcode>_<FUAname>_UA2012      (Layer name),           e.g.: DK001L2_KOBENHAVN_UA2012 
-
-If the delivery is in Geodatabase format, filename must match regex: 
-
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>_UA2012.gdb/      (Geodatabase name),      e.g.: DK001L2_KOBENHAVN_UA2012.gdb/  
-      +-- <FUAcode>_<FUAname>_UA2012/      (Feature dataset name),  e.g.: DK001L2_KOBENHAVN_UA2012/  
-          +-- <FUAcode>_<FUAname>_UA2012   (Feature class name),    e.g.: DK001L2_KOBENHAVN_UA2012  
-
-where
- * <FUAcode> is the code of the functional urban area;  
- * <FUAname> is the name of the functional urban area;  
-
-The filename must match regex:
-
-``^(?P<aoi_code>[a-z]{2}[0-9]{3}L[0-9]{1})_.*_ua2012(_revised)?$``
-
-* the name must start with an 'aoi code' which consists of: 
-   - 2 letters
-   - 3 numbers
-   - letter 'L'
-   - 1 number
-* the name must end with ``_ua2012`` or ``_ua2012_revised``
-
-Example of filename: 
-``DK001L2_UA2012.gdb`` or ``DK001L2_UA2012.gpkg``
-
-
-*2) Urban Atlas 2018 status (UA)... reference layer*
-
-If the delivery is in Geopackage format, filename must match regex: 
-
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>_UA2018.gpkg     (Geopackage name),      e.g.: DK001L2_KOBENHAVN_UA2018.gpkg 
-      +-- <FUAcode>_<FUAname>_UA2018      (Layer name),           e.g.: DK001L2_KOBENHAVN_UA2018 
-
-If the delivery is in Geodatabase format, filename must match regex: 
-
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>_UA2018.gdb/      (Geodatabase name),      e.g.: DK001L2_KOBENHAVN_UA2018.gdb/ 
-      +-- <FUAcode>_<FUAname>_UA2018/      (Feature dataset name),  e.g.: DK001L2_KOBENHAVN_UA2018
-          +-- <FUAcode>_<FUAname>_UA2018   (Feature class name),    e.g.: DK001L2_KOBENHAVN_UA2018
-
-where
- * <FUAcode> is the code of the functional urban area;  
- * <FUAname> is the name of the functional urban area;  
-
-The filename must match regex:
-
-``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018$``
-
-* the name must start with an 'aoi code' which consists of: 
-   - 2 letters
-   - 3 numbers
-   - letter 'L'
-   - 1 number
-* the name must end with '_ua2018'
-
-Example of filename: 
-``DK001L2_UA2018.gdb`` or ``DK001L2_UA2018.gpkg``
-
-*3) Street Tree Layer 2018*
-
 The filename without extension must match regex:
 
 ``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018_stl$``
@@ -122,41 +49,6 @@ The filename without extension must match regex:
 Example of filename: 
 ``DK001L2_UA2018_stl.gdb``or ``DK001L2_UA2018_stl.gpkg``
 
-*4) Urban Atlas Change 2012-2018... change layer*
-
-If the delivery is in geopackage format, the filename must match regex: 
-
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>_Change_2012_2018.gpkg     (Geopackage name),      e.g.: DK001L2_KOBENHAVN_Change_2012_2018.gpkg
-      +-- <FUAcode>_<FUAname>_Change_2012_2018      (Layer name),  e.g.: DK001L2_KOBENHAVN_Change_2012_2018
-
-If the delivery is in geodatabase format, the filename must match regex: 
-
-.. code-block::
-
-  +-- <FUAcode>_<FUAname>_Change_2012_2018.gdb/      (Geodatabase name),      e.g.: DK001L2_KOBENHAVN_Change_2012_2018.gdb/
-      +-- <FUAcode>_<FUAname>_Change_2012_2018/      (Feature dataset name),  e.g.: DK001L2_KOBENHAVN_Change_2012_2018/
-          +-- <FUAcode>_<FUAname>_Change_2012_2018   (Feature class name),    e.g.: DK001L2_KOBENHAVN_Change_2012_2018
-
-where:
-  * ``<FUAcode>`` is the code of the functional urban area,
-  * ``<FUAname>`` is the name of the functional urban area,
-
-The filename must match regex:
-
-``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_Change_2012_2018$``
-
-* the name must start with an 'aoi code' which consists of: 
-   - 2 letters
-   - 3 numbers
-   - letter 'L'
-   - 1 number
-* the name must end with '_Change_2012_2018'
-
-Example of filename: 
-``DK001L2_Change_2012_2018.gdb`` or ``DK001L2_Change_2012_2018.gpkg``
-
 
 *************
 vector.attribute
@@ -167,40 +59,6 @@ vector.attribute
 **Required check**, the check cannot be skipped. 
 
 **Requirements**: 
-1. Urban Atlas 2012 status (UA)... revised layer
-
-Required attributes: 
- * ``“country“: “string“, (length=50)``, country 2-letter code, e.g. DK
- * ``“fua_name“: “string“``, 
- * ``“fua_code“: “string“``, 
- * ``“code_2012“: “string“``, (length=7), LULC class, e.g. 50000
- * ``“class_2012“: “string“``,
- * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
- * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
- * ``“perimeter“: “real“``, 
- * ``“area“: “real“``, 
- * ``“comment“: “string“``, MMU area size exception comments.
-
-
-Ignored: ``“shape_area“``, ``“shape_length“``
-
-2.Urban Atlas 2018 status (UA)... reference layer
-
-Required attributes: 
- * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
- * ``“fua_name“: “string“``, 
- * ``“fua_code“: “string“``, 
- * ``“code_2018“: “string“``, (length=7), LULC class, e.g. 50000
- * ``“class_2018“: “string“``, 
- * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
- * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
- * ``“perimeter“: “real“``, 
- * ``“area“: “real“``, 
- * ``“comment“: “string“``, MMU area size exception comments.
-
-Ignored: ``“shape_area“``, ``“shape_length“``
-
-3. Street Tree Layer 2018 (STL)
 
 Required attributes: 
  * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
@@ -209,24 +67,6 @@ Required attributes:
  * ``“stl“: “integer“``, 
  * ``“perimeter“: “real“``, 
  * ``“area“: “real“``, 
-
-Ignored: ``“shape_area“``, ``“shape_length“``
-
-4. Urban Atlas Change 2012-2018... change layer
-
-Required attributes: 
- * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
- * ``“fua_name“: “string“``, 
- * ``“fua_code“: “string“``, 
- * ``“code_2012“: “string“``, (length=7), LULC class, e.g. 50000
- * ``“class_2012“: “string“``, 
- * ``“code_2018“: “string“``, (length=7), LULC class, e.g. 50000
- * ``“class_2018“: “string“``, 
- * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
- * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
- * ``“perimeter“: “real“``, 
- * ``“area“: “real“``,
- * ``“comment“: “string“``, MMU area size exception comments. 
 
 Ignored: ``“shape_area“``, ``“shape_length“``
 
