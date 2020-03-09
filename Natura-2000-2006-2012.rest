@@ -1,23 +1,26 @@
+#####################
 NATURA 2000 2006-2012
-=====================
+#####################
 
-Natura 2000 is a network of core breeding and resting sites for rare and threatened species, as well as for some rare natural habitat types which are protected in their own right. It stretches across all 28 EU countries, both on land and at sea. The aim of the network is to ensure long-term survival of Europe's most valuable and threatened species and habitats that are listed under the Birds Directive and the Habitats Directive. 
+This product consists of a single combined layer.
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/n2k.json>`_ contains following checks:
+    :depth: 1
 
 
-Vector checks
-=============
-
-
+*************
 vector.unzip
------------------
+*************
 
 **Check description**: Delivery file can be unzipped. 
 
 **Required check**, the check cannot be skipped. 
 
 
+*************
 vector.naming
--------------------
+*************
+
 
 **Check description**: Naming is in accord with specification. 
 
@@ -49,8 +52,10 @@ Naming example:
 Boundary source: ``boundary_n2k.shp``
 
 
+*************
 vector.attribute
----------------------
+*************
+
 
 **Check description**: Attribute table check. 
 
@@ -79,8 +84,10 @@ Required attributes:
  * ``“area_ha“: “Double“``, area in hectare; 
 
 
+*************
 vector.epsg
-----------------
+*************
+
 
 **Check description**: CRS (Projection) check. 
 
@@ -91,16 +98,20 @@ vector.epsg
 * The vector must be assigned spatial reference system EPSG: 3035 (ETRS89 ETRS-LAEA equal-area projection);
 
 
+*************
 vector.import2pg
------------------------
+*************
+
 
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
 
 
+*************
 vector.unique
--------------------
+*************
+
 
 **Check description**: Unique attribute check.  
 
@@ -112,8 +123,11 @@ The value in the column 'uid' must be unique for each input/row.
 Parameters:   
  * “unique_keys“: [“uid“];
 
+
+*************
 vector.enum
------------------
+*************
+
 
 **Check description**: Valid codes. 
 
@@ -209,8 +223,10 @@ Set of valid codes for attribute ``maes_4_n2k``:
  10000   
 
 
+*************
 vector.singlepart
-----------------------
+*************
+
 
 **Check description**: Singlepart polygon check. 
 
@@ -222,8 +238,9 @@ All layers of all vector products, feature satisfying general requirements:
 Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
 
 
+*************
 vector.geometry
-----------------------
+*************
 
 **Check description**: Geometries are valid. 
 
@@ -240,8 +257,9 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 ;
 
 
+*************
 vector.area
------------
+*************
 
 **Check description**: Calculated area and value in the column 'area' coincide. 
 
@@ -253,8 +271,10 @@ vector.area
 * ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
+*************
 vector.gap
-----------
+*************
+
 
 **Check description**: There is no gap in the AOI. 
 
@@ -264,8 +284,10 @@ vector.gap
 AOI is defined by boundary package. AOI represents the union of all Buffered Natura 2000 sites. The value of ‘id’ attribute indicates the Natura 2000 site the feature is covered by. For every delivery there is a contract fixing the set of sites the delivery should supply. 
 
 
+*************
 vector.mmu
-----------------
+*************
+
 
 **Check description**: Minimum mapping unit. 
 
@@ -300,8 +322,10 @@ Notes:
  * There may be multiple comments in the "comment_18" attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
 
 
+*************
 vector.mmw
------------------
+*************
+
 
 **Check description**: Minimum mapping width. 
 
@@ -314,8 +338,10 @@ Feature satisfying general requirements:
 * Feature with minimum width greater than 10 metres  
 
 
+*************
 vector.overlap
--------------------
+*************
+
 
 **Check description**: No overlapping polygons. 
 
@@ -326,8 +352,11 @@ vector.overlap
 There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
 
 
+*************
 vector.neighbour
------------------------
+*************
+
+
 
 **Check description**: No neighbouring polygons with the same code. 
 
@@ -340,8 +369,9 @@ Feature satisfying general requirements:
 * Feature has no neighbouring feature of the same classes recorded in attributes maes_4_06 and maes_4_12; 
 
 
+*************
 vector.inspire
-------------------
+*************
 
 **Check description**: Metadata. 
 
