@@ -1,30 +1,38 @@
+######################################
+Small Woody Features: Vector Raster 5 m
+######################################
+
 Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
 
-The product is composed of exactly one vector layer and one raster layer.
+This product consists of two layers: one vector layer and one raster layer.
+
 The vector layer must be provided either in shapefile format or geodatabase format.
 The raster layer must be provided in GeoTIFF format.
 
 
-AOIs
-====
+AOIs:
 
 .. image:: https://github.com/eea/copernicus_quality_tools/blob/master/documentation/Divisions_of_the_large_regions.png
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/swf_2015_vec_ras.json>`_ contains following checks:
+    :depth: 2
 
 
 Raster checks
 =============
 
-
+*************
 raster.unzip
-------------
+*************
 
 **Check description**: Delivery file can be unzipped
 
 **Required check**, the check cannot be skipped.
 
 
+*************
 raster.naming
--------------
+*************
 
 **Check description**: Naming is in accord with specification
 
@@ -45,8 +53,9 @@ raster.naming
   * example of filename: ``swf_2015_005m_PL_03035_71_v1_1.tif``;
 
 
+*************
 raster.format
--------------
+*************
 
 **Check description**: Delivery content uses specific file format.
 
@@ -57,8 +66,9 @@ raster.format
 * the raster file must be GeoTIFF;
 
 
+*************
 raster.epsg
------------
+*************
 
 **Check description**: Raster uses specific EPSG code.
 
@@ -69,8 +79,9 @@ raster.epsg
 * the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
 
 
+*************
 raster.pixel_size
------------------
+*************
 
 **Check description**: Pixel has specific size.
 
@@ -81,8 +92,9 @@ raster.pixel_size
 * the pixel size must be exactly 5m;
 
 
+*************
 raster.origin
--------------
+*************
 
 **Check description**: Bounding box upper left corner is positioned on grid.
 
@@ -93,8 +105,9 @@ raster.origin
 * upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
 
 
+*************
 raster.bit_depth
-----------------
+*************
 
 **Check description**: Raster datatype is of specific bit depth.
 
@@ -105,8 +118,9 @@ raster.bit_depth
 * the pixel type must be Byte (8 bits per sample);
 
 
+*************
 raster.compress
----------------
+*************
 
 **Check description**: Raster uses specific compression formats.
 
@@ -117,8 +131,9 @@ raster.compress
 * the tiff file must use LZW compression;
 
 
+*************
 raster.value
-------------
+*************
 
 **Check description**: Pixels have specific values.
 
@@ -129,8 +144,9 @@ raster.value
 * the value of the pixel must be from the set ``0, 1, 2, 3, 254, 255``.
 
 
+*************
 raster.gap
-----------
+*************
 
 **Check description**: There is no gap in the AOI.
 
@@ -141,8 +157,9 @@ raster.gap
 * there must not be a pixel with value ``255`` inside AOI;
 
 
+*************
 raster.color
-------------
+*************
 
 **Check description**: Colour table is in accord with specification
 
@@ -162,17 +179,18 @@ raster.color
 Vector checks
 =============
 
-
+*************
 vector.unzip
-------------
+*************
 
 **Check description**: Delivery file can be unzipped.
 
 **Required check**, the check cannot be skipped.
 
 
+*************
 vector.naming
--------------
+*************
 
 **Check description**: Naming is in accord with specification.
 
@@ -193,8 +211,9 @@ vector.naming
   * example of layer name: ``swf_2015_vec_PL_03035_71_v1_1``;
  
 
+*************
 vector.attribute
-----------------
+*************
 
 **Check description**: Attribute table is composed of prescribed attributes.
 
@@ -216,8 +235,9 @@ vector.attribute
 * other attributes are not allowed;
 
 
+*************
 vector.epsg
------------
+*************
 
 **Check description**: Layers use specific EPSG codes.
 
@@ -228,16 +248,18 @@ vector.epsg
 * the layer must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
 
 
+*************
 vector.import2pg
-----------------
+*************
 
 **Check description**: The layers can be imported into PostGIS database.
 
 **Required check**, the check cannot be skipped.
 
 
+*************
 vector.enum
------------
+*************
 
 **Check description**: Features use specific codes in specific attributes.
 
@@ -249,8 +271,10 @@ vector.enum
 * feature having other value or empty value or null value is reported as error;
 
 
+
+*************
 vector.singlepart
------------------
+*************
 
 **Check description**: All geometries are singlepart.
 
@@ -262,8 +286,10 @@ vector.singlepart
 * the geometry may contain holes;
 
 
+
+*************
 vector.geometry
----------------
+*************
 
 **Check description**: The geometries are valid.
 
@@ -274,8 +300,10 @@ vector.geometry
 * feature having invalid geometry is reported as error, see `ST_IsValid() <https://postgis.net/docs/ST_IsValid.html>`__;
 
 
+
+*************
 vector.area
------------
+*************
 
 **Check description**: Area attribute has correct values.
 
@@ -287,8 +315,10 @@ vector.area
 * the value of the attribute is compared against the result of `ST_Area() <https://postgis.net/docs/ST_Area.html>`__;
 * the tolerance is set to 0.001m2;
 
+
+*************
 vector.layer_area
------------------
+*************
 
 **Check description**: Vector and raster layer have similar area.
 
@@ -301,8 +331,9 @@ vector.layer_area
 * difference between 0.05% and 0.5% results in warning;
 
 
+*************
 vector.compactness
-------------------
+*************
 
 **Check description**: Linear and patchy features have appropriate compactness coefficient.
 
@@ -315,8 +346,9 @@ vector.compactness
 * ``compactness = 4 x pi x (area / perimeter ** 2)``;
 
 
+*************
 vector.mmu
-----------
+*************
 
 **Check description**: minimum mapping unit.
 
@@ -327,8 +359,9 @@ vector.mmu
 * feature of code ``2`` having area <200m2 is reported as error;
 
 
+*************
 vector.mxmu
------------
+*************
 
 **Check description**: maximum mapping unit.
 
@@ -339,8 +372,9 @@ vector.mxmu
 * feature of code ``2`` having area >5000m2 is reported as error;
 
 
+*************
 vector.mmw
-----------
+*************
 
 **Check description**: minimum mapping width.
 
@@ -353,8 +387,9 @@ vector.mmw
 * the buffer size is 10 / 2 m;
 
 
+*************
 vector.mxmw
------------
+*************
 
 **Check description**: maximum mapping width.
 
@@ -367,8 +402,9 @@ vector.mxmw
 * the buffer size is 30 / 2 m;
 
 
+*************
 vector.mml
-----------
+*************
 
 **Check description**: minimum mapping length.
 
@@ -381,8 +417,9 @@ vector.mml
 * only features of code ``1`` are checked;
 
 
+*************
 vector.overlap
---------------
+*************
 
 **Check description**: there is no couple of overlapping polygons.
 
@@ -393,8 +430,9 @@ vector.overlap
 * feature having part of its interior common with other feature is reported as error;
 
 
+*************
 vector.neighbour
-----------------
+*************
 
 **Check description**: there is no couple of neighbouring polygons having the same code.
 
@@ -405,8 +443,9 @@ vector.neighbour
 * feature having neighbouring feature of the same code is reported as error;
 
 
+*************
 vector.inspire
---------------
+*************
 
 **Check description**: metadata are in accord with INSPIRE specification.
 
