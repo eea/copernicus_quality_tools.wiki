@@ -1,32 +1,26 @@
-URBAN ATLAS 2018 Street Tree Layer
-==================================
+##################################
+Urban Atlas 2018 Street Tree Layer
+##################################
 
-The Urban Atlas provides pan-European comparable land use and land cover data for Functional Urban Areas (FUA). 
+This product consists of a single status layer.
 
-* Urban Atlas 2006: 319 FUAs with more than 100,000 inhabitants  
-* Urban Atlas 2012: 785 FUAs covering EU28 + EFTA countries + West Balkans + Turkey  
-
-There are four products which can be run through the QC Tool: 
- * 1: Urban Atlas 2012 status (UA2012)
- * 2: Urban Atlas 2018 status (UA2018)
- * 3: Street Tree Layer 2018 (STL)
- * 4: Urban Atlas Change 2012-2018 (Change_2012_2018)
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/ua2018_stl.json>`_ contains following checks:
+    :depth: 1
 
 
-Vector checks
-=============
-
-
+*************
 vector.unzip
------------------
+*************
 
 **Check description**: Delivery file can be unzipped. 
 
 **Required check**, the check cannot be skipped. 
 
 
+
+*************
 vector.naming
--------------------
+*************
 
 **Check description**: Naming is in accord with specification. 
 
@@ -164,8 +158,9 @@ Example of filename:
 ``DK001L2_Change_2012_2018.gdb`` or ``DK001L2_Change_2012_2018.gpkg``
 
 
+*************
 vector.attribute
----------------------
+*************
 
 **Check description**: Attribute table check. 
 
@@ -235,8 +230,10 @@ Required attributes:
 
 Ignored: ``“shape_area“``, ``“shape_length“``
 
+
+*************
 vector.epsg
-----------------
+*************
 
 **Check description**: CRS (Projection) check. 
 
@@ -247,15 +244,19 @@ vector.epsg
 * The vector must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
 
 
+
+*************
 vector.import2pg
------------------------
+*************
 
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
 
+
+*************
 vector.inspire
-------------------
+*************
 
 **Check description**: Metadata. 
 
@@ -274,9 +275,9 @@ vector.inspire
           +-- DK001L2_UA2012.xml   (INSPIRE XML metadata document)
 
 
-
+*************
 vector.unique
--------------------
+*************
 
 **Check description**: Unique attribute check.  
 
@@ -288,8 +289,10 @@ The value in the column 'identifier' must be unique for each input/row (regardin
 Parameters:   
  * “unique_keys“: [“identifier“];
 
+
+*************
 vector.enum
------------------
+*************
 
 **Check description**: Valid codes. 
 
@@ -366,17 +369,20 @@ Set of valid codes for attribute ``code_2018``:
  91000, 92000;  
 
 
+*************
 vector.change 
-----------------------
+*************
+
 **Check description**: Features have different codes in UA_2012 and UA_2018 attributes.
 **Optional check**, the check may be skipped.
 
 **Requirements**:
 This check is applicable to the change layer only. Features having the same code in initial year and reference year are reported as errors. 
 
-
+*************
 vector.non_probable
-----------------------
+*************
+
 **Check description**: Check for occurrence of non-probable changes. 
 
 **Optional check**, the check may be skipped.
@@ -403,8 +409,9 @@ List of non-probable changes:
  30000 ->                                                         40000, 50000;  
 
 
+*************
 vector.singlepart
-----------------------
+*************
 
 **Check description**: Singlepart polygon check. 
 
@@ -416,8 +423,9 @@ All layers of all vector products, feature satisfying general requirements:
 Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
 
 
+*************
 vector.geometry
-----------------------
+*************
 
 **Check description**: Geometries are valid. 
 
@@ -434,8 +442,9 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 ;
 
 
+*************
 vector.area
------------
+*************
 
 **Check description**: Calculated area and value in the column 'area' coincide. 
 
@@ -447,8 +456,9 @@ vector.area
 * ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
+*************
 vector.gap
-----------
+*************
 
 **Check description**: There is no gap in the AOI. 
 
@@ -459,8 +469,9 @@ AOI is defined by the boundary layer which is inherent part of the delivery.
 Gaps check is not applicable to the change and STL products;
 
 
+*************
 vector.mmu
-----------------
+*************
 
 **Check description**: Minimum mapping unit. 
 
@@ -522,10 +533,9 @@ Feature satisfying exceptional requirements:
   Area size exception (inside Urban Atlas FUA boundary); Areas related to change
 
 
-
-
+*************
 vector.mmw
------------------
+*************
 
 **Check description**: Minimum mapping width. 
 
@@ -544,8 +554,10 @@ Feature satisfying exceptional requirements:
 * Linear structures (class 1.2.2.x) having a minimum width smaller than 10 m over a distance of up to 50 m. ;
 
 
+
+*************
 vector.overlap
--------------------
+*************
 
 **Check description**: No overlapping polygons. 
 
@@ -556,8 +568,9 @@ vector.overlap
 There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
 
 
+*************
 vector.neighbour
------------------------
+*************
 
 **Check description**: No neighbouring polygons with the same code. 
 
