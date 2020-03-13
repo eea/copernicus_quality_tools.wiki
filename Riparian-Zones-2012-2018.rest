@@ -406,7 +406,7 @@ vector.mmu
   Area size exception (inside RZ_AoI / outside UA Core Region)
   Area size exception (at RZ_AoI / UA Core Region boundary)
 
-Notes:
+**Notes:**
 
 * Boundary is created by unioning all features except ones being completely covered by an Urban Atlas Core Region.
 * non-null value of the attribute ``ua_18`` declares that the feature is completely covered by an Urban Atlas Core Region.
@@ -454,15 +454,19 @@ vector.neighbour
 
 **Requirements**:
 
-Two polygons which have the same values in column ``maes_4_12`` and also in column ``maes_4_18`` cannot be neighbouring. 
+* feature satisfying general requirements:
 
-Exceptions- such polygons can be neighbouring if: 
+  * feature has no neighbouring feature of the same classes recorded in attributes ``maes_4_12`` and ``maes_4_18``;
+  * feature is completely covered by Urban Atlas Core Region.
 
-1) There the value in ``initial_ua_column_name`` = ``ua_12`` and the value in ``final_ua_column_name`` = ``ua_18``
+* feature satisfying exception requirements: 
 
-2) One of the following comments is present in the ``comment_18`` column: [“Braided river”, “Different water levels”, “Flooded area”]
+  * feature having value in the ``comment_12`` or ``comment_18`` attribute one of:
+    
+    * Braided river
+    * Different water levels
+    * Flooded area
 
-* ``code_column_names``: [``maes_4_12``, ``maes_4_18``]
-* ``initial_ua_column_name``: ``ua_12``
-* ``final_ua_column_name``: ``ua_18``
-* ``comment_18``: [“Braided river”, “Different water levels”, “Flooded area”]
+**Notes**:
+  * Feature is completely covered by an Urban Atlas Core Region if it has the attribute ``ua_18`` set to non-null value.
+  * One feature can have multiple comments in the comment attribute. If a feature has multiple comments, they should be separated by ``;``.
