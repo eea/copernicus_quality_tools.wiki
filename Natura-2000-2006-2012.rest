@@ -31,7 +31,7 @@ vector.naming
 **Naming convention**: 
 
 
-The filename must match regex: 
+The layer name must match regex: 
 
 ``^n2k_du[0-9]{3}[a-z]_lclu_v[0-9]+_[0-9]{8}$``
 
@@ -106,6 +106,30 @@ vector.import2pg
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
+
+
+***************
+vector.inspire
+***************
+
+**Check description**: Metadata. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* The delivery must contain a ``Metadata`` subdirectory with one XML metadata document named ``<layer_name>.xml`` where layer_name is the name of the geodatabase or geopackage, e.g. 
+
+.. code-block::
+
+  +-- N2k_du001a_lclu_v1_01012012.gpkg          (Geopackage name),
+  +-- Metadata/                                 (Metadata subfolder),
+          +-- N2k_du001a_lclu_v1_01012012.xml   (INSPIRE XML metadata document)   
+
+* The XML metadata document must be compliant with INSPIRE metadata specifications. 
+
+* The INSPIRE compliance of the metadata is checked with the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
+
 
 
 *************
@@ -293,33 +317,36 @@ vector.mmu
 
 **Optional check**, the check may be skipped.
 
-**Requirements**:  
+**Requirements**:
 
-Feature satisfying general requirements:  
- * Feature having area >= 0.5 ha;  
+* feature satisfying general requirements:
+
+  * feature having area >= 0.5ha;
+
+* feature satisfying exceptional requirements:
+
+  * Feature touching the boundary by a line and having area >= 0.1 ha; 
+  * Feature participating in a complex change if the total area of all the participating features is >= 0.5 ha;  
+  * Linear feature (road, railway, river) having area >= 0.1 ha;  
+  * Urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25 ha;
+  * Feature with one or more exception comments in the ``comment_18`` attribute:  
+
+.. code-block::
+ 
+ Area size exception (at Natura2000 AoI boundary)
+ Area size exception (inside Natura2000 AoI boundary)
+ Areas related to change
+ Splitted change
+ Braided River System
+ Temporal fluctuation of water level 
 
 
-Feature satisfying exceptional requirements:  
- * Feature touching the boundary by a line and having area >= 0.1 ha;  
- * Feature participating in a complex change if the total area of all the participating features is >= 0.5 ha;  
- * Linear feature (road, railway, river) having area >= 0.1 ha;  
- * Urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25 ha;
- * Feature with one or more exception comments in the "comment_18" attribute;  
+**Notes:**
 
-Exception comments: 
- * Area size exception (at Natura2000 AoI boundary), 
- * Area size exception (inside Natura2000 AoI boundary), 
- * Areas related to change, 
- * Splitted change, 
- * Braided River System, 
- * Temporal fluctuation of water level 
-
-
-Notes: 
- * Linear feature (road, railway, river) has code 1.2.1.x or 1.2.2.x or 9.1.1 or 9.1.2; 
- * Road or railway feature has code 1.2.1.x or 1.2.2.x; 
- * Urban feature has code 1.x. 
- * There may be multiple comments in the "comment_18" attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
+* Linear feature (road, railway, river) has ``maes_3_18`` codes ``[121, 122, 911, 912]``; 
+* Road or railway feature has ``maes_3_18`` codes ``[121, 122]``;
+* Urban feature has ``maes_1_18`` code ``1``;
+* There may be multiple comments in the ``comment_18`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
 
 
 *************
@@ -368,19 +395,12 @@ Feature satisfying general requirements:
 
 * Feature has no neighbouring feature of the same classes recorded in attributes maes_4_06 and maes_4_12; 
 
+* feature satisfying exceptional requirements:
 
-*************
-vector.inspire
-*************
-
-**Check description**: Metadata. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-All vector deliveries must contain an INSPIRE compliant XML metadata document. 
-
-One XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase;
+  * feature having one of the following comments present in the ``comment_12`` column:
+    
+    * ``Braided River System``;
+    * ``Flooded area``;
+    * ``Temporal fluctuation of water level``;
 
 
