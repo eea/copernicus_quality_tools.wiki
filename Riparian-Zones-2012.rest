@@ -1,6 +1,6 @@
-####################################
-Riparian Zones 2012-2018 (RPZ_2018)
-####################################
+##############################
+Riparian Zones 2012 (RPZ_2012)
+##############################
 
 This product consists of a single status layer.
 
@@ -29,7 +29,7 @@ vector.naming
 
 **Naming convention**: 
 
-The filename must match regex: 
+The layer name must match regex: 
 
 ``^rpz_(?P<aoi_code>du[0-9]{3})[a-z]_lclu2012_v[0-9]{2}$``
 
@@ -268,34 +268,30 @@ vector.mmu
 
 **Requirements**:   
 
-Feature satisfying general requirements:  
+* feature satisfying general requirements:
 
-* The minimum mapping unit is 0.5 ha 
+  * feature having area >= 0.5ha;
+  * feature which is completely covered by an Urban Atlas Core Region;
 
-  .. code-block::
+* feature satisfying exceptional requirements:
 
-   area_column_name: area_ha = 0.5
+  * feature touching the boundary by a line and having area >= 0.2ha;
+  * urban feature having area > 0.25ha;
+  * linear feature (roads, railways, rivers) having area >= 0.1ha;
+  * feature with specific value in the ``comment`` attribute: 
 
-Feature satisfying exceptional requirements:  
+.. code-block::
 
-* If one of the following values is present in the ``maes_4`` column [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400], the minimum mapping unit is 0.25 ha. This is relevant for the urban areas. 
+ Area size exception (inside RZ_AoI / outside UA Core Region)
+ Area size exception (at RZ_AoI / UA Core Region boundary)
 
-  .. code-block::
+Notes:
 
-   code_column_name: maes_4
-   urban_feature_codes: [1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400]
-   urban_area_ha: 0.25
-
-* If one of the following values is present in the ``maes_4`` column [1210, 1220, 6220, 9110, 9120], the minimum mapping unit is 0.1 ha. This is relevant for the linear features. 
-
-  .. code-block::
-
-   code_column_name: maes_4
-   linear_feature_codes: [1210, 1220, 6220, 9110, 9120]
-   linear_area_ha: 0.1
-
-* If one of the following comments is present in the ``comment`` column: [Area size exception (inside RZ_AoI / outside UA Core Region), Area size exception (at RZ_AoI / UA Core Region boundary)], the rule of minimum mapping unit does not apply. 
-* If a non-null value is present in the ``ua`` column, the rule of minimum mapping unit does not apply.
+* non-null value of the attribute ``ua`` declares that the feature is completely covered by an Urban Atlas Core Region.
+* Boundary is created by unioning all features except ones being completely covered by an Urban Atlas Core Region.
+* urban feature has one of the ``maes_4`` codes ``[1111, 1112, 1113, 1120, 1210, 1220, 1230, 1240, 1310, 1320, 1400]``;
+* linear feature has one of the ``maes_4`` codes ``[1210, 1220, 6220, 9110, 9120]``;
+* One feature can have multiple comments in the comment attribute. If a feature has multiple comments, they should be separated by ";"
 
 
 *************
@@ -336,15 +332,16 @@ vector.neighbour
 
 **Requirements**:
 
-Two polygons which have the same value in column ``maes_4`` cannot be neighbouring. 
+Features being completely covered by Urban Atlas Core Region are completely removed from the check. Feature is completely covered by an Urban Atlas Core Region if it has the attribute ``ua`` set to non-null value.
 
-Exceptions- such polygons can be neighbouring if: 
+* feature satisfying general requirements:
 
-1) There is a non-NULL value in column ``ua``
+  * feature has no neighbouring feature of the same class recorded in attribute ``maes_4``;
 
-2) One of the following comments is present in the ``comment`` column: [“Braided river”, “Different water levels”, “Flooded area”]
+* feature satisfying exceptional requirements:
 
-* ``code_column_names``: [``maes_4``]
-* ``initial_ua_column_name``: null
-* ``final_ua_column_name``: ``ua``
-* ``comment_18``: [“Braided river”, “Different water levels”, “Flooded area”]
+  * feature having one of the following comments present in the ``comment`` column:
+    
+    * ``Braided river``;
+    * ``Flooded area``;
+    * ``Different water level``;
