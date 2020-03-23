@@ -277,7 +277,7 @@ Feature satisfying warning requirements:
 
 **Notes:**
 
-* One feature can have multiple comments in the ``comment`` attribute. If a feature has multiple comments, they should be separated by `;`.
+* One feature can have multiple comments in the ``comment`` attribute. If a feature has multiple comments, they should be separated by a semicolon (``;``).
 
 *************
 vector.mmw
