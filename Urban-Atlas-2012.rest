@@ -182,48 +182,6 @@ Set of valid codes for attribute ``code_2012``:
  
 
 *************
-vector.change 
-*************
-
-**Check description**: Features have different codes in UA_2012 and UA_2018 attributes.
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-This check is applicable to the change layer only. Features having the same code in initial year and reference year are reported as errors. 
-
-
-*************
-vector.non_probable
-*************
-
-**Check description**: Check for occurrence of non-probable changes. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-Features where class change can be found in the list of non-probable changes are reported as warning features. This check is informative and always results in OK status. 
-
-List of non-probable changes:   
-
-.. code-block::
-
- 11100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11230 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11240 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12220 ->                                    31000, 32000, 33000, 40000, 50000;  
- 12230 ->                                    31000, 32000, 33000, 40000, 50000;  
- 12300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12400 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 20000 ->                                                         40000, 50000;  
- 30000 ->                                                         40000, 50000;  
-
-
-
-*************
 vector.singlepart
 *************
 
@@ -281,7 +239,6 @@ vector.gap
 
 **Requirements**:
 AOI is defined by the boundary layer which is inherent part of the delivery. 
-Gaps check is not applicable to the change and STL products;
 
 
 
