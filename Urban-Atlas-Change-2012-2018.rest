@@ -34,14 +34,14 @@ Each product also include 2 documents in pdf format:
 
 **Naming convention**: 
 
-If the delivery is in geopackage format, the filename must match regex: 
+If the delivery is in geopackage format, the layer name must match regex: 
 
 .. code-block::
 
   +-- <FUAcode>_<FUAname>_Change_2012_2018.gpkg     (Geopackage name),      e.g.: DK001L2_KOBENHAVN_Change_2012_2018.gpkg
       +-- <FUAcode>_<FUAname>_Change_2012_2018      (Layer name),  e.g.: DK001L2_KOBENHAVN_Change_2012_2018
 
-If the delivery is in geodatabase format, the filename must match regex: 
+If the delivery is in geodatabase format, the layer name must match regex: 
 
 .. code-block::
 
@@ -80,8 +80,8 @@ vector.attribute
 
 Required attributes: 
  * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
- * ``“fua_name“: “string“``, 
- * ``“fua_code“: “string“``, 
+ * ``“fua_name“: “string“``, name of the functional urban area, e.g. KOBENHAVN
+ * ``“fua_code“: “string“``, code of the functional urban area, e.g. DK001L2
  * ``“code_2012“: “string“``, (length=7), LULC class, e.g. 50000
  * ``“class_2012“: “string“``, 
  * ``“code_2018“: “string“``, (length=7), LULC class, e.g. 50000
