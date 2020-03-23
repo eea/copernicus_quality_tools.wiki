@@ -200,7 +200,7 @@ vector.change
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-This check is applicable to the change layer only. Features having the same code in initial year and reference year are reported as errors. 
+Features having the same code in initial year and reference year are reported as errors. 
 
 
 *************
@@ -278,19 +278,6 @@ vector.area
 
 * ``unit``: 1, (value is in m2)
 * ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
-
-
-*************
-vector.gap
-*************
-
-**Check description**: There is no gap in the AOI. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-AOI is defined by the boundary layer which is inherent part of the delivery. 
-Gaps check is not applicable to the change and STL products;
 
 
 *************
