@@ -308,6 +308,11 @@ Feature satisfying exceptional requirements:
   Area size exception (inside Urban Atlas FUA boundary); Areas related to change
 
 
+**Notes:**
+
+* One feature can have multiple comments in the ``comment`` attribute. If a feature has multiple comments, they should be separated by a semicolon (``;``).
+
+
 *************
 vector.overlap
 *************
