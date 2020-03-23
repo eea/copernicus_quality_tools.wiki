@@ -238,8 +238,8 @@ vector.gap
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-AOI is defined by the boundary layer which is inherent part of the delivery. 
-
+AOI is defined by the AOI layer in the boundary package.
+The boundary unit is the polygon int the AOI layer with attribute ``fua_code`` equal to ``fua_code`` in the delivery.
 
 
 *************
