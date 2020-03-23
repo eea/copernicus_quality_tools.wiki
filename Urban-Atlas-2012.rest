@@ -280,6 +280,10 @@ Feature satisfying warning requirements:
 * Feature touching a feature of the class 1.2.2.x by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
 
 
+**Notes:**
+
+* One feature can have multiple comments in the ``comment`` attribute. If a feature has multiple comments, they should be separated by a semicolon (``;``).
+
 *************
 vector.mmw
 *************
