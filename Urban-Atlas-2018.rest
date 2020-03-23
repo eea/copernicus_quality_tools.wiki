@@ -259,7 +259,7 @@ Feature satisfying exceptional requirements:
 
 * Feature touching a feature of the class 9 by a line;  
 * Feature touching the boundary by a line and having area >= 100m2;
-* Feature with one of the following comments in the COMMENT attribute:
+* Feature with one of the following comments in the ``comment`` attribute:
 
 .. code-block::
 
@@ -275,6 +275,9 @@ Feature satisfying warning requirements:
 * Feature touching a feature of the class 1.2.2.x by a line and having area >= 500m2;  
 * Feature touching a feature of the class 1.2.2.x by a line and touching the boundary by a line and having area >= 100m2 (this requirement is already covered by the exception requirement);
 
+**Notes:**
+
+* One feature can have multiple comments in the ``comment`` attribute. If a feature has multiple comments, they should be separated by `;`.
 
 *************
 vector.mmw
