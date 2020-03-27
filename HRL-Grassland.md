@@ -246,8 +246,9 @@ raster.colour
 
 4.	Grassland Vegetation Probability Index (GRAVPI): 2018, 10 m
 * 0: [240,240,240]
-* 1: [186,255,172]
-* 100: [28,92,36]
+* 1: [255,255,128]
+* 50: [61, 184, 104]
+* 100: [12,16,120]
 * 254: [153,153,153]
 * 255: [0,0,0]
 
@@ -283,11 +284,28 @@ raster.mmu
 
 **Requirements**:
 
+Grassland (GRA): 2018, 10m
+* raster cell satisfying general requirements:
+  * cell with the value 255 (outside AoI)
+  * cell with the value 0 in patches with area greater or equal to 0.03 ha (patch of 3 cells);
+  * cell with the value 1 in patches with area greater or equal to 0.03 ha (patch of 3 cells);
+* raster cell satisfying exceptional requirements:
+  * cell with the value 254 (cloud or unclassified).
+  * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area);
+
 Grassland Change (GRAC): 2015 – 2018, 20 m
 * raster cell satisfying general requirements:
   * cell with the value 255 (outside AoI)
   * cell with the value 0 in patches with area greater or equal to 1 ha (patch of 25 cells);
   * cell with the value 1 in patches with area greater or equal to 1 ha (patch of 25 cells);
+* raster cell satisfying exceptional requirements:
+  * cell with the value 254 (cloud or unclassified).
+  * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area);
+
+Grassland Vegetation Probability Index (GRAVPI): 2018, 10m
+* raster cell satisfying general requirements:
+  * cell with the value 255 (outside AoI)
+  * cell with the value 0-100 in patches with area greater or equal to 0.03 ha (patch of 3 cells);
 * raster cell satisfying exceptional requirements:
   * cell with the value 254 (cloud or unclassified).
   * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area);
