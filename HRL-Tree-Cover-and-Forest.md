@@ -9,7 +9,7 @@ There are several product layers which can be run through the QC Tool:
 8.	Forest Type (FTY): 2018, 100 m
 9.	Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m
 10.	Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m
-11.	Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+11.	Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
 
 
 Raster checks
@@ -169,19 +169,19 @@ raster.naming
   * letter case is irrelevant;
   * example of filename: ``dltc_1518_020m_eu_03035.tif``;
 
-11.	Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+11.	Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
 
-* the filename must match regex: "^tcddcl_(?P<reference_year>2012)_020m_(?P<aoi_code>eu)_0?3035"
-"^tcddcl_(?P<reference_year>2015)_020m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: "^tcmdcl_(?P<reference_year>2012)_020m_(?P<aoi_code>eu)_0?3035"
+"^tcmdcl_(?P<reference_year>2015)_020m_(?P<aoi_code>eu)_0?3035"
 
-  * the name must start with ``tcddcl_``;
+  * the name must start with ``tcmdcl_``;
   * followed by reference years, only ``2012`` and ``2015`` reference years are allowed; 
   * followed by the spatial resolution; only ``020m`` spatial resolution is allowed; 
   * followed by 2-letter country code, only ``eu`` country code is allowed;
   * followed by EPSG code ``03035``;
   * followed by .tif extension;
   * letter case is irrelevant;
-  * example of filename: ``tcddcl_2015_020m_eu_03035.tif``;
+  * example of filename: ``tcmdcl_2015_020m_eu_03035.tif``;
 
 raster.format
 -------------
@@ -242,7 +242,7 @@ raster.pixel_size
 
 10 m (for layers Tree Cover Density (TCD): 2018, 10 m & Dominant Leaf Type (DLT): 2018, 10 m & Forest Type (FTY): 2018, 10 m & Forest Additional Support Layer (FADSL): 2018, 10 m)
 
-20 m (for layers Tree Cover Change Mask (TCCM): 2012 – 2015, 2015 - 2018, 20 m & Dominant Leaf Type Change (DLTC): 2012 – 2015, 2015 – 2018, 20 m & Derived Correction Layers (TCDDCL): 2012, 2015, 20 m) 
+20 m (for layers Tree Cover Change Mask (TCCM): 2012 – 2015, 2015 - 2018, 20 m & Dominant Leaf Type Change (DLTC): 2012 – 2015, 2015 – 2018, 20 m & Derived Correction Layers (TCMDCL): 2012, 2015, 20 m) 
 
 100 m (for layers Tree Cover Density (TCD): 2018, 100 m & Broadleaved Cover Density (BCD): 2015, 2018, 100 m & Coniferous Cover Density (CCD): 2015, 2018, 100 m & Forest Type (FTY): 2018, 100 m) 
 
@@ -322,7 +322,7 @@ raster.value
 10.	Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m
 * the value of the pixel must be from the set ``0, 1, 2, 3, 4, 10, 12, 254, 255``.
 
-11.	Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+11.	Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
 * the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
 
 
@@ -427,6 +427,14 @@ raster.colour
 * 255: [0,0,0]
 
 
+11.	Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
+* 0: [240,240,240]
+* 1: [28,72,201]
+* 2: [255,0,0]
+* 254: [153,153,153]
+* 255: [0,0,0]
+
+
 raster.tile
 --------------
 
@@ -445,7 +453,7 @@ raster.mmu
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-Regarding Layers: 3. Forest Type (FTY): 2018, 10 m, 9. Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m, 10. Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m, 11. Derived Correction Layers (TCDDCL): 2012 & 2015, 20 m
+Regarding Layers: 3. Forest Type (FTY): 2018, 10 m, 9. Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m, 10. Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m, 11. Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
 
 
 * raster cell satisfying general requirements:
