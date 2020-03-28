@@ -31,6 +31,7 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
 * [[Boundaries]]
 * [[Terminology]]
 * [[Symbolic layer names]]
+* [[Partitioned layer]]
 
 ## Products
 * [[Vector products]]
