@@ -146,46 +146,6 @@ Set of valid codes for ``stl`` :
 
 
 *************
-vector.change 
-*************
-
-**Check description**: Features have different codes in UA_2012 and UA_2018 attributes.
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-This check is applicable to the change layer only. Features having the same code in initial year and reference year are reported as errors. 
-
-*************
-vector.non_probable
-*************
-
-**Check description**: Check for occurrence of non-probable changes. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-Features where class change can be found in the list of non-probable changes are reported as warning features. This check is informative and always results in OK status. 
-
-List of non-probable changes:   
-
-.. code-block::
-
- 11100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11230 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11240 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12220 ->                                    31000, 32000, 33000, 40000, 50000;  
- 12230 ->                                    31000, 32000, 33000, 40000, 50000;  
- 12300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12400 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 20000 ->                                                         40000, 50000;  
- 30000 ->                                                         40000, 50000;  
-
-
-*************
 vector.singlepart
 *************
 
@@ -233,19 +193,6 @@ vector.area
 
 
 *************
-vector.gap
-*************
-
-**Check description**: There is no gap in the AOI. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-AOI is defined by the boundary layer which is inherent part of the delivery. 
-Gaps check is not applicable to the change and STL products;
-
-
-*************
 vector.mmu
 *************
 
@@ -271,12 +218,16 @@ vector.mmw
 
 Feature satisfying general requirements:   
 
-* Feature with minimum width greater than 10 metres  
+* Feature of class STL = ``0``
+* Feature of class STL = ``1`` having minimum width greater than 10 metres.  
 
-Feature satisfying exceptional requirements:   
+Feature satisfying warning requirements:
+
+* Feature of class STL = ``1`` having minimum width less than 10 metres.
 
 * Linear structures (class 1.2.2.x) having a minimum width smaller than 10 m over a distance of up to 50 m. ;
 
+**NOTE**: The mmw within the STL layer only apply to polygons with code STL = ``1``. 
 
 
 *************
@@ -301,8 +252,7 @@ vector.neighbour
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-
-This check does not apply to features of class 1.2.2.x where neighbouring polygons with the same code are allowed. 
+ 
 
 Feature satisfying general requirements: 
 
