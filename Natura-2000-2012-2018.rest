@@ -1,5 +1,5 @@
 #####################
-NATURA 2000 2006-2012
+NATURA 2000 2012-2018
 #####################
 
 This product consists of a single combined layer.
@@ -48,7 +48,7 @@ The filename must match regex:
 Naming example: 
 ``N2k_du001a_lclu_v1_01012012.shp``
 
-Boundary source: ``boundary_n2k.shp``
+Boundary source: ``boundary_n2k.gpkg``
 
 
 *************
@@ -66,19 +66,19 @@ Required attributes:
  * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
  * ``“sidecode“: “string“`` (length=20), unique identifier of the n2k site; 
  * ``“grasstype“: “string“`` (length=20), predominant grasslandtype; 
- * ``“maes_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2006 +/-2; 
- * ``“maes_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LULC 2006 +/-2; 
- * ``“maes_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LULC 2006 +/-2;
- * ``“maes_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LULC 2006 +/-2;
- * ``“comment_06“: “string“`` (length=254), comment field for additional information for LULC 2006 (+/-2 years); 
- * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data; 
- * ``“maes_1_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“maes_2_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“maes_3_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“maes_4_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“comment_12“: “string“`` (length=254), comment field for additional information for LULC 2012 (+/-2 years);
+ * ``“maes_1_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2; 
+ * ``“maes_2_12“: “integer“`` (precision=9), class code of MAES level 2 for LULC 2012 +/-2; 
+ * ``“maes_3_12“: “integer“`` (precision=9), class code of MAES level 3 for LULC 2012 +/-2;
+ * ``“maes_4_12“: “integer“`` (precision=9), class code of MAES level 4 for LULC 2012 +/-2;
+ * ``“comment_12“: “string“`` (length=254), comment field for additional information for LULC 2006 (+/-2 years); 
  * ``“nodata_12“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data; 
- * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LULC 2012 +/-2 years & 2006 +/-2 years; 
+ * ``“maes_1_18“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2018 +/-2;
+ * ``“maes_2_18“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2018 +/-2;
+ * ``“maes_3_18“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2018 +/-2;
+ * ``“maes_4_18“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2018 +/-2;
+ * ``“comment_18“: “string“`` (length=254), comment field for additional information for LULC 2018 (+/-2 years);
+ * ``“nodata_18“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data; 
+ * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LULC 2018 +/-2 years & 2012 +/-2 years; 
  * ``“area_ha“: “Double“``, area in hectare; 
 
 
@@ -103,6 +103,20 @@ vector.import2pg
 
 **Required check**, the check cannot be skipped. 
 
+
+*************
+vector.inspire
+*************
+
+**Check description**: Metadata. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+All vector deliveries must contain an INSPIRE compliant XML metadata document. 
+
+One XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase;
 
 
 *************
@@ -130,13 +144,13 @@ vector.enum
 
 **Requirements**:
 
-Set of valid codes for attribute ``maes_1_n2k``:   
+Set of valid codes for attribute ``maes_1_12`` and ``maes_1_18``:   
 
 .. code-block::
 
  0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10  
 
-Set of valid codes for attribute ``maes_2_n2k``:   
+Set of valid codes for attribute ``maes_2_12`` and ``maes_2_18``:   
 
 .. code-block::
 
@@ -152,7 +166,7 @@ Set of valid codes for attribute ``maes_2_n2k``:
  91, 92, 
  100   
 
-Set of valid codes for attribute ``maes_3_n2k``:   
+Set of valid codes for attribute ``maes_3_12`` and ``maes_3_18``:   
 
 .. code-block::
 
@@ -184,7 +198,7 @@ Set of valid codes for attribute ``maes_3_n2k``:
  921, 922, 923, 924, 
  1000   
 
-Set of valid codes for attribute ``maes_4_n2k``:   
+Set of valid codes for attribute ``maes_4_12`` and ``maes_4_18``:   
 
 .. code-block::
 
@@ -358,19 +372,5 @@ Feature satisfying general requirements:
 
 * Feature has no neighbouring feature of the same classes recorded in attributes maes_4_06 and maes_4_12; 
 
-
-*************
-vector.inspire
-*************
-
-**Check description**: Metadata. 
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-All vector deliveries must contain an INSPIRE compliant XML metadata document. 
-
-One XML document per delivery named <geodatabase_directory>.xml where geodatabase_directory is the name of the geodatabase;
 
 
