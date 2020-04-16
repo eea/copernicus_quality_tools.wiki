@@ -329,7 +329,7 @@ vector.mmu
   * Feature participating in a complex change if the total area of all the participating features is >= 0.5 ha;  
   * Linear feature (road, railway, river) having area >= 0.1 ha;  
   * Urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25 ha;
-  * Feature with one or more exception comments in the ``comment_18`` attribute:  
+  * Feature with one or more exception comments in the ``comment_12`` attribute:  
 
 .. code-block::
  
@@ -343,10 +343,10 @@ vector.mmu
 
 **Notes:**
 
-* Linear feature (road, railway, river) has ``maes_3_18`` codes ``[121, 122, 911, 912]``; 
-* Road or railway feature has ``maes_3_18`` codes ``[121, 122]``;
-* Urban feature has ``maes_1_18`` code ``1``;
-* There may be multiple comments in the ``comment_18`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
+* Linear feature (road, railway, river) has ``maes_3_12`` codes ``[121, 122, 911, 912]``; 
+* Road or railway feature has ``maes_3_12`` codes ``[121, 122]``;
+* Urban feature has ``maes_1_12`` code ``1``;
+* There may be multiple comments in the ``comment_12`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
 
 
 *************
