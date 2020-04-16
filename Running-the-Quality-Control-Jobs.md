@@ -11,7 +11,7 @@ You can choose to run the quality control for a single file or for multiple file
 
 **Multiple deliveries (batch):**
 
-This option is designed for running quality check for multiple layers belonging to the same product type (e.g. HRL Imperviousness). 
+This option is designed for running quality check for multiple deliveries belonging to the same product (e.g. HRL Imperviousness). 
 * Use the check boxes in the list of uploaded files to select more than one delivery (‘G’ on the picture in "Data Preparation and Upload" section)
 * Click ‘QC all selected’ button (‘H’ on picture 1) at the top in the main toolbar which will open a job setup form (see picture below)
 * In the job setup form select the product type against which all selected files should be checked (‘a’ on the picture below)
