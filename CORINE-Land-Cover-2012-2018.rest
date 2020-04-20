@@ -2,7 +2,7 @@
 CORINE Land Cover 2012-2018
 ############################
 
-This product consists of three layers (initial layer, reference layer and change layer).
+This product consists of three layers, i.e. multi-layer delivery including two status layers and one change layer. 
 
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clc2018.json>`_ contains following checks:
