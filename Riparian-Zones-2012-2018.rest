@@ -43,7 +43,7 @@ The layer name  must match regex:
 The boundary source is: ``boundary_rpz.shp``
 
 Example of filename: 
-``rpz_du003_lclu_2018_2012_v01.gdb``
+``rpz_du003a_lclu_2018_2012_v01.gdb``
 
 
 *************
