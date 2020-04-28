@@ -52,7 +52,11 @@ raster.inspire
 Metadata are in accord with INSPIRE specification
 ..................................................
 
-See dedicated page [[Raster metadata]].
+A raster product delivery must contain a valid INSPIRE compliant XML metadata file and INSPIRE mapping tables.
+
+INSPIRE mapping tables show the evidence that the products delivered are compatible with the INSPIRE Data Specification on Land Cover.
+This evidence is provided as table document showing the associations between the source (product/deliverable) and the target data model (INSPIRE Data Specification on Land Cover).
+Mapping tables are provided together with the final products.
 
 
 raster.attribute
