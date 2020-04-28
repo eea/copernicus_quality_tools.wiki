@@ -134,7 +134,7 @@ raster.value
 Pixels have specific values
 ...........................
 
-See dedicated page [[Raster values]].
+Only values specified in the list are allowed. Other values are reported as errors. Pixels with value 255 are considered to be 'NoData' or outside mapping area. It is not required that the raster has a 'NoDataValue' property set.
 
 
 raster.gap
