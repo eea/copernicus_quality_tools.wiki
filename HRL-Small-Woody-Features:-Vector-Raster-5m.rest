@@ -4,6 +4,9 @@ Small Woody Features: Vector Raster 5 m
 
 Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
 
+Wiki pages related to HRL Small Woody Features products are based on the following product documentation / specification: 
+https://land.copernicus.eu/user-corner/technical-library//hrl_lot5_d5-1_product-specification-document_i3-4_public-1.pdf
+
 This product consists of two layers: one vector layer and one raster layer.
 
 The vector layer must be provided either in shapefile format or geodatabase format.
