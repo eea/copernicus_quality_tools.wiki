@@ -9,3 +9,6 @@ There are two products which can be run through the QC Tool:
  * [[Riparian Zones 2012-2018]] (rpz_2018)
 
 Each product consists of a single layer and is uploaded to the QC Tool as a separate delivery.
+
+Wiki pages related to Riparian Zones products are based on the following product documentation / specification:
+https://land.copernicus.eu/user-corner/technical-library//rz_nomenclature_guideline_v1_4_19-10-2018.pdf
