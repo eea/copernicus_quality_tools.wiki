@@ -1,5 +1,8 @@
 The imperviousness products capture the percentage and change of soil sealing. Built-up areas are characterised by the substitution of the original (semi-) natural land cover or water surface with an artificial, often impervious cover. The imperviousness HRL captures the spatial distribution of artificially sealed areas, including the level of sealing of the soil per area unit. 
 
+Wiki pages related to HRL Imperviousness products are based on the following product documentation / specification: 
+https://land.copernicus.eu/user-corner/technical-library/hrl-imperviousness-technical-document-prod-2015
+
 There are several product layers which can be run through the QC Tool: 
 1.	Degree of Imperviousness (IMD): 2018, 10 m
 2.	Built up (IBU): 2018, 10 m
