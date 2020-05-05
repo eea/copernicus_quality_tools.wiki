@@ -1,4 +1,8 @@
 HRL Water & Wetness
+
+Wiki pages related to HRL Water and Wetness products are based on the following product documentation / specification: 
+https://land.copernicus.eu/user-corner/technical-library/hrl-water-wetness-technical-document-prod-2015
+
 There are several product layers which can be run through the QC Tool: 
 1.	Water & Wetness (WAW): 2018, 10 m
 2.	Water & Wetness (WAW): 2018, 100 m
