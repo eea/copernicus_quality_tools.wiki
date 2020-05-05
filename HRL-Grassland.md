@@ -1,4 +1,8 @@
 HRL Grassland
+
+Wiki pages related to HRL Grassland products are based on the following product documentation / specification: 
+https://land.copernicus.eu/user-corner/technical-library/hrl-grassland-technical-document-prod-2015
+
 There are several product layers which can be run through the QC Tool: 
 1.	Grassland (GRA): 2018, 10 m
 2.	Grassland (GRA): 2018, 100 m
