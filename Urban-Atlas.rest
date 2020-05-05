@@ -14,3 +14,6 @@ There are four products which can be run through the QC Tool:
  * [[Urban Atlas 2018 Street Tree Layer]] (ua2018_stl)
 
 Each product consists of a single layer and is uploaded to the QC Tool as a separate delivery.
+
+Wiki pages related to Urban Atlas products are based on the following product documentation / specification: 
+https://land.copernicus.eu/user-corner/technical-library//urban_atlas_2012_2018_mapping_guide_v6-1.pdf
