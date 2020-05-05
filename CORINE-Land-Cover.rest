@@ -13,3 +13,6 @@ Each product contains three layers:
 There are two products which can be run through the QC Tool: 
  * [[CORINE Land Cover 2006-2012]] (clc2012)
  * [[CORINE Land Cover 2012-2018]] (clc2018)
+
+Wiki pages related to CORINE Land Cover products are based on the following product documentation / specification: 
+https://land.copernicus.eu/user-corner/technical-library//clc2018technicalguidelines_final.pdf
