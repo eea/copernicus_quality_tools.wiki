@@ -1,9 +1,19 @@
+###################
 HRL Water & Wetness
+###################
 
 Wiki pages related to HRL Water and Wetness products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library/hrl-water-wetness-technical-document-prod-2015
 
 There are three product layers which can be run through the QC Tool: 
+
+**1. Water & Wetness (WAW): 2018, 10 m** 
+
+**2. Water & Wetness (WAW): 2018, 100 m** 
+
+**3. Water & Wetness Probability Index (WWPI): 2018, 10 m** 
+
+.
 
 1. WATER & WETNESS (WAW): 2018, 10 m
 
