@@ -1,5 +1,5 @@
 #####################
-NATURA 2000 2006-2012
+NATURA 2000 combined product (2006-2012)
 #####################
 
 This product consists of a single combined layer.
