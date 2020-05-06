@@ -64,18 +64,17 @@ vector.attribute
 
 Required attributes: 
 
- * ``“id“: “integer“`` (precision=9), identifier of the buffered n2k sites;  
- * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
- * ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
- * ``“grasstype“: “string“`` (length=254), predominant grassland type; 
- * ``“maes_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2006; 
- * ``“maes_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
- * ``“maes_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
- * ``“maes_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006;
- * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
- * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
- * ``“area_ha“: “Double“``, area in hectare; 
- * ``“revision“: “integer“`` (precision=9), note if a polygon has undergone a technical revision; 
+* ``“id“: “integer“`` (precision=9), identifier of the buffered n2k sites;  
+* ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
+* ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
+* ``“grasstype“: “string“`` (length=254), predominant grassland type; 
+* ``“maes_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2006; 
+* ``“maes_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
+* ``“maes_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
+* ``“maes_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006; * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
+* ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
+* ``“area_ha“: “Double“``, area in hectare; 
+* ``“revision“: “integer“`` (precision=9), note if a polygon has undergone a technical revision; 
 
 
 *************
@@ -112,13 +111,13 @@ vector.inspire
 
 **Requirements**:
 
-* The delivery must contain a ``Metadata`` subdirectory with one XML metadata document named ``<layer_name>.xml`` where layer_name is the name of the geodatabase or geopackage, e.g. 
+* The delivery must contain a ``Metadata`` subdirectory with one XML metadata document named ``<layer_name>.xml`` where layer_name is the name of the geodatabase, e.g. 
 
 .. code-block::
 
-  +-- N2k_du001a_lclu_v1_01012012.gpkg          (Geopackage name),
+  +-- N2k_du001a_lclu_v1_20060530.gdb           (Geodatabase name),
   +-- Metadata/                                 (Metadata subfolder),
-          +-- N2k_du001a_lclu_v1_01012012.xml   (INSPIRE XML metadata document)   
+          +-- N2k_du001a_lclu_v1_20060530.xml   (INSPIRE XML metadata document)   
 
 * The XML metadata document must be compliant with INSPIRE metadata specifications. 
 
@@ -148,6 +147,7 @@ vector.enum
 
 
 **Check description**: Valid codes. 
+Below is a list of the allowed LC/LU codes for MAES1-4 level based on AD 03. Due to the foreseen nomenclature harmonisation between CZ and N2k these codes will be updated for the first LC/LU data delivery (DD-1). 
 
 **Optional check**, the check may be skipped.
 
@@ -157,32 +157,30 @@ Set of valid codes for attribute ``maes_1_n2k``:
 
 .. code-block::
 
- 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10  
+ 1, 2, 3, 4, 5, 6, 7, 8 
 
 Set of valid codes for attribute ``maes_2_n2k``:   
 
 .. code-block::
 
- 0, 
+
  11, 12, 13, 14, 
  21, 22, 23, 
- 31, 32, 33, 34, 35, 
+ 31, 32, 33, 34, 35, 36,
  41, 42, 
- 51, 52, 
+ 51, 52, 53, 
  61, 62, 63, 
  71, 72, 
- 81, 82, 
- 91, 92, 
- 100   
+ 81, 82, 83, 84, 
+  
 
 Set of valid codes for attribute ``maes_3_n2k``:   
 
 .. code-block::
 
- 0, 
  111, 112, 
  121, 122, 123, 124, 
- 131, 132, 
+ 131, 134, 
  140, 
  211, 212, 
  221, 222, 
@@ -190,31 +188,31 @@ Set of valid codes for attribute ``maes_3_n2k``:
  311, 312, 
  321, 322, 
  331, 332, 
- 341, 342, 
+ 340, 
  350, 
+ 360, 
  410, 
  421, 422, 
- 511, 512, 
+ 510,  
  520, 
+ 530, 
  610, 
- 621, 622, 
+ 621, 623, 
  631, 632, 633, 
- 710, 
- 721, 722, 
+ 711, 712, 
+ 721, 722, 723, 
  811, 812, 813, 
- 821, 822, 
- 911, 912, 913, 
- 921, 922, 923, 924, 
- 1000   
+ 821, 822, 823, 824, 
+ 831, 833, 
+ 840,    
 
 Set of valid codes for attribute ``maes_4_n2k``:   
 
 .. code-block::
 
- 0, 
  1110, 1120, 
  1210, 1220, 1230, 1240, 
- 1310, 1320, 
+ 1310, 1340, 
  1400, 
  2110, 2120, 
  2210, 2220, 
@@ -222,23 +220,25 @@ Set of valid codes for attribute ``maes_4_n2k``:
  3110, 3120, 
  3210, 3220, 
  3310, 3320, 
- 3410, 3420, 
+ 3400,  
  3500, 
+ 3600, 
  4100 
  4211, 4212, 
  4220, 
- 5110, 5120, 
+ 5100,  
  5200, 
+ 5300, 
  6100, 
- 6210, 6220, 
+ 6210, 6230, 
  6310, 6320, 6330, 
- 7100, 
- 7210, 7220, 
+ 7110, 7121, 7122, 
+ 7210, 7220, 7230, 
  8110, 8120, 8130, 
- 8210, 8220, 
- 9110, 9120, 9130, 
- 9210, 9220, 9230, 9240, 
- 10000   
+ 8210, 8220, 8230, 8240, 
+ 8310, 8330, 
+ 8400, 
+
 
 
 *************
