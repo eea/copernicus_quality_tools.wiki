@@ -7,27 +7,14 @@ https://land.copernicus.eu/user-corner/technical-library/hrl-water-wetness-techn
 
 There are three product layers which can be run through the QC Tool: 
 
-**1. Water & Wetness (WAW): 2018, 10 m** 
+**1. Water & Wetness (WAW): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/waw_2018_010m.json>`_)
 
-**2. Water & Wetness (WAW): 2018, 100 m** 
+**2. Water & Wetness (WAW): 2018, 100 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/waw_2018_100m.json>`_)
 
-**3. Water & Wetness Probability Index (WWPI): 2018, 10 m** 
+**3. Water & Wetness Probability Index (WWPI): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/wwpi_2018_100m.json>`_)
 
-.
 
-1. WATER & WETNESS (WAW): 2018, 10 m
-
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/waw_2018_010m.json>`_ contains following checks:
-    :depth: 2
-
-2. WATER & WETNESS (WAW): 2018, 100 m
-
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/waw_2018_100m.json>`_ contains following checks:
-    :depth: 2
-
-3. WATER & WETNESS PROBABILITY INDEX (WWPI): 2018, 10 m
-
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/wwpi_2018_100m.json>`_ contains following checks:
+.. contents:: QC Tool looks into the following checks:
     :depth: 2
 
 
