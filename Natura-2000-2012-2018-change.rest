@@ -295,11 +295,6 @@ vector.area
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: 
-
-* ``unit``: 1, (value is in m2)
-* ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
-
 
 *************
 vector.gap
@@ -399,11 +394,11 @@ vector.neighbour
 
 Feature satisfying general requirements: 
 
-* Feature has no neighbouring feature of the same classes recorded in attributes maes_4_06 and maes_4_12; 
+* Feature has no neighbouring feature of the same classes recorded in attributes maes_4_12 and maes_4_18; 
 
 * feature satisfying exceptional requirements:
 
-  * feature having one of the following comments present in the ``comment_12`` column:
+  * feature having one of the following comments present in the ``comment_18`` column:
     
     * ``Braided River System``;
     * ``Flooded area``;
