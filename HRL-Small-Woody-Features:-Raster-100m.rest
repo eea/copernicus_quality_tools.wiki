@@ -1,15 +1,22 @@
+##########################
+HRL Small Woody Features
+##########################
+
 Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
 
 Wiki pages related to HRL Small Woody Features products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library//hrl_lot5_d5-1_product-specification-document_i3-4_public-1.pdf
 
-The product is composed of exactly three rasters:
+The product (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/swf_2015_100m.json>`_) is composed of exactly three rasters: 
+
 - Density of small woody features (swf)
 - Density of additional woody features (awf)
 - Density of small+additional woody features (swfawf)
 
 The three rasters must be provided in one ZIP file in GeoTIFF format.
 
+.. contents:: QC Tool looks into the following checks:
+    :depth: 2
 
 Raster checks
 =============
