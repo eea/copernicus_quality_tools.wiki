@@ -26,7 +26,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Natura2000 product must be in a ``geodatabase (gdb)``, ``GeoPackage (gpkg)`` or ``Shapefile (shp)`` format. 
+**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` format or ``PostgreSQL/PostGIS DB dump (dump)``. 
 
 **Naming convention**: 
 
@@ -44,10 +44,10 @@ The layer name must match regex:
 * followed by a version which consist of: 
    - Letter 'v'
    - Followed by numbers
-* the ending must end with a date which consist of 8 numbers
+* the ending must end with a date which consist of 8 numbers signifying the date of delivery (yyyymmdd)
 
 Naming example: 
-``N2k_du001a_lclu_v1_01012012.shp``
+``N2k_DU001A_LCLU_v1_20120530.gdb``
 
 Boundary source: ``boundary_n2k.shp``
 
@@ -64,24 +64,25 @@ vector.attribute
 **Requirements**: 
 
 Required attributes: 
+ 
  * ``“id“: “integer“`` (precision=9), identifier of the buffered n2k sites;  
  * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
- * ``“sidecode“: “string“`` (length=20), unique identifier of the n2k site; 
- * ``“grasstype“: “string“`` (length=20), predominant grasslandtype; 
- * ``“maes_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2006 +/-2; 
- * ``“maes_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LULC 2006 +/-2; 
- * ``“maes_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LULC 2006 +/-2;
- * ``“maes_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LULC 2006 +/-2;
- * ``“comment_06“: “string“`` (length=254), comment field for additional information for LULC 2006 (+/-2 years); 
- * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data; 
- * ``“maes_1_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“maes_2_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“maes_3_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“maes_4_12“: “integer“`` (precision=9), class code of MAES level 1 for LULC 2012 +/-2;
- * ``“comment_12“: “string“`` (length=254), comment field for additional information for LULC 2012 (+/-2 years);
- * ``“nodata_12“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data; 
- * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LULC 2012 +/-2 years & 2006 +/-2 years; 
+ * ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
+ * ``“grasstype“: “string“`` (length=254), predominant grassland type; 
+ * ``“maes_1_12“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2012; 
+ * ``“maes_2_12“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2012; 
+ * ``“maes_3_12“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2012;
+ * ``“maes_4_12“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2012;
+ * ``“comment_12“: “string“`` (length=254), comment field for additional information for LU/LC 2012; 
+ * ``“nodata_12“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
+ * ``“maes_1_18“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2018;
+ * ``“maes_2_18“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2018;
+ * ``“maes_3_18“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2018;
+ * ``“maes_4_18“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2018;
+ * ``“comment_18“: “string“`` (length=254), comment field for additional information for LU/LC 2018;
+ * ``“nodata_18“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
  * ``“area_ha“: “Double“``, area in hectare; 
+ * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LU/LC 2018 & 2012; 
 
 
 *************
@@ -118,7 +119,7 @@ vector.inspire
 
 **Requirements**:
 
-* The delivery must contain a ``Metadata`` subdirectory with one XML metadata document named ``<layer_name>.xml`` where layer_name is the name of the geodatabase or geopackage, e.g. 
+* The delivery must contain a ``Metadata`` subdirectory with one XML metadata document named ``<layer_name>.xml`` where layer_name is the name of the geodatabase, e.g. 
 
 .. code-block::
 
