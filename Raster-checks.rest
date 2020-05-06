@@ -14,7 +14,7 @@ Delivery can be unzipped
 The check can not be skipped.
 The result values of the check are: ``ok``, ``aborted``.
 
-A delivery must be uploaded to QC tool as a ZIP file.
+The check verifies that the delivery has been uploaded to QC tool as a valid ZIP file and the ZIP file can be successfully unzipped.
 
 
 raster.naming
@@ -26,12 +26,14 @@ File names match file naming conventions
 The check can not be skipped.
 The result values of the check are: ``ok``, ``aborted``.
 
-The number of .tif files in the delivery must be equal to the number of layers in the product naming convention.
-Each .tif file must be a GeoTiff raster with a single band.
+This check verifies that the delivery contains all expected raster files.
+Depending on specific product, one delivery may contain one or more raster files.
+All raster files must be in valid GeoTiff (.tif) file format which can be successfully opened by GDAL software.
 
-Inside one delivery, files can be located anywhere in the directory hierarchy, eg. all examples are valid: ``FTY_2015_020m_eu_03035_d04.tif``, ``fty_020m/fty_2015_020m_eu_03035_d04.tif``, ``2015/fty/20m/fty_2015_020m_eu_03035_d04.tif``.
+The naming of expected raster files is specified by the ``layer_names`` parameter.
+The ``layer_names`` parameter can contain one or more a regular expressions. For each item in the ``layer_names``, vector.naming check searches for a GeoTiff file that matches the regular expression. If a matching file is found, then a ``symbolic layer name`` is assigned to the matching GeoTiff file. If there is no matching file found, then vector.naming check exits with ``aborted`` status.
 
-The required file naming convention for all products is:
+In general, the raster naming expressions in layer_names have the following structure:
 
 .. code-block::
 
@@ -40,11 +42,21 @@ The required file naming convention for all products is:
 where:
 
 * ``product_code`` is 3-letter code of the product, e.g. ``FTY``, ``GRA``, ``WAW``, ``IMC``, ``IMD``, ``TCD``;
-* ``reference_year`` is 4-digit reference year, e.g. ``2015``;
+* ``reference_year`` is 4-digit reference year, e.g. ``2018``;
 * ``resolution`` is raster cell size in meters, e.g. ``010m``, ``020m`` or ``100m``;
-* ``aoi_code`` is 2-letter country code or AOI code, e.g. eu;
-* ``epsg_code`` is a valid EPSG code identifying the raster coordinate reference system, e.g. 3035;
-* ``version`` is product specific version identifier.
+* ``aoi_code`` is 2-letter country code, AOI code or delivery unit code, e.g. ``eu``; The ``aoi_code`` is also used to match the delivery with the corresponding AOI in ``raster.gap`` check;
+* ``epsg_code`` is a valid EPSG code identifying the raster coordinate reference system, e.g. ``3035``;
+* ``version`` is product specific version identifier, e.g. ``v1_0``
+
+Notes:
+......
+
+* The naming expressions are case-insensitive.
+* Each GeoTiff file must contain a single band, multi-band rasters are not allowed.
+* The number of GeoTiff files in the delivery must be equal to the number items in ``layer_names``, excessive .tif files are not allowed.
+* Inside one delivery, GeoTiff files can be located anywhere in the directory hierarchy, eg. all examples are valid: ``FTY_2015_020m_eu_03035_d04.tif``, ``fty_020m/fty_2015_020m_eu_03035_d04.tif``, ``2015/fty/20m/fty_2015_020m_eu_03035_d04.tif``.
+
+
 
 raster.inspire
 ---------------
