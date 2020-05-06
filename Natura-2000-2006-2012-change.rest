@@ -296,10 +296,6 @@ vector.area
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: 
-
-* ``unit``: 1, (value is in m2)
-* ``tolerance``: 0.5 (calculated area and value in the column 'area' do not differ by more than 0.5 m2)
 
 
 *************
