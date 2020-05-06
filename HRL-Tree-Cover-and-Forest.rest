@@ -1,16 +1,39 @@
-There are several product layers which can be run through the QC Tool: 
-1.	Tree Cover Density (TCD): 2018, 10 m
-2.	Dominant Leaf Type (DLT): 2018, 10 m
-3.	Forest Type (FTY): 2018, 10 m
-4.	Forest Additional Support Layer (FADSL): 2018, 10 m
-5.	Tree Cover Density (TCD): 2018, 100 m
-6.	Broadleaved Cover Density (BCD): 2015 & 2018, 100 m
-7.	Coniferous Cover Density (CCD): 2015 & 2018, 100 m
-8.	Forest Type (FTY): 2018, 100 m
-9.	Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m
-10.	Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m
-11.	Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
+#########################
+HRL Tree Cover and Forest
+#########################
 
+There are eleven product layers which can be run through the QC Tool: 
+
+**1. Tree Cover Density (TCD): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/tcd_2018_010m.json>`_)
+
+**2. Dominant Leaf Type (DLT): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/dlt_2018_010m.json>`_)
+
+**3. Forest Type (FTY): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/fty_2018_010m.json>`_)
+
+**4. Forest Additional Support Layer (FADSL): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/fadsl_2018_010m.json>`_)
+
+**5. Tree Cover Density (TCD): 2018, 100 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/tcd_2018_100m.json>`_)
+
+**6. Broadleaved Cover Density (BCD): 2015 & 2018, 100 m** (`Product definition 2015 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/bcd_2015_100m.json>`_)
+(`Product definition 2018 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/bcd_2018_100m.json>`_)
+
+**7. Coniferous Cover Density (CCD): 2015 & 2018, 100 m** (`Product definition 2015 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/ccd_2015_100m.json>`_)
+(`Product definition 2018 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/ccd_2018_100m.json>`_)
+
+**8. Forest Type (FTY): 2018, 100 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/fty_2018_100m.json>`_)
+
+**9. Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m** (`Product definition 2012-2015 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/tccm_1215_020m.json>`_)
+(`Product definition 2015-2018 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/tccm_1518_020m.json>`_)
+
+**10. Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m** (`Product definition 2012-2015 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/dltc_1215_020m.json>`_)
+(`Product definition 2015-2018 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/dltc_1518_020m.json>`_)
+
+**11. Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m** (`Product definition 2012 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/tcmdcl_2012_020m.json>`_)
+(`Product definition 2015 <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/tcmdcl_2015_020m.json>`_)
+
+
+.. contents:: QC Tool looks into the following checks:
+    :depth: 2
 
 Raster checks
 =============
