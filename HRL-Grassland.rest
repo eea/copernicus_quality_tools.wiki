@@ -1,15 +1,24 @@
+###################
 HRL Grassland
+###################
 
 Wiki pages related to HRL Grassland products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library/hrl-grassland-technical-document-prod-2015
 
-There are several product layers which can be run through the QC Tool: 
-1.	Grassland (GRA): 2018, 10 m
-2.	Grassland (GRA): 2018, 100 m
-3.	Grassland Change (GRAC): 2015 – 2018, 20 m
-4.	Grassland Vegetation Probability Index (GRAVPI): 2018, 10 m
-5.	Ploughing Indicator (PLOUGH): 2012 – 2018, 10 m
+There are five product layers which can be run through the QC Tool: 
+**1. Grassland (GRA): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/gra_2018_010m.json>`_)
 
+**2. Grassland (GRA): 2018, 100 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/gra_2018_100m.json>`_)
+
+**3. Grassland Change (GRAC): 2015 – 2018, 20 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/grac_1518_020m.json>`_)
+
+**4. Grassland Vegetation Probability Index (GRAVPI): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/gravpi_2018_010m.json>`_)
+
+**5. Ploughing Indicator (PLOUGH): 2012 – 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/plough_2018_010m.json>`_)
+
+
+.. contents:: QC Tool looks into the following checks:
+    :depth: 2
 
 Raster checks
 =============
