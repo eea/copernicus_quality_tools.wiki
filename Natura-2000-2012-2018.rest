@@ -4,7 +4,7 @@ NATURA 2000 2012-2018
 
 This product consists of a single combined layer.
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/n2k.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/n2k_2018.json>`_ contains following checks:
     :depth: 1
 
 
