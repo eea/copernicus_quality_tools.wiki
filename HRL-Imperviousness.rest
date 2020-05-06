@@ -1,16 +1,65 @@
+###################
+HRL Imperviousness
+###################
+
 The imperviousness products capture the percentage and change of soil sealing. Built-up areas are characterised by the substitution of the original (semi-) natural land cover or water surface with an artificial, often impervious cover. The imperviousness HRL captures the spatial distribution of artificially sealed areas, including the level of sealing of the soil per area unit. 
 
 Wiki pages related to HRL Imperviousness products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library/hrl-imperviousness-technical-document-prod-2015
 
-There are several product layers which can be run through the QC Tool: 
-1.	Degree of Imperviousness (IMD): 2018, 10 m
-2.	Built up (IBU): 2018, 10 m
-3.	Degree of Imperviousness (IMD): 2018, 100 m
-4.	Share of Built up (SBU): 2018, 100 m
-5.	Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m
-6.	Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m
-7.	Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m
+There are seven product layers which can be run through the QC Tool: 
+
+**1. Degree of Imperviousness (IMD): 2018, 10 m**
+
+**2. Built up (IBU): 2018, 10 m**
+
+**3. Degree of Imperviousness (IMD): 2018, 100 m**
+
+**4. Share of Built up (SBU): 2018, 100 m**
+
+**5. Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m**
+
+**6. Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m**
+
+**7. Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m** 
+
+.
+
+1. Degree of Imperviousness (IMD): 2018, 10 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/imd_2018_010m.json>`_ contains following checks:
+    :depth: 2
+
+2. Built up (IBU): 2018, 10 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/ibu_2018_010m.json>`_ contains following checks:
+    :depth: 2
+
+3. Degree of Imperviousness (IMD): 2018, 100 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/imd_2018_100m.json>`_ contains following checks:
+    :depth: 2
+
+4. Share of Built up (SBU): 2018, 100 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/sbu_2018_100m.json>`_ contains following checks:
+    :depth: 2
+
+5. Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/imc_1518_020m.json>`_ contains following checks:
+    :depth: 2
+
+6. Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/imc_1518_100m.json>`_ contains following checks:
+    :depth: 2
+
+7. Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/imcc_1518_020m.json>`_ contains following checks:
+    :depth: 2
+
 
 Raster checks
 =============
