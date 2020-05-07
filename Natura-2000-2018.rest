@@ -330,28 +330,26 @@ vector.mmu
 
 * feature satisfying exceptional requirements:
 
-  * Feature touching the boundary by a line and having area >= 0.1 ha; 
-  * Feature participating in a complex change if the total area of all the participating features is >= 0.5 ha;  
-  * Linear feature (road, railway, river) having area >= 0.1 ha;  
-  * Urban feature (except road or railway feature) touching road or railway feature and having area >= 0.25 ha;
-  * Feature with one or more exception comments in the ``comment_12`` attribute:  
+  * Feature with one or more exception comments in the ``comment_18`` attribute:  
 
 .. code-block::
  
  Area size exception (at Natura2000 AoI boundary)
  Area size exception (inside Natura2000 AoI boundary)
- Areas related to change
  Splitted change
- Braided River System
- Temporal fluctuation of water level 
+ Areas related to change
+ Different water level
+ Flooded area
+ Braided River
 
 
 **Notes:**
 
-* Linear feature (road, railway, river) has ``maes_3_12`` codes ``[121, 122, 911, 912]``; 
-* Road or railway feature has ``maes_3_12`` codes ``[121, 122]``;
-* Urban feature has ``maes_1_12`` code ``1``;
-* There may be multiple comments in the ``comment_12`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
+* Linear feature (road, railway, river) has ``maes_3_06`` codes ``[1210, 1220, 8110, 8120]``; 
+* Road or railway feature has ``maes_3_06`` codes ``[1210, 1220]``;
+* Urban feature has ``maes_1_06`` code ``1x``;
+* There may be multiple comments in the ``comment_06`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
+
 
 
 *************
