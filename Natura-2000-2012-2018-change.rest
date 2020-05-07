@@ -247,6 +247,20 @@ Set of valid codes for attribute ``maes_4_n2k``:
  8310, 8330, 
  8400,  
 
+
+*************
+vector.change
+*************
+
+**Check description**: Features have distinct code in initial and final year.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+Features satisfying general requirements:   
+
+Feature has distinct code in ``code_4_12`` and ``code_4_18`` columns.
+
 *************
 vector.singlepart
 *************
