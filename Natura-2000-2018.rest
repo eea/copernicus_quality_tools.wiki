@@ -345,10 +345,10 @@ vector.mmu
 
 **Notes:**
 
-* Linear feature (road, railway, river) has ``maes_3_06`` codes ``[1210, 1220, 8110, 8120]``; 
-* Road or railway feature has ``maes_3_06`` codes ``[1210, 1220]``;
-* Urban feature has ``maes_1_06`` code ``1x``;
-* There may be multiple comments in the ``comment_06`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
+* Linear feature (road, railway, river) has ``maes_3_18`` codes ``[1210, 1220, 8110, 8120]``; 
+* Road or railway feature has ``maes_3_18`` codes ``[1210, 1220]``;
+* Urban feature has ``maes_1_18`` code ``1x``;
+* There may be multiple comments in the ``comment_18`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
 
 
 
