@@ -245,7 +245,17 @@ Set of valid codes for attribute ``maes_4_n2k``:
 vector.nodata
 *************
 
-x
+**Check description**: If a feature has nodata set, then all dependent attributes must have specific value.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: If ``nodata_06`` = ``1``, then the values in the following dependent columns have to be set to ``0``: (``maes_1_06`` = 0, ``maes_2_06`` = 0, ``maes_3_06`` = 0, ``maes_4_06`` = 0). 
+
+Parameters:   
+ * ``nodata_column_name``: ``nodata_06`` 
+ * ``nodata_value``: ``1``  
+ * ``dep_column_names``: ``[code_1_06, code_2_06, code_3_06, code_4_06]``  
+ * ``dep_value``: ``0``  
 
 *************
 vector.singlepart
