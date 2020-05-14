@@ -38,7 +38,6 @@
 
   * [[Raster checks]]
 
-    * [[Raster values]]
     * [[Raster MMU]]
     * [[Raster metadata]]
     * [[Raster colour table]]
