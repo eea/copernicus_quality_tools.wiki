@@ -7,6 +7,19 @@ Vector checks
 QC tool does not take tolerance into account during spatial relationship operations such as overlaps, gaps, touches.
 The aim is to make the deliveries portable across the tools without any hassle.
 
+
+raster.unzip
+-------------
+
+Delivery can be unzipped
+.........................
+
+The check can not be skipped.
+The result values of the check are: ``ok``, ``aborted``.
+
+The check verifies that the delivery has been uploaded to QC tool as a valid ZIP file and the ZIP file can be successfully unzipped.
+
+
 vector.naming
 -------------
 
