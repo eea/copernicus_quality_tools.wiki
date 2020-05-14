@@ -17,25 +17,6 @@
 * Checks
 
   * [[Vector checks]]
-
-    * [[Naming conventions]]
-    * [[Attributes]]
-    * [[CRS]]
-    * [[Unique attributes]]
-    * [[Valid codes]]
-    * [[Change codes]]
-    * [[Non-probable changes]]
-    * [[Singlepart polygons]]
-    * [[Geometries]]
-    * [[Vector gaps]]
-    * [[Vector minimum mapping unit]]
-    * [[Vector maximum mapping unit]]
-    * [[Vector minimum mapping width]]
-    * [[Overlapping polygons]]
-    * [[Neighbouring polygons]]
-    * [[Vector and raster layer area]]
-    * [[Vector metadata]]
-
   * [[Raster checks]]
 
 * Products
