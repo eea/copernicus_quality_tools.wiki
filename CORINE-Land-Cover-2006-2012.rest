@@ -295,8 +295,10 @@ vector.gap
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-AOI is defined by boundary package. For every delivery the AOI represents particular country enlarged by 1 km buffer zone. The ``countrycode`` in the geodatabase name indicates the AOI all features in the layer are members of. For example in the geodatabase ``clc2018_mt`` ``mt`` is the ``countrycode`` and the delivery is checked against the AOI file ``vector/clc/boundary_clc_mt`` from the boundary package. 
-Gaps check is not applicable to the change layer. 
+AOI is defined by boundary package, see [[Boundaries]].
+For every delivery the AOI represents particular country enlarged by 1 km buffer zone.
+The ``countrycode`` in the geodatabase name indicates the AOI all features in the layer are members of.
+For example in the geodatabase 'clc2012_mt' ``mt`` is the countrycode and the delivery is checked against the AOI file ``vector/clc/boundary_clc_mt`` from the boundary package.
 
 
 *************
