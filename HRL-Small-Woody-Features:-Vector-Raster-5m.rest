@@ -17,7 +17,7 @@ AOIs:
 
 .. image:: https://github.com/eea/copernicus_quality_tools/blob/master/documentation/Divisions_of_the_large_regions.png
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/swf_2015_vec_ras.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/swf_2015_vec_ras.json>`_ contains following checks:
     :depth: 2
 
 
