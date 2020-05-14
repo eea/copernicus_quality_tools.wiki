@@ -57,6 +57,15 @@ Notes:
 * Inside one delivery, GeoTiff files can be located anywhere in the directory hierarchy, eg. all examples are valid: ``FTY_2015_020m_eu_03035_d04.tif``, ``fty_020m/fty_2015_020m_eu_03035_d04.tif``, ``2015/fty/20m/fty_2015_020m_eu_03035_d04.tif``.
 
 
+raster.format
+-------------
+
+Delivery content uses specific file format
+..........................................
+
+The raster file must be in GeoTIFF format
+
+
 
 raster.inspire
 ---------------
