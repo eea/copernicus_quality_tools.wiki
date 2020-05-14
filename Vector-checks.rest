@@ -28,6 +28,8 @@ vector.naming
 Naming is in accord with specification
 .......................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/naming.py>`_.
+
 The check can not be skipped.
 
 The result values of the check are: ok, aborted.
@@ -50,6 +52,8 @@ vector.attribute
 
 Attribute table check
 .....................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/attribute.py>`_.
 
 ``objectid`` and ``fid`` attributes reserves special treatment.
 These are internal attributes operated by the tools.
@@ -82,6 +86,8 @@ vector.epsg
 CRS (Projection) check
 .......................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/epsg.py>`_.
+
 Each layer in the delivery must have a coordinate reference system (CRS) assigned.
 The CRS definition must include a valid EPSG code.
 For geodatabase deliveries, the CRS definition and EPSG code must be specified in the feature dataset definition.
@@ -99,6 +105,7 @@ vector.import2pg
 Data can be imported into database. 
 ...................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/import2pg.py>`_.
 
 
 vector.unique
@@ -106,6 +113,9 @@ vector.unique
 
 Unique attribute check
 .......................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/unique.py>`_.
+
 
 Attributes described below can contain only unique values.
 In addition, NULL values are not allowed.
@@ -117,6 +127,8 @@ vector.enum
 Valid codes
 ...........
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/enum.py>`_.
+
 The values representing Land use / land cover (LULC) code must belong to a pre-defined set of valid codes.
 Empty text or NULL values are not allowed.
 
@@ -126,6 +138,8 @@ vector.change
 
 Distinct codes in change layer
 ..............................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/change.py>`_.
 
 The check is applicable to change layers only. 
 Change layers are currently parts of CORINE Land Cover, Coastal Zones, Urban Atlas and Natura 2000 products.
@@ -144,6 +158,8 @@ vector.non_probable_changes
 Non-probable changes
 ....................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/non_probable.py>`_.
+
 The check is applicable to the Urban Atlas change layer product only. 
 
 The check reports features where the class change can be found in the list of non-probable changes.
@@ -157,6 +173,8 @@ vector.nodata
 If a feature has nodata set, then all dependent attributes must have specific value. 
 ....................................................................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/nodata.py>`_.
+
 
 
 vector.singlepart
@@ -164,6 +182,8 @@ vector.singlepart
 
 Singlepart polygon check
 ........................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/singlepart.py>`_.
 
 The QC tool does not allow multi-part geometries.
 
@@ -187,6 +207,8 @@ vector.geometry
 Geometries are valid
 ....................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/geometry.py>`_.
+
 * feature satisfying general requirements:
 
   * Feature with valid geometries as defined by Open Geospatial Consortium's OpenGIS specification. See https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity
@@ -202,6 +224,8 @@ vector.area
 Calculated area and value in the column ``area`` coincide (are within specified tolerance). 
 ...........................................................................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/area.py>`_.
+
 
 
 vector.gap
@@ -209,6 +233,8 @@ vector.gap
 
 There is no gap in the AOI
 ...........................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/gap.py>`_.
 
 There must be no area inside AOI not being covered by some of the layer features.
 Areas inside AOI not covered by any of the features (gaps) are reported as error features created for the purpose.
@@ -219,6 +245,8 @@ vector.mmu
 
 Minimum mapping unit
 ....................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/mmu.py>`_.
 
 ``Boundary`` for the purpose of vector minimum mapping unit (MMU) requirements means virtual geometry which is created as union of all features of chosen status layer.
 If the layer being checked represents status layer, then the chosen status layer is the same layer.
@@ -232,6 +260,8 @@ vector.mxmu
 Maximum mapping unit
 ....................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/mxmu.py>`_.
+
 ``Area`` refers to the value in the ``area`` attribute.
 
 Applicable to ``HRL Small Woody Features: Vector Raster 5m`` only. 
@@ -243,6 +273,8 @@ vector.mmw
 Minimum mapping width
 .....................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/mmw.py>`_.
+
 All features not satisfying any requirements specified below are considered warning features.
 This way, as there is no error feature, the check always results in ``ok`` status.
 
@@ -252,6 +284,8 @@ vector.mxmw
 
 Maximum mapping width
 .....................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/mxmw.py>`_.
 
 Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
 
@@ -263,6 +297,8 @@ vector.mml
 
 Minimum mapping length
 ......................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/mml.py>`_.
 
 Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
 
@@ -276,6 +312,8 @@ vector.overlap
 No overlapping polygons
 .......................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/overlap.py>`_.
+
 There must be no feature having any part of its interior common with any other feature (aka overlaps).
 
 
@@ -286,6 +324,8 @@ vector.neighbour
 No neighbouring polygons with the same code
 ...........................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/neighbour.py>`_.
+
 Every two neighbouring features in the same layer must be of distinct class.
 However, there are slight differences across products.
 
@@ -295,6 +335,8 @@ vector.layer_area
 
 Vector and raster layer area comparison
 .......................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/layer_area.py>`_.
 
 Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
 
@@ -308,6 +350,8 @@ vector.compactness
 Linear and patchy features have appropriate compactness coefficient. 
 ....................................................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/compactness.py>`_.
+
 Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
 
 Linear feature having compactness coefficient greater than 0.75 is reported as error. 
@@ -320,6 +364,8 @@ vector.inspire
 
 Metadata
 ........
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/inspire.py>`_.
 
 EEA-MSGI has been developed by EEA to meet needs and demands for interoperability of metadata.
 EEA’s standard for metadata is a profile of the ISO 19115 standard for geographic metadata and contains more elements than the minimum required to comply the INSPIRE metadata regulation.
