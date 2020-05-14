@@ -5,7 +5,7 @@ Riparian Zones 2012-2018 (RPZ_2018)
 This product consists of a single combined layer.
 
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/rpz_2018.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/rpz_2018.json>`_ contains following checks:
     :depth: 1
 
 
