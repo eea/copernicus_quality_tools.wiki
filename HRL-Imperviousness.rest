@@ -253,25 +253,95 @@ raster.value
 **Requirements**:
 
 1.	Degree of Imperviousness (IMD): 2018, 10 m
-* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *     0; all non-impervious areas;
+  * 1-100; imperviousness values;
+  *   254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *   255; NoData;
+
 
 2.	Built up (IBU): 2018, 10 m
-* the value of the pixel must be from the set ``0, 1, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *     0; 
+  *     1;
+  *   254; 
+  *   255; 
+
 
 3.	Degree of Imperviousness (IMD): 2018, 100 m
-* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *     0; all non-impervious areas;
+  * 1-100; imperviousness values;
+  *   254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *   255; NoData;
+
 
 4.	Share of Built up (SBU): 2018, 100 m
-* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0-100; 
+  *   254; 
+  *   255; 
+
 
 5.	Degree of Imperviousness Change (IMC): 2015 – 2018, 20 m
-* the value of the pixel must be from the set ``-100-100, 201, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *    0-99; decrease (0 = 100% decrease, 99 = 1% decrease...);
+  *     100; stable built-up;
+  * 101-200; increase (101 = 1% increase, 200 = 100% increase);
+  *     201; stable non built-up;
+  *     254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *     255; NoData;
+
 
 6.	Degree of Imperviousness Change (IMC): 2015 – 2018, 100 m
-* the value of the pixel must be from the set ``-100-100, 201, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *    0-99; decrease (0 = 100% decrease, 99 = 1% decrease...);
+  *     100; stable built-up;
+  * 101-200; increase (101 = 1% increase, 200 = 100% increase);
+  *     201; stable non built-up;
+  *     254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  *     255; NoData;
+
 
 7.	Degree of Imperviousness Change Classified (IMCC): 2015 – 2018, 20 m
-* the value of the pixel must be from the set ``0, 1, 2, 10, 11, 12, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; 
+  *   1;
+  *   2; 
+  *   10;
+  *   11; 
+  *   12;
+  *   254; 
+  *   255; 
+
 
 
 raster.colour
