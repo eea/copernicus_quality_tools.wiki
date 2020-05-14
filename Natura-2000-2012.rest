@@ -311,7 +311,7 @@ vector.gap
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-AOI is defined by boundary package. AOI represents the union of all Buffered Natura 2000 sites. The value of ‘id’ attribute indicates the Natura 2000 site the feature is covered by. For every delivery there is a contract fixing the set of sites the delivery should supply. 
+AOI is defined by boundary package. AOI represents the union of all Buffered Natura 2000 sites. The value of ``id`` attribute indicates the Natura 2000 site the feature is covered by. For every delivery there is a contract fixing the set of sites the delivery should supply. 
 
 
 *************
