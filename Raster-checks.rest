@@ -11,6 +11,8 @@ raster.unzip
 Delivery can be unzipped
 .........................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/unzip.py>`_.
+
 The check can not be skipped.
 The result values of the check are: ``ok``, ``aborted``.
 
@@ -22,6 +24,8 @@ raster.naming
 
 File names match file naming conventions
 ........................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/naming.py>`_.
 
 The check can not be skipped.
 The result values of the check are: ``ok``, ``aborted``.
@@ -73,6 +77,8 @@ raster.inspire
 Metadata are in accord with INSPIRE specification
 ..................................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/inspire.py>`_.
+
 A raster product delivery must contain a valid INSPIRE compliant XML metadata file and INSPIRE mapping tables.
 
 INSPIRE mapping tables show the evidence that the products delivered are compatible with the INSPIRE Data Specification on Land Cover.
@@ -90,6 +96,7 @@ raster.attribute
 Attribute table is composed of prescribed attributes
 ....................................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/attribute.py>`_.
 
 Each HRL raster delivery must have a ``.tif.vat.dbf`` file with a raster attribute table.
 Only attribute names are checked.
@@ -108,6 +115,8 @@ raster.epsg
 Raster uses specific EPSG code
 ..............................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/epsg.py>`_.
+
 The EPSG authority must be part of the GeoTiff file's spatial reference system information.
 The only accepted EPSG code is ``EPSG:3035`` (ETRS89 ETRS-LAEA equal-area projection).
 The EPSG code must be explicitly included in the CRS definition.
@@ -119,6 +128,8 @@ raster.pixel_size
 Pixel has specific size
 .......................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/pixel_size.py>`_.
+
 All cells in the raster product must have the same cell size.
 Required cell size is specified by the **cellsize** parameter in each product definition.
 
@@ -128,6 +139,8 @@ raster.origin
 
 Bounding box upper left corner is positioned on grid
 ....................................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/origin.py>`_.
 
 * Upper-left X, Y coordinates of the raster must be divisible by raster cell size with no remainder;
 * Upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder.
@@ -139,6 +152,8 @@ raster.bit_depth
 Raster datatype is of specific bit depth
 .........................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/bit_depth.py>`_.
+
 The GeoTiff file in the raster delivery must conform to required data type.
 The required data type is ``Byte`` (values from 0 to 255) or ``Int16`` (values from -32768 to +32767)
 
@@ -148,6 +163,8 @@ raster.compress
 
 Raster uses specific compression formats
 ........................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/compress.py>`_.
 
 A raster delivery must have a compression type specified. 
 The compression type of the GeoTiff file must be LZW.
@@ -159,6 +176,8 @@ raster.value
 Pixels have specific values
 ...........................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/value.py>`_.
+
 Only values specified in the list by each Product are allowed. Other values are reported as errors. Pixels with value 255 are considered to be 'NoData' or outside mapping area. It is not required that the raster has a 'NoDataValue' property set.
 
 
@@ -167,6 +186,8 @@ raster.gap
 
 There is no gap in the AOI
 ..........................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/gap.py>`_.
 
 The AOI is defined by the boundary package, see [[Boundaries]].
 There must be no cell having the value set to ``NoData`` inside the AOI.
@@ -180,6 +201,8 @@ raster.tile
 The GeoTiff raster file is stored in tiled format
 .................................................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/tile.py>`_.
+
 The data inside the GeoTiff raster file must be stored in tiles. The number of rows and columns in one tile must not be greater than the ``max_blocksize`` setting. Recommended tile size is ``256 x 256`` or ``512 x 512`` pixels. For more detail about tiled GeoTiff format, see the Cloud-Optimized GeoTiff specification (https://www.cogeo.org/).
 
 raster.mmu
@@ -187,6 +210,8 @@ raster.mmu
 
 Minimum mapping unit
 ....................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/mmu.py>`_.
 
 Raster minimum mapping unit (MMU) check identifies patches with area smaller than specified MMU. To determine if a raster cell belongs to a patch, 4-way connectivity is used (two raster cells touching only by cell corner are not considered as part of the same patch). Cells with value 255 (NoData) are excluded from the MMU check.
 
@@ -196,6 +221,8 @@ raster.color
 
 Color table is in accord with specification
 ............................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/color.py>`_.
 
 Each raster delivery GeoTiff file must have a colour table.
 The colour table must be embedded in the GeoTiff file and provided in form of a ``tif.clr`` text file
