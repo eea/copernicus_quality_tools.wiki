@@ -176,13 +176,46 @@ raster.value
 **Requirements**:
 
 1.	Water & Wetness (WAW): 2018, 10 m
-* the value of the pixel must be from the set ``0, 1, 2, 3, 4, 253, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; no water/no wet areas;
+  *   1; permanent water;
+  *   2; temporary water;
+  *   3; permanently wet;
+  *   4; temporary wet;
+  * 253; unclassifiable;
+  * 254; unclassifiable;
+  * 255; sea water and area outside the production unit;
+
 
 2.	Water & Wetness (WAW): 2018, 100 m
-* the value of the pixel must be from the set ``0, 1, 2, 3, 4, 253, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; no water/no wet areas;
+  *   1; permanent water;
+  *   2; temporary water;
+  *   3; permanently wet;
+  *   4; temporary wet;
+  * 253; unclassifiable;
+  * 254; unclassifiable;
+  * 255; sea water and area outside the production unit;
 
 3.	Water & Wetness Probability Index (WWPI): 2018, 10 m
-* the value of the pixel must be from the set ``0-100, 253, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  * 0-100; 
+  * 253; 
+  * 254; 
+  * 255; 
 
 
 raster.colour
