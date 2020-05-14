@@ -2,19 +2,52 @@ Symbolic layer names
 ====================
 
 A product can have more than one layer defined.
-Every check needs to know what layer it should perform the checking on.
-It is specified in product definition.
+For every check it needs to be defined which layer the check should be performed on.
+This is specified in product definition.
 Moreover, some checks check actual layer against another layer, eg. against boundary.
-For all the above, the implementation introduces symbolic names of layers.
+For all of the above, the implementation introduces symbolic names of layers.
 v1 check is then responsible for assigning such symbolic names to layers present in a delivery.
 
 
-Corine land cover
+CORINE Land Cover
 -----------------
 
-* initial / revised / old;
-* reference / current / final / new;
-* change / clc-changes.
+* CLC2012 (Multi-layer: 2 status and 1 change layers);
+* CLC2018 (Multi-layer: 2 status and 1 change layers);
+
+
+Natura 2000
+-----------
+
+* n2k 2006 (status layer);
+* n2k 2012 (status layer);
+* n2k 2018 (status layer); 
+* n2k 2012/2006 (change layer); 
+* n2k 2018/2012 (change layer);  
+
+
+Riparian zones
+--------------
+
+* rpz 2012 (status layer); 
+* rpz 2018 (combined layer);
+
+
+Coastal zones
+-------------
+
+* cz 2012 (status layer); 
+* cz 2018 (status layer); 
+* cz change (change layer); 
+
+
+Urban Atlas
+-----------
+
+* UA 2012 (status layer); 
+* UA 2018 (status layer); 
+* UA Street Tree Layer (status layer); 
+* UA Change (change layer); 
 
 
 HRL Small Woody Features vector+ 5m raster
@@ -23,37 +56,3 @@ HRL Small Woody Features vector+ 5m raster
 * vector (swf_vec);
 * raster 5m (swf_ras);
 
-HRL Small Woody Features 100m raster
-------------------------------------------
-
-* small woody features raster (swf_100m);
-* additional woody features raster (awf_100m);
-* small + additional woody features raster (swfawf_100m);
-
-
-Urban Atlas 2012 Status
------------------------
-
-* reference;
-
-Urban Atlas 2018 Status
------------------------
-
-* reference;
-
-Urban Atlas 2012-2018 Change
-----------------------------
-
-* change;
-
-
-Natura 2000
------------
-
-* n2k;
-
-
-Riparian zones
---------------
-
-* rpz;
