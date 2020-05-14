@@ -147,6 +147,20 @@ vector.singlepart
 Singlepart polygon check
 ........................
 
+The QC tool does not allow multi-part geometries.
+
+All layers in all vector products:
+
+* feature satisfying general requirements:
+
+  * feature is a single-part polygon; a single-part polygon may contain holes, but may not contain multiple exterior rings.
+
+Reference:
+
+* OGC Simple feature access specification, http://www.opengeospatial.org/standards/sfa,
+
+  * chapter 6.1.11 Polygon,
+  * chapter 6.1.13 MultiSurface.
 
 
 vector.geometry
@@ -155,6 +169,13 @@ vector.geometry
 Geometries are valid
 ....................
 
+* feature satisfying general requirements:
+
+  * Feature with valid geometries as defined by Open Geospatial Consortium's OpenGIS specification. See https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity
+
+* For each feature with invalid geometry, the invalid geometry reason (i.e. self-intersection) and invalid geometry location can be found in the attachment error table.
+
+* NOTE: Ring self-intersections, while considered valid by ArcGIS, are also reported as errors by the QC tool.
 
 
 vector.gap
@@ -163,6 +184,8 @@ vector.gap
 There is no gap in the AOI
 ...........................
 
+There must be no area inside AOI not being covered by some of the layer features.
+Areas inside AOI not covered by any of the features (gaps) are reported as error features created for the purpose.
 
 
 vector.mmu
