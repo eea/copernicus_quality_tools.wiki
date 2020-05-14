@@ -8,7 +8,7 @@ QC tool does not take tolerance into account during spatial relationship operati
 The aim is to make the deliveries portable across the tools without any hassle.
 
 
-raster.unzip
+vector.unzip
 -------------
 
 Delivery can be unzipped
