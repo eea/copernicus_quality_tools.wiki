@@ -257,6 +257,11 @@ vector.gap
 
 * ``boundary_unit_column_name``: ``du_id``
 
+AOI is defined by boundary package, see [[Boundaries]].
+For every delivery the AOI consists of riparian zones delimited by delivery unit.
+The delivery unit is an area defined by Riparian zones specification.
+The value of ``du_id`` attribute indicates the delivery unit the feature is covered by and thus the AOI the feature is member of.
+
 
 *************
 vector.mmu
