@@ -5,7 +5,7 @@ CORINE Land Cover 2006-2012
 This product consists of three layers, i.e. multi-layer delivery including two status layers and one change layer. 
 
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clc2012.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clc2012.json>`_ contains following checks:
     :depth: 1
 
 
