@@ -208,19 +208,69 @@ raster.value
 **Requirements**:
 
 1.	Grassland (GRA): 2018, 10 m
-* the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; all non-grass areas;
+  *   1; grassy and non-woody vegetation;
+  *   2; 
+  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  * 255; NoData;
+
 
 2.	Grassland (GRA): 2018, 100 m
-* the value of the pixel must be from the set ``0, 1, 2, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; all non-grass areas;
+  *   1; grassy and non-woody vegetation;
+  *   2; 
+  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  * 255; NoData;
 
 3.	Grassland Change (GRAC): 2015 – 2018, 20 m
-* the value of the pixel must be from the set ``0, 1, 2, 10, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; all non-grass areas;
+  *   1; grassy and non-woody vegetation;
+  *   2; 
+  *  10; 
+  * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
+  * 255; NoData;
 
 4.	Grassland Vegetation Probability Index (GRAVPI): 2018, 10 m
-* the value of the pixel must be from the set ``0-100, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  * 0-100
+  * 254;
+  * 255; 
+
 
 5.	Ploughing Indicator (PLOUGH): 2012 – 2018, 10 m
-* the value of the pixel must be from the set ``0, 1, 2, 3, 4, 5, 6, 254, 255``.
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; 
+  *   1; 
+  *   2; 
+  *   3; 
+  *   4; 
+  *   5; 
+  *   6; 
+  * 254; 
+  * 255; 
 
 
 raster.colour
