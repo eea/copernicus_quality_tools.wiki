@@ -91,6 +91,14 @@ To add a valid EPSG code to the ``.prj`` file, use GDAL software (``gdal_transla
 Product specific sets of allowed EPSG codes are described below.
 
 
+vector.import2pg
+----------------
+
+Data can be imported into database. 
+...................................
+
+
+
 vector.unique
 -------------
 
@@ -141,6 +149,14 @@ Such features are reported as warning features.
 The check is informative and always results in ``ok`` status.
 
 
+vector.nodata
+--------------
+
+If a feature has nodata set, then all dependent attributes must have specific value. 
+....................................................................................
+
+
+
 vector.singlepart
 -----------------
 
@@ -178,6 +194,14 @@ Geometries are valid
 * NOTE: Ring self-intersections, while considered valid by ArcGIS, are also reported as errors by the QC tool.
 
 
+vector.area
+-----------
+
+Calculated area and value in the column ``area`` coincide (are within specified tolerance). 
+...........................................................................................
+
+
+
 vector.gap
 ----------
 
@@ -200,8 +224,8 @@ If the layer being checked represents change layer, then the chosen layer is spe
 Such boundary definition applies to all products below.
 
 
-vector.max_area
----------------
+vector.mxmu
+-----------
 
 Maximum mapping unit
 ....................
@@ -219,6 +243,29 @@ Minimum mapping width
 
 All features not satisfying any requirements specified below are considered warning features.
 This way, as there is no error feature, the check always results in ``ok`` status.
+
+
+vector.mxmw
+----------
+
+Maximum mapping width
+.....................
+
+Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
+
+If a negative buffer applied on a geometry leaves empty geometry, such corresponding feature is reported as warning. 
+
+
+vector.mml
+-----------
+
+Minimum mapping length
+......................
+
+Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
+
+Medial axis is generated for every geometry. If the length of the axis is less or equal than 50 m, such corresponding feature is reported as warning. 
+
 
 
 vector.overlap
@@ -247,6 +294,22 @@ vector.layer_area
 Vector and raster layer area comparison
 .......................................
 
+Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
+
+Vector and raster layer have similar area. Difference of ``> 0.5 %`` results in error. Difference between ``0.05 %`` and ``0.5%`` results in warning. 
+
+
+
+vector.compactness
+-------------------
+
+Linear and patchy features have appropriate compactness coefficient. 
+....................................................................
+
+Only applicable to ``Small Woody Features: Vector Raster 5 m`` layer. 
+
+Linear feature having compactness coefficient greater than 0.75 is reported as error. 
+Compactness of patchy features must be greater than 0.75. 
 
 
 
