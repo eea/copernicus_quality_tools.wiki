@@ -4,7 +4,7 @@ Urban Atlas Change 2012- 2018
 
 This product consists of a single change layer.
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/ua_change_2012_2018.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua_change_2012_2018.json>`_ contains following checks:
     :depth: 1
 
 
