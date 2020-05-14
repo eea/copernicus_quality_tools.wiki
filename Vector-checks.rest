@@ -14,6 +14,8 @@ raster.unzip
 Delivery can be unzipped
 .........................
 
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/vector/unzip.py>`_.
+
 The check can not be skipped.
 The result values of the check are: ``ok``, ``aborted``.
 
