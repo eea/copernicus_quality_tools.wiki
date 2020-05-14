@@ -38,8 +38,6 @@
 
   * [[Raster checks]]
 
-    * [[Raster colour table]]
-
 * Products
 
   * [[Vector products]]
