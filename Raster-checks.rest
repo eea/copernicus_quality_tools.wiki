@@ -192,3 +192,13 @@ Each raster delivery GeoTiff file must have a colour table.
 The colour table must be embedded in the GeoTiff file and provided in form of a ``tif.clr`` text file
 which is part of the delivery.
 Values in the GeoTiff colour table and in the ``.tif.clr`` colour table must match.
+
+
+* Colours common to all products
+
+.. code-block::
+
+  * 254; RGB = (153, 135, 153); unclassifiable;
+  * 255; RGB = (  0,   0,   0); outside area;
+
+
