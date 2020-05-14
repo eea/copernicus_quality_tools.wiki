@@ -70,6 +70,10 @@ INSPIRE mapping tables show the evidence that the products delivered are compati
 This evidence is provided as table document showing the associations between the source (product/deliverable) and the target data model (INSPIRE Data Specification on Land Cover).
 Mapping tables are provided together with the final products.
 
+Reference:
+
+* Copernicus Land Monitoring Service, High Resolution Layer Forest, Product Specifications, https://land.copernicus.eu/user-corner/technical-library/hrl-forest, chapter 5. INSPIRE Metadata and mapping tables;
+
 
 raster.attribute
 -----------------
