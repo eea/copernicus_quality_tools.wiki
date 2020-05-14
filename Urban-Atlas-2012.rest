@@ -4,7 +4,7 @@ Urban Atlas 2012
 
 This product consists of a single status layer.
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/ua2012.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua2012.json>`_ contains following checks:
     :depth: 1
 
 
