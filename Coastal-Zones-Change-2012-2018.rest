@@ -329,8 +329,7 @@ vector.mmu
 
 Feature satisfying general requirements:  
 
-* Feature of class ``7230`` (Intertidal flats) and ``8420`` (coastal waters) having area >= 25 ha.
-* Feature of ``any other class`` having area >= 0.5 ha; 
+* Feature having area >= 0.5 ha; 
 
 Feature satisfying exceptional requirements:  
  
