@@ -141,16 +141,6 @@ raster.naming
   * letter case is irrelevant;
   * example of filename: ``imcc_1518_020m_eu_03035.tif``;
 
-raster.format
--------------
-
-**Check description**: Delivery content uses specific file format.
-
-**Required check**, the check cannot be skipped.
-
-**Requirements**:
-
-* the raster file must be GeoTIFF;
 
 
 raster.attribute
