@@ -56,18 +56,6 @@ raster.naming
   * example of filename: ``swf_2015_005m_PL_03035_71_v1_1.tif``;
 
 
-*************
-raster.format
-*************
-
-**Check description**: Delivery content uses specific file format.
-
-**Required check**, the check cannot be skipped.
-
-**Requirements**:
-
-* the raster file must be GeoTIFF;
-
 
 *************
 raster.epsg
