@@ -25,20 +25,21 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` format or ``PostgreSQL/PostGIS DB dump (dump)``. 
+**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` or ``Geopackage (gpkg)`` format. 
 
 **Naming convention**: 
 
 
 The layer name must match regex: 
 
-``^n2k_du[0-9]{3}[a-z]_lclu_v[0-9]+_[0-9]{8}$``
+``^n2k_du[0-9]{3}[a-z]_Status2006_lclu_v[0-9]+_[0-9]{8}$``
 
 * the name must start with 'n2k'
 * followed by a delivery unit number which consist of: 
    - 'du'
    - 3 numbers [0-9]
    - A letter [a-z]
+* followed by 'Status2006'
 * followed by '_lclu'
 * followed by a version which consist of: 
    - Letter 'v'
@@ -46,9 +47,9 @@ The layer name must match regex:
 * the ending must end with a date which consist of 8 numbers signifying the date of delivery (yyyymmdd)
 
 Naming example: 
-``N2k_DU001A_LCLU_v1_20120530.gdb``
+``N2k_DU001A_Status2006_LCLU_v1_20120530.gdb``
 
-Boundary source: ``boundary_n2k.shp``
+Boundary source: ``boundary_n2k.gpkg``
 
 
 *************
@@ -68,10 +69,10 @@ Required attributes:
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
 * ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
 * ``“grasstype“: “string“`` (length=254), predominant grassland type; 
-* ``“maes_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2006; 
-* ``“maes_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
-* ``“maes_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
-* ``“maes_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006; * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
+* ``“code_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2006; 
+* ``“code_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
+* ``“code_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
+* ``“code_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006; * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
 * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
 * ``“area_ha“: “Double“``, area in hectare; 
 * ``“revision“: “integer“`` (precision=9), note if a polygon has undergone a technical revision; 
@@ -153,13 +154,13 @@ Below is a list of the allowed LC/LU codes for MAES1-4 level based on AD 03. Due
 
 **Requirements**:
 
-Set of valid codes for attribute ``maes_1_n2k``:   
+Set of valid codes for attribute ``code_1_n2k``:   
 
 .. code-block::
 
  1, 2, 3, 4, 5, 6, 7, 8 
 
-Set of valid codes for attribute ``maes_2_n2k``:   
+Set of valid codes for attribute ``code_2_n2k``:   
 
 .. code-block::
 
@@ -174,7 +175,7 @@ Set of valid codes for attribute ``maes_2_n2k``:
  81, 82, 83, 84, 
   
 
-Set of valid codes for attribute ``maes_3_n2k``:   
+Set of valid codes for attribute ``code_3_n2k``:   
 
 .. code-block::
 
@@ -206,7 +207,7 @@ Set of valid codes for attribute ``maes_3_n2k``:
  831, 833, 
  840,    
 
-Set of valid codes for attribute ``maes_4_n2k``:   
+Set of valid codes for attribute ``code_4_n2k``:   
 
 .. code-block::
 
@@ -249,7 +250,7 @@ vector.nodata
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: If ``nodata_06`` = ``1``, then the values in the following dependent columns have to be set to ``0``: (``maes_1_06`` = ``0``, ``maes_2_06`` = ``0``, ``maes_3_06`` = ``0``, ``maes_4_06`` = ``0``). 
+**Requirements**: If ``nodata_06`` = ``1``, then the values in the following dependent columns have to be set to ``0``: (``code_1_06`` = ``0``, ``code_2_06`` = ``0``, ``code_3_06`` = ``0``, ``code_4_06`` = ``0``). 
 
 Parameters:   
  * ``nodata_column_name``: ``nodata_06`` 
@@ -345,9 +346,9 @@ vector.mmu
 
 **Notes:**
 
-* Linear feature (road, railway, river) has ``maes_3_06`` codes ``[1210, 1220, 8110, 8120]``; 
-* Road or railway feature has ``maes_3_06`` codes ``[1210, 1220]``;
-* Urban feature has ``maes_1_06`` code ``1x``;
+* Linear feature (road, railway, river) has ``code_3_06`` codes ``[1210, 1220, 8110, 8120]``; 
+* Road or railway feature has ``code_3_06`` codes ``[1210, 1220]``;
+* Urban feature has ``code_1_06`` code ``1x``;
 * There may be multiple comments in the ``comment_06`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
 
 
@@ -395,7 +396,7 @@ vector.neighbour
 
 Feature satisfying general requirements: 
 
-* Feature has no neighbouring feature of the same classes recorded in attributes maes_4_06; 
+* Feature has no neighbouring feature of the same classes recorded in attributes code_4_06; 
 
 * feature satisfying exceptional requirements:
 
