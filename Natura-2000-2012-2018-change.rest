@@ -26,14 +26,14 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` format or ``PostgreSQL/PostGIS DB dump (dump)``. 
+**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` or ``Geopackage (gpkg)`` format. 
 
 **Naming convention**: 
 
 
 The layer name must match regex: 
 
-``^n2k_du[0-9]{3}[a-z]_lclu_v[0-9]+_[0-9]{8}$``
+``^n2k_du[0-9]{3}[a-z]_Change2012-2018_lclu_v[0-9]+_[0-9]{8}$``
 
 * the name must start with 'n2k'
 * followed by a delivery unit number which consist of: 
@@ -47,9 +47,9 @@ The layer name must match regex:
 * the ending must end with a date which consist of 8 numbers signifying the date of delivery (yyyymmdd)
 
 Naming example: 
-``N2k_DU001A_LCLU_v1_20120530.gdb``
+``N2k_DU001A_Change2012-2018_LCLU_v1_20120530.gdb`` with one layer ``N2k_DU001A_Change2012-2018_LCLU_v1_20120530``
 
-Boundary source: ``boundary_n2k.shp``
+Boundary source: ``boundary_n2k.gpkg``
 
 
 *************
@@ -69,18 +69,17 @@ Required attributes:
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
 * ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
 * ``“grasstype“: “string“`` (length=254), predominant grassland type; 
-* ``“maes_1_12“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2012; 
-* ``“maes_2_12“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2012; 
-* ``“maes_3_12“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2012;
-* ``“maes_4_12“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2012;
-* ``“comment_12“: “string“`` (length=254), comment field for additional information for LU/LC 2012; 
+* ``“code_1_12“: “integer“`` (precision=9), class code of level 1 for LU/LC 2012; 
+* ``“code_2_12“: “integer“`` (precision=9), class code of level 2 for LU/LC 2012; 
+* ``“code_3_12“: “integer“`` (precision=9), class code of level 3 for LU/LC 2012;
+* ``“code_4_12“: “integer“`` (precision=9), class code of level 4 for LU/LC 2012;
 * ``“nodata_12“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
-* ``“maes_1_18“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2018;
-* ``“maes_2_18“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2018;
-* ``“maes_3_18“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2018;
-* ``“maes_4_18“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2018;
-* ``“comment_18“: “string“`` (length=254), comment field for additional information for LU/LC 2018;
+* ``“code_1_18“: “integer“`` (precision=9), class code of level 1 for LU/LC 2018;
+* ``“code_2_18“: “integer“`` (precision=9), class code of level 2 for LU/LC 2018;
+* ``“code_3_18“: “integer“`` (precision=9), class code of level 3 for LU/LC 2018;
+* ``“code_4_18“: “integer“`` (precision=9), class code of level 4 for LU/LC 2018;
 * ``“nodata_18“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
+* ``“comment“: “string“`` (length=254), comment field for additional information;
 * ``“area_ha“: “Double“``, area in hectare; 
 * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LU/LC 2018 & 2012; 
 
@@ -123,9 +122,9 @@ vector.inspire
 
 .. code-block::
 
-  +-- N2k_du001a_lclu_v1_20120530.gdb           (Geodatabase name),
-  +-- Metadata/                                 (Metadata subfolder),
-          +-- N2k_du001a_lclu_v1_20120530.xml   (INSPIRE XML metadata document)   
+  +-- N2k_du001a_Change2012-2018_lclu_v1_20120530.gdb           (Geodatabase name),
+  +-- Metadata/                                                 (Metadata subfolder),
+          +-- N2k_du001a_Change2020-2018_lclu_v1_20120530.xml   (INSPIRE XML metadata document)   
 
 * The XML metadata document must be compliant with INSPIRE metadata specifications. 
 
@@ -161,13 +160,13 @@ Below is a list of the allowed LC/LU codes for MAES1-4 level based on AD 03. Due
 
 **Requirements**:
 
-Set of valid codes for attribute ``maes_1_n2k``:   
+Set of valid codes for attributes ``code_1_2012`` and ``code_1_2018``:   
 
 .. code-block::
 
  1, 2, 3, 4, 5, 6, 7, 8 
 
-Set of valid codes for attribute ``maes_2_n2k``:   
+Set of valid codes for attributes ``code_2_2012`` and ``code_2_2018``:   
 
 .. code-block::
 
@@ -182,7 +181,7 @@ Set of valid codes for attribute ``maes_2_n2k``:
  81, 82, 83, 84, 
   
 
-Set of valid codes for attribute ``maes_3_n2k``:   
+Set of valid codes for attributes ``code_3_2012`` and ``code_3_2018``:   
 
 .. code-block::
 
@@ -214,7 +213,7 @@ Set of valid codes for attribute ``maes_3_n2k``:
  831, 833, 
  840,    
 
-Set of valid codes for attribute ``maes_4_n2k``:   
+Set of valid codes for attributes ``code_4_2012`` and ``code_4_2018``:   
 
 .. code-block::
 
@@ -299,7 +298,7 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 vector.area
 *************
 
-**Check description**: Calculated area and value in the column 'area' coincide. 
+**Check description**: Calculated area and value in the column 'area_ha' coincide. 
 
 **Optional check**, the check may be skipped.
 
@@ -389,11 +388,11 @@ vector.neighbour
 
 Feature satisfying general requirements: 
 
-* Feature has no neighbouring feature of the same classes recorded in attributes maes_4_12 and maes_4_18; 
+* Feature has no neighbouring feature of the same classes recorded in attributes code_4_12 and code_4_18; 
 
 * feature satisfying exceptional requirements:
 
-  * feature having one of the following comments present in the ``comment_18`` column:
+  * feature having one of the following comments present in the ``comment`` column:
     
     * ``Braided River System``;
     * ``Flooded area``;
