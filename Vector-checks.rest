@@ -316,6 +316,8 @@ The check definition can be found `here <https://github.com/eea/copernicus_quali
 
 There must be no feature having any part of its interior common with any other feature (aka overlaps).
 
+NOTE: The result of vector.overlap check may show presence of overlapping polygons, although ArcGIS did not find any overlaps. This mismatch is caused by ArcGIS tolerance setting. If your data does not pass the QC tool vector.overlap check, please apply Integrate (data management) tool in ArcGIS on the data with XY tolerance = 1 mm. This will adjust coordinates of adjacent polygon pairs and make your data pass through QC tool's overlapping polygon checks
+
 
 
 vector.neighbour
