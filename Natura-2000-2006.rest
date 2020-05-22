@@ -4,7 +4,7 @@ Natura 2000 2006
 
 This product consists of a single status layer.
 
-.. contents:: The product definition contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/n2k_2006.json>`_ contains following checks:
     :depth: 1
 
 *************
@@ -47,7 +47,7 @@ The layer name must match regex:
 * the ending must end with a date which consist of 8 numbers signifying the date of delivery (yyyymmdd)
 
 Naming example: 
-``N2k_DU001A_Status2006_LCLU_v1_20120530.gdb``
+``N2k_DU001A_Status2006_LCLU_v1_20120530.gdb`` with one layer named ``N2k_DU001A_Status2006_LCLU_v1_20120530``
 
 Boundary source: ``boundary_n2k.gpkg``
 
@@ -69,10 +69,10 @@ Required attributes:
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
 * ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
 * ``“grasstype“: “string“`` (length=254), predominant grassland type; 
-* ``“code_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2006; 
-* ``“code_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
-* ``“code_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
-* ``“code_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006; * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
+* ``“code_1_06“: “integer“`` (precision=9), class code of level 1 for LU/LC 2006; 
+* ``“code_2_06“: “integer“`` (precision=9), class code of level 2 for LU/LC 2006; 
+* ``“code_3_06“: “integer“`` (precision=9), class code of level 3 for LU/LC 2006;
+* ``“code_4_06“: “integer“`` (precision=9), class code of level 4 for LU/LC 2006; * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
 * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
 * ``“area_ha“: “Double“``, area in hectare; 
 * ``“revision“: “integer“`` (precision=9), note if a polygon has undergone a technical revision; 
@@ -116,9 +116,9 @@ vector.inspire
 
 .. code-block::
 
-  +-- N2k_du001a_lclu_v1_20060530.gdb           (Geodatabase name),
-  +-- Metadata/                                 (Metadata subfolder),
-          +-- N2k_du001a_lclu_v1_20060530.xml   (INSPIRE XML metadata document)   
+  +-- N2k_du001a_Status2006_lclu_v1_20060530.gdb           (Geodatabase name),
+  +-- Metadata/                                            (Metadata subfolder),
+          +-- N2k_du001a_Status2006_lclu_v1_20060530.xml   (INSPIRE XML metadata document)   
 
 * The XML metadata document must be compliant with INSPIRE metadata specifications. 
 
@@ -154,13 +154,13 @@ Below is a list of the allowed LC/LU codes for MAES1-4 level based on AD 03. Due
 
 **Requirements**:
 
-Set of valid codes for attribute ``code_1_n2k``:   
+Set of valid codes for attribute ``code_1_06``:   
 
 .. code-block::
 
  1, 2, 3, 4, 5, 6, 7, 8 
 
-Set of valid codes for attribute ``code_2_n2k``:   
+Set of valid codes for attribute ``code_2_06``:   
 
 .. code-block::
 
@@ -175,7 +175,7 @@ Set of valid codes for attribute ``code_2_n2k``:
  81, 82, 83, 84, 
   
 
-Set of valid codes for attribute ``code_3_n2k``:   
+Set of valid codes for attribute ``code_3_06``:   
 
 .. code-block::
 
@@ -207,7 +207,7 @@ Set of valid codes for attribute ``code_3_n2k``:
  831, 833, 
  840,    
 
-Set of valid codes for attribute ``code_4_n2k``:   
+Set of valid codes for attribute ``code_4_06``:   
 
 .. code-block::
 
@@ -296,7 +296,7 @@ NOTE: Ring self-intersections while considered valid by ArcGIS are also reported
 vector.area
 *************
 
-**Check description**: Calculated area and value in the column 'area' coincide. 
+**Check description**: Calculated area and value in the column 'area_ha' coincide. 
 
 **Optional check**, the check may be skipped.
 
