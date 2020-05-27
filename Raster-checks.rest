@@ -13,9 +13,6 @@ Delivery can be unzipped
 
 The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/unzip.py>`_.
 
-The check can not be skipped.
-The result values of the check are: ``ok``, ``aborted``.
-
 The check verifies that the delivery has been uploaded to QC tool as a valid ZIP file and the ZIP file can be successfully unzipped.
 
 
