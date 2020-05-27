@@ -4,9 +4,8 @@ Natura 2000 2006-2012 change
 
 This product consists of a single change layer.
 
-.. contents:: The product definition contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/n2k_2012_change.json>`_ contains following checks:
     :depth: 1
-
 
 *************
 vector.unzip
