@@ -58,7 +58,7 @@ raster.naming
 
 1.	Tree Cover Density (TCD): 2018, 10 m
 
-* the filename must match regex: "^tcd_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^tcd_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``tcd_``;
   * followed by a reference year, only ``2018`` reference year is allowed; 
@@ -71,7 +71,7 @@ raster.naming
 
 2.	Dominant Leaf Type (DLT): 2018, 10 m
 
-* the filename must match regex: "^dlt_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^dlt_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``dlt_``;
   * followed by a reference year, only ``2018`` reference year is allowed; 
@@ -84,7 +84,7 @@ raster.naming
 
 3.	Forest Type (FTY): 2018, 10 m
 
-* the filename must match regex: "^fty_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^fty_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``fty_``;
   * followed by a reference year, only ``2018`` reference year is allowed; 
@@ -97,7 +97,7 @@ raster.naming
 
 4.	Forest Additional Support Layer (FADSL): 2018, 10 m
 
-* the filename must match regex: "^fadsl_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^fadsl_(?P<reference_year>2018)_010m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``fadsl_``;
   * followed by a reference year, only ``2018`` reference year is allowed; 
@@ -110,7 +110,7 @@ raster.naming
 
 5.	Tree Cover Density (TCD): 2018, 100 m
 
-* the filename must match regex: "^tcd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^tcd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``tcd_``;
   * followed by reference years, only ``2018`` reference year is allowed; 
@@ -123,9 +123,7 @@ raster.naming
 
 6.	Broadleaved Cover Density (BCD): 2015 & 2018, 100 m
 
-* the filename must match regex: "^bcd_(?P<reference_year>2015)_100m_(?P<aoi_code>eu)_0?3035"
-"^bcd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
-
+* the filename must match regex: ``^bcd_(?P<reference_year>2015)_100m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``bcd_``;
   * followed by reference years, only ``2015`` and ``2018`` reference years are allowed; 
@@ -138,9 +136,7 @@ raster.naming
 
 7.	Coniferous Cover Density (CCD): 2015 & 2018, 100 m
 
-* the filename must match regex: "^ccd_(?P<reference_year>2015)_100m_(?P<aoi_code>eu)_0?3035"
-"^ccd_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
-
+* the filename must match regex: ``^ccd_(?P<reference_year>2015)_100m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``ccd_``;
   * followed by reference years, only ``2015`` and ``2018`` reference years are allowed; 
@@ -153,7 +149,7 @@ raster.naming
 
 8.	Forest Type (FTY): 2018, 100 m
 
-* the filename must match regex: "^fty_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^fty_(?P<reference_year>2018)_100m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``fty_``;
   * followed by reference years, only ``2018`` reference year is allowed; 
@@ -166,8 +162,7 @@ raster.naming
 
 9.	Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m
 
-* the filename must match regex: "^tccm_1215_020m_(?P<aoi_code>eu)_0?3035"; 
-"^tccm_1518_020m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^tccm_1215_020m_(?P<aoi_code>eu)_0?3035``; 
 
   * the name must start with ``tccm_``;
   * followed by reference years, only ``1215`` and ``1518`` reference years are allowed meaning the change occurred between 2012 and 2015, and between 2015 and 2018; 
@@ -180,8 +175,7 @@ raster.naming
 
 10.	Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m
 
-* the filename must match regex: "^dltc_1215_020m_(?P<aoi_code>eu)_0?3035"; 
-"^dltc_1518_020m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^dltc_1215_020m_(?P<aoi_code>eu)_0?3035``; 
 
   * the name must start with ``dltc_``;
   * followed by reference years, only ``1215`` and ``1518`` reference years are allowed meaning the change occurred between 2012 and 2015, and between 2015 and 2018; 
@@ -194,8 +188,7 @@ raster.naming
 
 11.	Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
 
-* the filename must match regex: "^tcmdcl_(?P<reference_year>2012)_020m_(?P<aoi_code>eu)_0?3035"
-"^tcmdcl_(?P<reference_year>2015)_020m_(?P<aoi_code>eu)_0?3035"
+* the filename must match regex: ``^tcmdcl_(?P<reference_year>2012)_020m_(?P<aoi_code>eu)_0?3035``
 
   * the name must start with ``tcmdcl_``;
   * followed by reference years, only ``2012`` and ``2015`` reference years are allowed; 
