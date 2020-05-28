@@ -99,7 +99,7 @@ The spatial reference system (SRS) of the shapefile must match the spatial refer
 Boundary for vector products - all other vector products
 --------------------------------------------------------
 
-Every such product has associated one shapefile or geopackage containing single polygon geometries covering all the AOIs.
+Every such product has associated one AOI boundary shapefile or geopackage containing single polygon geometries covering all the AOIs. The name of the AOI boundary file is specified in the ``boundary`` parameter of ``vector.naming`` check in each product definition.
 The file must be named:
 
 .. code-block::
