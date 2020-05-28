@@ -9,31 +9,38 @@ Please note, when uploading boundaries the Boundary Package needs to follow cert
 * Boundaries within each folder need to be in a shp format
 * For each boundary there need to be all related files present (at least ``dbf``, ``prj``, ``shp``, ``shx``), these are not zipped
 
-Completeness checks (r10 and v10) perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
+``vector.gap`` and ``raster.gap`` checks perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
 Each product may have a distinct set of AOI's.
-Due to license restrictions, AOI boundaries cannot be distributed along with the QC tool.
-Instead, AOI boundaries shall be distributed as a separate *boundary package*.
-The boundary package is a large zip file which will be made available on EEA website for authorized service providers.
-It must be added to the QC tool by the service provider after installation.
+
+AOI boundaries are distributed as a separate *boundary package*.
+The boundary package is a large zip file. The latest version of the boundary package is available for download at:
+https://www.dropbox.com/s/z6vwku3e1q2hzj6/boundary_package_20200520.zip?dl=1
+
+An archive of older versions of the boundary package is available at:
+https://www.dropbox.com/sh/e1geanb1a3p4t7v/AADmsiykclxqNaPC-12-a7a4a?dl=0
+
+The boundary package must be added to the QC tool by the service provider after installation.
 
 
 General structure
 -----------------
 
-The boundary package shall be distributed as a zip file with a predefined directory structure.
+The boundary package is distributed as a zip file with a predefined directory structure.
 The directory tree is organized by product and AOI.
 
 .. code-block::
 
   +-- boundaries/
       +-- raster/
+          +-- mask_default_010m_eu.tif
           +-- mask_default_020m_eu.tif
           +-- mask_default_100m_eu.tif
           +-- mask_waw_020m_eu.tif
           +-- mask_waw_100m_eu.tif
       +-- vector/
           +-- boundary_rpz.shp
-          +-- boundary_n2k.shp
+          +-- boundary_n2k.gpkg
+          +-- boundary_ua.gpkg
           +-- clc/
               +-- boundary_clc_al.shp
               +-- boundary_clc_at.shp
@@ -45,7 +52,7 @@ The directory tree is organized by product and AOI.
 Boundary for raster products
 ----------------------------
 
-The file must be supplied in GeoTiff format and must be named:
+Each raster AOI boundary file must be supplied in GeoTiff format and must be named:
 
 .. code-block::
 
@@ -97,7 +104,7 @@ The file must be named:
 
 .. code-block::
 
-  boundary_<product>.shp
+  boundary_<product>.shp or boundary_<product>.gpkg
 
 where ``product`` is an identifier of the product:
 
