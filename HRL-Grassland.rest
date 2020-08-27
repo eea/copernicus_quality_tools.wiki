@@ -228,11 +228,13 @@ raster.value
 .. code-block::
 
   *   0; all non-grass areas;
-  *   1; grassy and non-woody vegetation;
-  *   2; 
-  *  10; 
+  *   1; grassland gain;
+  *   2; grassland loss;
+  *  10; unchanged grassland in both years;
+  *  11; unverified grassland gain;
+  *  22; unverified grassland loss;
   * 254; unclassifiable (no satellite image available, or clouds, shadows, or snow);
-  * 255; NoData;
+  * 255; outside area (NoData);
 
 4.	Grassland Vegetation Probability Index (GRAVPI): 2018, 10 m
 
@@ -302,6 +304,8 @@ raster.colour
  * 1: [0,141,246]
  * 2: [255,0,0]
  * 10: [163,199,56]
+ * 11: [190, 223, 254]
+ * 22: [255, 191, 191]
  * 254: [153,153,153]
  * 255: [0,0,0]
 
@@ -398,7 +402,7 @@ raster.gap
 * there must not be a pixel with value ``255`` inside AOI;
 
 
-vector.inspire
+raster.inspire
 --------------
 
 **Check description**: metadata are in accord with INSPIRE specification.
