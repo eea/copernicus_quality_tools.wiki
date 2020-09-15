@@ -376,17 +376,7 @@ Grassland Change (GRAC): 2015 – 2018, 20 m
    * cell with the value 1 in patches with area greater or equal to 1 ha (patch of 25 cells);
 
 * raster cell satisfying exceptional requirements:
-   * cell with the value 254 (cloud or unclassified).
-   * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area);
-
-Grassland Vegetation Probability Index (GRAVPI): 2018, 10m
-
-* raster cell satisfying general requirements:
-   * cell with the value 255 (outside AoI)
-   * cell with the value 0-100 in patches with area greater or equal to 0.03 ha (patch of 3 cells);
-
-* raster cell satisfying exceptional requirements:
-   * cell with the value 254 (cloud or unclassified).
+   * cell with the value 10, 11, 22, 254 (cloud or unclassified), 255 (outside area)
    * cell in patch if the patch is connected to a cell with value 254 (unclassified) or 255 (outside area);
 
 
