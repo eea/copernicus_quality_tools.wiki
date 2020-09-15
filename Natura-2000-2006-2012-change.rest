@@ -32,7 +32,7 @@ vector.naming
 
 The layer name must match regex: 
 
-``^n2k_du[0-9]{3}[a-z]_Change2006-2012_lclu_v[0-9]+_[0-9]{8}$``
+``^n2k_du[0-9]{3}[a-z]_Change2006_2012_lclu_v[0-9]+_[0-9]{8}$``
 
 * the name must start with 'n2k'
 * followed by a delivery unit number which consist of: 
@@ -64,14 +64,11 @@ vector.attribute
 **Requirements**: 
 
 Required attributes: 
- 
-* ``“id“: “integer“`` (precision=9), identifier of the buffered n2k sites;  
+
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
-* ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
-* ``“grasstype“: “string“`` (length=254), predominant grassland type; 
 * ``“code_1_06“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2006; 
 * ``“code_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
-* ``“maes_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
+* ``“code_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
 * ``“code_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006;
 * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
 * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
