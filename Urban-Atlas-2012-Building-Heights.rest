@@ -151,6 +151,6 @@ raster.inspire
 
 **Requirements**:
 
-* xxx
+* the tiff file must contain an INSPIRE compliant XML metadata document;
 
 
