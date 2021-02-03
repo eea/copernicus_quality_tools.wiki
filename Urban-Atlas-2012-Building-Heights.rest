@@ -77,7 +77,9 @@ raster.bit_depth
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: xxx
+**Requirements**: 
+
+* the pixel type must be int16 (value between -32,768 and 32,767) 
 
 
 raster.compress
@@ -105,7 +107,9 @@ raster.value
 
 .. code-block::
 
-  *   0; xxx;
+  *   0; 
+  *   1000; 
+  *   65535: NoData; 
 
 
 
