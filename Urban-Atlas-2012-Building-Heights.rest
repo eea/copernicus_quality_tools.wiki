@@ -29,8 +29,9 @@ raster.naming
 
 **Required check**, the check cannot be skipped.
 
-**Naming convention**: xxx
+**Naming convention**: There must be exactly one raster file with ``.tif`` filename extension;
 
+* the filename must match regex: 
 
 
 raster.epsg
@@ -107,8 +108,7 @@ raster.value
 
 .. code-block::
 
-  *   0; 
-  *   1000; 
+  *   0 - 1000; 
   *   65535: NoData; 
 
 
@@ -116,11 +116,11 @@ raster.value
 raster.tile
 --------------
 
-**Check description**: 
+**Check description**: The GeoTiff raster file must be tiled. 
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: ;
+**Requirements**: The required internal tile dimension is 256 x 256 pixels.
 
 
 raster.nodata
