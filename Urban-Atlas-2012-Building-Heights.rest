@@ -64,7 +64,9 @@ raster.origin
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: xxx
+**Requirements**: 
+
+* upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
 
 
 
