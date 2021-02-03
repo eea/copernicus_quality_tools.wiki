@@ -2,9 +2,6 @@
 Urban Atlas 2012 Building Heights
 #################################
 
-Wiki pages related to Urban Atlas 2012 Building Heights product are based on the following product documentation / specification: 
-DOPLNIT
-
 There is one product layer which can be run through the QC Tool: 
 
 **Urban Atlas Building Heights: 2012** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua2012_dhm.json>`_)
