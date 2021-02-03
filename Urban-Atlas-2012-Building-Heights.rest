@@ -67,7 +67,7 @@ raster.origin
 
 **Requirements**: 
 
-* upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
+* upper-left X, Y coordinates of the raster must be divisible by 1 with no remainder;
 
 
 
@@ -80,7 +80,7 @@ raster.bit_depth
 
 **Requirements**: 
 
-* the pixel type must be int16 (value between -32,768 and 32,767) 
+* the pixel type must be uint16 (value between 0 and 65,535)
 
 
 raster.compress
