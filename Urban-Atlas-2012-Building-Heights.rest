@@ -1,3 +1,156 @@
 #################################
 Urban Atlas 2012 Building Heights
 #################################
+
+Wiki pages related to Urban Atlas 2012 Building Heights product are based on the following product documentation / specification: 
+DOPLNIT
+
+There is one product layer which can be run through the QC Tool: 
+
+**Urban Atlas Building Heights: 2012** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua2012_dhm.json>`_)
+
+
+.. contents:: QC Tool looks into the following checks:
+    :depth: 2
+
+Raster checks
+=============
+
+
+raster.unzip
+------------
+
+**Check description**: Delivery file can be unzipped
+
+**Required check**, the check cannot be skipped.
+
+
+raster.naming
+-------------
+
+**Check description**: Naming is in accord with specification
+
+**Required check**, the check cannot be skipped.
+
+**Naming convention**: xxx
+
+
+
+raster.epsg
+-----------
+
+**Check description**: Raster uses specific EPSG code.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
+
+
+raster.pixel_size
+-----------------
+
+**Check description**: Pixel has specific size.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the pixel size must be exactly: 10 m 
+
+
+raster.origin
+-------------
+
+**Check description**: Bounding box upper left corner is positioned on grid.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: xxx
+
+
+
+raster.bit_depth
+----------------
+
+**Check description**: Raster datatype is of specific bit depth.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: xxx
+
+
+raster.compress
+---------------
+
+**Check description**: Raster uses specific compression formats.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must use LZW compression;
+
+
+raster.value
+------------
+
+**Check description**: Pixels have specific values.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   0; xxx;
+
+
+
+raster.tile
+--------------
+
+**Check description**: 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: ;
+
+
+raster.nodata
+--------------
+
+**Check description**: 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: ;
+
+
+raster.gap
+----------
+
+**Check description**: There is no gap in the AOI.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* xxx
+
+
+raster.inspire
+--------------
+
+**Check description**: metadata are in accord with INSPIRE specification.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* xxx
+
+
