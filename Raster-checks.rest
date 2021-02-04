@@ -201,7 +201,8 @@ The GeoTiff raster file is stored in tiled format
 
 The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/tile.py>`_.
 
-The data inside the GeoTiff raster file must be stored in tiles. The number of rows and columns in one tile must not be greater than the ``max_blocksize`` setting. Recommended tile size is ``256 x 256`` or ``512 x 512`` pixels. For more detail about tiled GeoTiff format, see the Cloud-Optimized GeoTiff specification (https://www.cogeo.org/).
+The data inside the GeoTiff raster file must be stored in tiles. The number of rows and columns in one tile must not be greater than the ``max_blocksize`` setting. Recommended tile size is ``256 x 256`` or ``512 x 512`` pixels. For more details about tiled GeoTiff format, see the Cloud-Optimized GeoTiff specification (https://www.cogeo.org/). 
+
 
 raster.mmu
 -----------
