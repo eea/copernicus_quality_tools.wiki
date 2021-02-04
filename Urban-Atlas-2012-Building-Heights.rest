@@ -37,7 +37,7 @@ raster.naming
   * the name must contain ``ua2012_dhm`` at the end just before the extension; 
   * followed by .tif extension;
   * letter case is irrelevant;
-  * example of filename: ``ES012Lx_Vitoria_Gasteiz_ua2012_dhm``;
+  * example of filename: ``EE003Ly_NARVA_ua2012_dhm.tif``;
 
 
 raster.epsg
