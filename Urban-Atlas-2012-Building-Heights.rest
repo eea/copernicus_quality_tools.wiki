@@ -114,7 +114,7 @@ raster.value
 
 .. code-block::
 
-  *   0 - 1000; 
+  *   0 - 1000: Height in metres; 
   *   65535: NoData; 
 
 
