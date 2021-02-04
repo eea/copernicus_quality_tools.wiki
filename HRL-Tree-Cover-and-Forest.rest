@@ -584,11 +584,11 @@ raster.colour
 raster.tile
 --------------
 
-**Check description**: 
+**Check description**: The GeoTiff raster file must be tiled.
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: ;
+**Requirements**: The required internal tile dimension is 256 x 256 pixels.
 
 
 raster.mmu
