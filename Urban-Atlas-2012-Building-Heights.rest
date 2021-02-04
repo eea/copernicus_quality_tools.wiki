@@ -132,11 +132,11 @@ raster.tile
 raster.nodata
 --------------
 
-**Check description**: 
+**Check description**: NoData code is set to the corresponding value. 
 
 **Optional check**, the check may be skipped.
 
-**Requirements**: ;
+**Requirements**: NoData value is set to 65535;
 
 
 raster.gap
