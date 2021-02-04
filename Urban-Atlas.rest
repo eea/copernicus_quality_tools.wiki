@@ -17,3 +17,6 @@ Each product consists of a single layer and is uploaded to the QC Tool as a sepa
 
 Wiki pages related to Urban Atlas products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library//urban_atlas_2012_2018_mapping_guide_v6-1.pdf
+
+There is also a related raster product called [[Urban Atlas 2012 Building Heights]] (ua2012_dhm), its description can be found within the `Raster products <https://github.com/eea/copernicus_quality_tools/wiki/Raster-products>`_ section of the Wiki: 
+
