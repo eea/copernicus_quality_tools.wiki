@@ -11,7 +11,7 @@ There are three product layers which can be run through the QC Tool:
 
 **2. Water & Wetness (WAW): 2018, 100 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/waw_2018_100m.json>`_)
 
-**3. Water & Wetness Probability Index (WWPI): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/wwpi_2018_100m.json>`_)
+**3. Water & Wetness Probability Index (WWPI): 2018, 10 m** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/wwpi_2018_010m.json>`_)
 
 
 .. contents:: QC Tool looks into the following checks:
