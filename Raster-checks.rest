@@ -169,6 +169,16 @@ The check definition can be found `here <https://github.com/eea/copernicus_quali
 Only values specified in the list by each Product are allowed. Other values are reported as errors. Pixels with value 255 are considered to be 'NoData' or outside mapping area. It is not required that the raster has a 'NoDataValue' property set.
 
 
+raster.nodata
+-------------
+
+Raster layer has the NoData code set to the corresponding value
+...............................................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/nodata.py>`_.
+
+E.g. For ``Urban Atlas 2012 Building Heights`` layer the NoData code is set to 65535. 
+
 raster.gap
 ----------
 
