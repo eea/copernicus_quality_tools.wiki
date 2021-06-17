@@ -416,7 +416,7 @@ vector.mmu
 * Boundary is created by unioning all features except ones being completely covered by an Urban Atlas Core Region.
 * non-null value of the attribute ``ua_18`` declares that the feature is completely covered by an Urban Atlas Core Region.
 * urban feature has value ``1`` in ``maes_1_18`` or ``maes_1_12`` attribute;
-* linear feature has one of the values ``[1210, 1220, 6220, 9110, 9120]`` in ``maes_4_18`` or ``maes_4_12`` attribute;
+* linear feature has one of the values ``[1210, 1220, 6220, 7110, 8110, 8120]`` in ``maes_4_18`` or ``maes_4_12`` attribute;
 * One feature can have multiple comments in the ``comment_18`` attribute. If a feature has multiple comments, they should be separated by ``";"``. 
 
 
