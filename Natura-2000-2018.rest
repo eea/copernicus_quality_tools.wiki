@@ -66,17 +66,15 @@ vector.attribute
 
 Required attributes: 
 
-* ``“id“: “integer“`` (precision=9), identifier of the buffered n2k sites;  
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
-* ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
-* ``“grasstype“: “string“`` (length=254), predominant grassland type; 
+* ``“du_id“: “string“`` identifier of the n2k sites;  
 * ``“code_1_18“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2018; 
 * ``“code_2_18“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2018; 
 * ``“code_3_18“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2018;
 * ``“code_4_18“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2018;
 * ``“comment_18“: “string“`` (length=254), comment field for additional information for LU/LC 2018; 
 * ``“nodata_18“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
-* ``“area_ha“: “Double“``, area in hectare; 
+* ``“area_ha“: “real“``, area in hectare; 
  
 
 *************
@@ -181,7 +179,7 @@ Set of valid codes for attribute ``code_3_18``:
 
  111, 112, 
  121, 122, 123, 124, 
- 131, 134, 
+ 131, 132, 
  140, 
  211, 212, 
  221, 222, 
@@ -231,7 +229,7 @@ Set of valid codes for attribute ``code_4_18``:
  5200, 
  5300, 
  6100, 
- 6210, 6230, 
+ 6210, 6220, 
  6310, 6320, 6330, 
  7110, 7121, 7122, 
  7210, 7220, 7230, 
@@ -311,7 +309,7 @@ vector.gap
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-AOI is defined by boundary package. AOI represents the union of all Buffered Natura 2000 sites. The value of ``id`` attribute indicates the Natura 2000 site the feature is covered by. For every delivery there is a contract fixing the set of sites the delivery should supply. 
+AOI is defined by boundary package. AOI represents the union of all Buffered Natura 2000 sites. The value of ``du_id`` attribute indicates the Natura 2000 site the feature is covered by. For every delivery there is a contract fixing the set of sites the delivery should supply. 
 
 
 *************
