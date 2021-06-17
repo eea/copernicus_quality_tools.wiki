@@ -49,7 +49,6 @@ The layer name must match regex:
 Naming example: 
 ``N2k_DU001A_Change2006-2012_LCLU_v1_20120530.gdb`` with one layer named 'N2k_DU001A_Change2006-2012_LCLU_v1_20120530'.
 
-Boundary source: ``boundary_n2k.gpkg``
 
 
 *************
@@ -70,15 +69,14 @@ Required attributes:
 * ``“code_2_06“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2006; 
 * ``“code_3_06“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2006;
 * ``“code_4_06“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2006;
-* ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
 * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
 * ``“code_1_12“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2012;
 * ``“code_2_12“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2012;
 * ``“code_3_12“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2012;
 * ``“code_4_12“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2012;
-* ``“comment_12“: “string“`` (length=254), comment field for additional information for LU/LC 2012;
 * ``“nodata_12“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
-* ``“area_ha“: “Double“``, area in hectare; 
+* ``“comment“: “string“`` (length=254), comment field for additional information;
+* ``“area_ha“: “real“``, area in hectare; 
 * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LU/LC 2012 & 2006; 
 
 
@@ -186,7 +184,7 @@ Set of valid codes for attributes ``code_3_06`` and ``code_3_12``:
 
  111, 112, 
  121, 122, 123, 124, 
- 131, 134, 
+ 131, 132, 
  140, 
  211, 212, 
  221, 222, 
@@ -203,14 +201,14 @@ Set of valid codes for attributes ``code_3_06`` and ``code_3_12``:
  520, 
  530, 
  610, 
- 621, 623, 
+ 621, 622, 
  631, 632, 633, 
  711, 712, 
  721, 722, 723, 
  811, 812, 813, 
  821, 822, 823, 824, 
- 831, 833, 
- 840,    
+ 831, 832, 833, 
+ 841, 842,     
 
 Set of valid codes for attributes ``code_4_06`` and ``code_4_12``:   
 
@@ -218,7 +216,7 @@ Set of valid codes for attributes ``code_4_06`` and ``code_4_12``:
 
  1110, 1120, 
  1210, 1220, 1230, 1240, 
- 1310, 1340, 
+ 1310, 1320, 
  1400, 
  2110, 2120, 
  2210, 2220, 
@@ -236,14 +234,14 @@ Set of valid codes for attributes ``code_4_06`` and ``code_4_12``:
  5200, 
  5300, 
  6100, 
- 6210, 6230, 
+ 6210, 6220, 
  6310, 6320, 6330, 
  7110, 7121, 7122, 
  7210, 7220, 7230, 
  8110, 8120, 8130, 
  8210, 8220, 8230, 8240, 
- 8310, 8330, 
- 8400, 
+ 8310, 8320, 8330, 
+ 8410, 8420,  
 
 *************
 vector.change
