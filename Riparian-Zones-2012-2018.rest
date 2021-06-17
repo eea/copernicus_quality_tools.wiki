@@ -408,8 +408,8 @@ vector.mmu
 
 .. code-block::
 
-  Area size exception (inside RZ_AoI / outside UA Core Region)
-  Area size exception (at RZ_AoI / UA Core Region boundary)
+  Area size exception (inside RZ_AoI / outside UA Urban centre)
+  Area size exception (at RZ_AoI / UA Urban centre boundary)
 
 **Notes:**
 
