@@ -65,17 +65,17 @@ vector.attribute
 
 Required attributes: 
 
-* ``“id“: “integer“`` (precision=9), identifier of the buffered n2k sites;  
+
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
-* ``“sitecode“: “string“`` (length=20), unique identifier of the n2k site; 
-* ``“grasstype“: “string“`` (length=254), predominant grassland type; 
+* ``“du_id“: “string“``; 
 * ``“code_1_06“: “integer“`` (precision=9), class code of level 1 for LU/LC 2006; 
 * ``“code_2_06“: “integer“`` (precision=9), class code of level 2 for LU/LC 2006; 
 * ``“code_3_06“: “integer“`` (precision=9), class code of level 3 for LU/LC 2006;
-* ``“code_4_06“: “integer“`` (precision=9), class code of level 4 for LU/LC 2006; * ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
+* ``“code_4_06“: “integer“`` (precision=9), class code of level 4 for LU/LC 2006; 
+* ``“comment_06“: “string“`` (length=254), comment field for additional information for LU/LC 2006; 
 * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
-* ``“area_ha“: “Double“``, area in hectare; 
-* ``“revision“: “integer“`` (precision=9), note if a polygon has undergone a technical revision; 
+* ``“area_ha“: “real“``, area in hectare; 
+
 
 
 *************
