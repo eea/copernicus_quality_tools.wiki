@@ -67,7 +67,7 @@ Required attributes:
 
 
 * ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
-* ``“du_id“: “string“``; 
+* ``“du_id“: “string“`` identifier of the n2k sites; 
 * ``“code_1_06“: “integer“`` (precision=9), class code of level 1 for LU/LC 2006; 
 * ``“code_2_06“: “integer“`` (precision=9), class code of level 2 for LU/LC 2006; 
 * ``“code_3_06“: “integer“`` (precision=9), class code of level 3 for LU/LC 2006;
