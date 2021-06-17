@@ -458,29 +458,45 @@ raster.mmu
 
 **Requirements**:
 
-Regarding Layers: 
-
-
 3. Forest Type (FTY): 2018, 10 m, 
+
+* raster cell satisfying general requirements:
+   * cell with the value ``255`` (outside AoI)
+   * cell with the value ``0`` or ``1`` or ``2`` in patches with area greater or equal to 25 ha (patch of 50 cells);
+
+* raster cell satisfying exceptional requirements:
+   * cell with the value ``254`` (cloud or unclassified).
+   * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area);
 
 9. Tree Cover Change Mask (TCCM): 2012-2015 & 2015-2018, 20 m, 
 
+* raster cell satisfying general requirements:
+   * cell with the value ``255`` (outside AoI)
+   * cell with the value ``1`` or ``2`` in patches with area greater or equal to 25 ha (patch of 25 cells);
+
+* raster cell satisfying exceptional requirements:
+   * cell with the value ``0`` or ``10`` or ``254`` (cloud or unclassified).
+   * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area);
+
 10. Dominant Leaf Type Change (DLTC): 2012-2015 & 2015-2018, 20 m, 
+
+* raster cell satisfying general requirements:
+   * cell with the value ``255`` (outside AoI)
+   * cell with the value ``1`` or ``2`` or ``3`` or ``4`` or ``12`` in patches with area greater or equal to 25 ha (patch of 25 cells);
+
+* raster cell satisfying exceptional requirements:
+   * cell with the value ``0`` or ``10`` or ``254`` (cloud or unclassified).
+   * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area);
 
 11. Derived Correction Layers (TCMDCL): 2012 & 2015, 20 m
 
-
-
 * raster cell satisfying general requirements:
-
-  * cell with the value ``255`` (outside AoI);
-  * cell with the value ``0`` in patches with area greater or equal to 0.52 ha (patch of 13 cells);
-  * cell belonging to a forest patch with area greater or equal to 0.52 ha (patch of 13 cells);
-
+   * cell with the value ``255`` (outside AoI)
+   * cell with the value ``0`` or ``1`` or ``2`` in patches with area greater or equal to 25 ha (patch of 25 cells);
 
 * raster cell satisfying exceptional requirements:
-  * cell with the value ``254`` (cloud or unclassified).
-  * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area).
+   * cell with the value ``254`` (cloud or unclassified).
+   * cell in patch if the patch is connected to a cell with value ``254`` (unclassified) or ``255`` (outside area);
 
 Forest patch is a patch composed of neighbouring cells having the values ``1`` or ``2``.
 
