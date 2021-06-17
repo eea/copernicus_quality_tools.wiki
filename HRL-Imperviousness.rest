@@ -218,7 +218,6 @@ raster.bit_depth
 **Requirements**:
 
 * the pixel type must be Byte (8 bits per sample) (for layers Degree of Imperviousness, Built up, Share of Built up, Degree of Imperviousness Change Classified);
-* the pixel type must be int16 (value between -32,768 and 32,767) (for layers Degree of Imperviousness Change)
 
 
 raster.compress
