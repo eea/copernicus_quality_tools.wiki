@@ -139,18 +139,6 @@ raster.nodata
 **Requirements**: NoData value is set to 65535;
 
 
-raster.gap
-----------
-
-**Check description**: There is no gap in the AOI.
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-* xxx
-
-
 raster.inspire
 --------------
 
