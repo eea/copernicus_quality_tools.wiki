@@ -204,8 +204,8 @@ Set of valid codes for attribute ``code_3_18``:
  721, 722, 723, 
  811, 812, 813, 
  821, 822, 823, 824, 
- 831, 833, 
- 840,    
+ 831, 832, 833, 
+ 841, 842,    
 
 Set of valid codes for attribute ``code_4_18``:   
 
