@@ -1,4 +1,4 @@
-# Small Woody Features 2018: Vector Raster 5 m
+# HRL Small Woody Features 2018: Vector Raster 5 m
 
 
 Small woody landscape features are important vectors of biodiversity and provide information on fragmentation of habitats with a direct potential for restoration while also providing a link to hazards protection and Green Infrastructure, amongst others.
