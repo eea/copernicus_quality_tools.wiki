@@ -9,7 +9,7 @@ This  consists of two layers: one vector layer and one raster layer.
 The vector layer must be provided either in shapefile format or geodatabase format.
 The raster layer must be provided in GeoTIFF format.
 
-The [product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/swf_2018_vec_ras.json) contains following checks:
+The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/swf_2018_vec_ras.json)) contains following checks:
 
 
 * [Raster checks](#raster-checks)
