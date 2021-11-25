@@ -56,7 +56,7 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
      * [[Urban Atlas 2018]]
      * [[Urban Atlas Change 2012-2018]]
      * [[Urban Atlas 2018 Street Tree Layer]]
-  *  [HRL Small Woody Features 2015: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features%3A-Vector-Raster-5m)
+  *  [HRL Small Woody Features 2015: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2015:-Vector-Raster-5m)
   *  [HRL Small Woody Features 2018: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2018:-Vector-Raster-5-m)
 
 * [[Raster products]]
@@ -65,7 +65,7 @@ QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.c
   *  [[HRL Grassland]]
   *  [[HRL Water and Wetness]]
   *  [HRL Small Woody Features 2015: Raster 100m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2015:-Raster-100m)
-  *  [HRL Small Woody Features 2015: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features%3A-Vector-Raster-5m)
+  *  [HRL Small Woody Features 2015: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2015:-Vector-Raster-5m)
   *  [HRL Small Woody Features 2018: Raster 100m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2018:-Raster-100-m)
   *  [HRL Small Woody Features 2018: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2018:-Vector-Raster-5-m)
   *  [[Urban Atlas 2012 Building Heights]]
