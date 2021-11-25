@@ -12,12 +12,24 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
 The two rasters must be provided in one ZIP file in GeoTIFF format.
 
 QC Tool looks into the following checks:
-* [Raster checks](#Raster checks)
 
-## Raster checks
+* [Raster checks](#raster-checks)
+  * [raster.unzip](#rasterunzip)
+  * [raster.naming](#rasternaming)
+  * [raster.epsg](#rasterepsg)
+  * [raster.pixel_size](#rasterpixel_size)
+  * [raster.origin](#rasterorigin)
+  * [raster.bit_depth](#rasterbit_depth)
+  * [raster.compress](#rastercompress)
+  * [raster.value](#rastervalue)
+  * [raster.gap](#rastergap)
+  * [vector.inspire](#vectorinspire)
 
 
-### raster.unzip
+## [Raster checks](#raster-checks)
+
+
+### [raster.unzip](#rasterunzip)
 
 
 **Check description**: Delivery file can be unzipped
@@ -25,7 +37,7 @@ QC Tool looks into the following checks:
 **Required check**, the check cannot be skipped.
 
 
-### raster.naming
+### [raster.naming](#rasternaming)
 
 
 **Check description**: Naming is in accord with specification
@@ -57,7 +69,7 @@ QC Tool looks into the following checks:
 
 
 
-### raster.epsg
+### [raster.epsg](#rasterepsg)
 
 
 **Check description**: Raster uses specific EPSG code.
@@ -69,7 +81,7 @@ QC Tool looks into the following checks:
 * each raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
 
 
-### raster.pixel_size
+### [raster.pixel_size](#rasterpixel_size)
 
 
 **Check description**: Pixel has specific size.
@@ -81,7 +93,7 @@ QC Tool looks into the following checks:
 * the pixel of all rasters size must be exactly 100m;
 
 
-### raster.origin
+### [raster.origin](#rasterorigin)
 
 
 **Check description**: Bounding box upper left corner is positioned on grid.
@@ -93,7 +105,7 @@ QC Tool looks into the following checks:
 * upper-left X, Y coordinates of the raster must be divisible by 1000 with no remainder;
 
 
-### raster.bit_depth
+### [raster.bit_depth](#rasterbit_depth)
 
 
 **Check description**: Raster datatype is of specific bit depth.
@@ -105,7 +117,7 @@ QC Tool looks into the following checks:
 * the pixel type must be Byte (8 bits per sample);
 
 
-### raster.compress
+### [raster.compress](#rastercompress)
 
 
 **Check description**: Raster uses specific compression formats.
@@ -117,7 +129,7 @@ QC Tool looks into the following checks:
 * the tiff files must use LZW compression;
 
 
-### raster.value
+### [raster.value](#rastervalue)
 
 
 **Check description**: Pixels have specific values.
@@ -131,7 +143,7 @@ QC Tool looks into the following checks:
 * the values of the pixel in SWFC raster must be from the set ``0, 1, 2, 210, 254, 255``.
 
 
-### raster.gap
+### [raster.gap](#rastergap)
 
 
 **Check description**: There is no gap in the AOI.
@@ -143,7 +155,7 @@ QC Tool looks into the following checks:
 * there must not be a pixel with value ``255`` inside AOI;
 
 
-### vector.inspire
+### [vector.inspire](#vectorinspire)
 
 
 **Check description**: metadata are in accord with INSPIRE specification.
