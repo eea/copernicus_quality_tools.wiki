@@ -182,10 +182,17 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
 
 **Requirements**:
 
-* the color palette must be set to:
+* the color palette of the ``swf_2018_005m`` layer must be set to:
 
   * 0: rgb(240, 240, 240);
   * 1: rgb(215, 245, 0);
+  * 254: rgb(153, 153, 153);
+  * 255: rgb(0, 0, 0);
+
+* the color palette of the ``swf_2018_005m_fm`` layer must be set to:
+
+  * 0: rgb(240, 240, 240);
+  * 1: rgb(121, 83, 43);
   * 254: rgb(153, 153, 153);
   * 255: rgb(0, 0, 0);
 
