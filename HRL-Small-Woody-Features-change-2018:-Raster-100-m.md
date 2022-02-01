@@ -156,7 +156,7 @@ QC Tool looks into the following checks:
 ### [raster.color](#rastercolor)
 
 
-**Check description**: Colour table is in accord with specification
+**Check description**: Color table is in accord with specification
 
 **Optional check**, the check may be skipped.
 
@@ -171,4 +171,4 @@ QC Tool looks into the following checks:
   * 202: rgb(121, 83, 43);
   * 203: rgb(88, 61, 31);
   * 254: rgb(153, 153, 153);
-  * 255: rgb(0, 0, 0);
+  * 255: rgb(0, 0, 0)
