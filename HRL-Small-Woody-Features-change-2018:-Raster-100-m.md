@@ -125,7 +125,7 @@ QC Tool looks into the following checks:
 
 **Requirements**:
 
-* the values of the pixel must be from the set ``0, 1, 2, 210, 254, 255``.
+* the values of the pixel must be from the set ``0, 1, 2, 201, 202, 203, 254, 255``.
 
 
 ### [raster.gap](#rastergap)
