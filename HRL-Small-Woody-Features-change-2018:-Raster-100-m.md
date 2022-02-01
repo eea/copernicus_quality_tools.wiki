@@ -23,6 +23,7 @@ QC Tool looks into the following checks:
   * [raster.value](#rastervalue)
   * [raster.gap](#rastergap)
   * [vector.inspire](#vectorinspire)
+  * [raster.color](#rastercolor)
 
 
 ## [Raster checks](#raster-checks)
@@ -150,3 +151,23 @@ QC Tool looks into the following checks:
 **Requirements**:
 
 * Each tiff file must contain an INSPIRE compliant XML metadata document;
+
+### [raster.color](#rastercolor)
+
+
+**Check description**: Colour table is in accord with specification
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the color palette must be set to:
+
+  * 0: rgb(240, 240, 240);
+  * 1: rgb(20, 255, 0);
+  * 2: rgb(255, 0, 0);
+  * 201: rgb(188, 130, 67);
+  * 202: rgb(121, 83, 43);
+  * 203: rgb(88, 61, 31);
+  * 254: rgb(153, 153, 153);
+  * 255: rgb(0, 0, 0);
