@@ -155,7 +155,7 @@ QC Tool looks into the following checks:
 ### [raster.color](#rastercolor)
 
 
-**Check description**: Colour table is in accord with specification
+**Check description**: Color table is in accord with specification
 
 **Optional check**, the check may be skipped.
 
