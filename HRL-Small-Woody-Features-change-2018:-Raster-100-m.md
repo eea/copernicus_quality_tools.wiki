@@ -152,6 +152,7 @@ QC Tool looks into the following checks:
 
 * Each tiff file must contain an INSPIRE compliant XML metadata document;
 
+
 ### [raster.color](#rastercolor)
 
 
