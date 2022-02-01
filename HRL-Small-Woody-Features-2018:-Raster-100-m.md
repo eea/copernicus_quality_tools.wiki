@@ -23,6 +23,7 @@ QC Tool looks into the following checks:
   * [raster.value](#rastervalue)
   * [raster.gap](#rastergap)
   * [vector.inspire](#vectorinspire)
+  * [raster.color](#rastercolor)
 
 
 ## [Raster checks](#raster-checks)
