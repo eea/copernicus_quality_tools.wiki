@@ -4,7 +4,9 @@ QC Tool is an online tool designed to quality-check map layers to be submitted t
 
 QC Tool has been developed by the ETC ULS partner Gisat s.r.o. 
 
-This Help manual provides documentation about the QC Tool and guidance to the users of this online tool. 
+This Help manual provides documentation about the QC Tool and guidance to the users of this online tool.
+
+QC Tool is licensed under the EUPL, Version 1.2.
 
 ## How to use QC Tool
 
