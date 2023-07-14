@@ -6,7 +6,7 @@ QC Tool has been developed by the ETC ULS partner Gisat s.r.o.
 
 This Help manual provides documentation about the QC Tool and guidance to the users of this online tool.
 
-QC Tool is licensed under the [EUPL, Version 1.2](https://github.com/eea/copernicus_quality_tools/blob/dev/LICENSE).
+QC Tool is licensed under the [EUPL, Version 1.2](https://github.com/eea/copernicus_quality_tools/blob/rc/LICENSE).
 
 ## How to use QC Tool
 
