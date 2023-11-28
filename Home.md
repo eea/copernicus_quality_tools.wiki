@@ -10,7 +10,6 @@ QC Tool is licensed under the [EUPL, Version 1.2](https://github.com/eea/coperni
 
 ## How to use QC Tool
 
-QC Tool is an online tool available at this website: http://qc-tool-demo.gisat.cz/
 
 * **User Guide**
 (This section describes the basic functions of the tool and how to use it.)
