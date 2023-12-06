@@ -10,6 +10,8 @@ QC Tool is licensed under the [EUPL, Version 1.2](https://github.com/eea/coperni
 
 ## How to use QC Tool
 
+The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo login is user: guest, password: guest.
+
 
 * **User Guide**
 (This section describes the basic functions of the tool and how to use it.)
