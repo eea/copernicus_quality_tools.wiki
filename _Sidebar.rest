@@ -14,6 +14,10 @@
     * [[Admin Functions]]
     * [[Boundaries]]
 
+  * Developer Guide
+
+    * [[API]]
+
 * Checks
 
   * [[Vector checks]]
@@ -65,4 +69,3 @@
     * [[HRL Small Woody Features: Raster 100m]]
     * [[HRL Small Woody Features: Vector Raster 5m]]
     * [[Urban Atlas 2012 Building Heights]]
-[[API]]
