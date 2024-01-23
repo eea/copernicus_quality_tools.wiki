@@ -1,4 +1,4 @@
-**Using CLMS QC Tool API**
+**Getting started**
 
 * The interactive API endpoints guide can be found at https://qc-copernicus.eea.europa.eu/api
 * The automatically generated unique API-KEY (shown on the top bar of the main page, see screenshot) is used for user authorization.
