@@ -1,6 +1,11 @@
-.. contents:: List of API Endpoints:
+Vector checks
+=============
+
+.. contents:: List of vector checks:
     :depth: 1
 
+QC tool does not take tolerance into account during spatial relationship operations such as overlaps, gaps, touches.
+The aim is to make the deliveries portable across the tools without any hassle.
 
 
 vector.unzip
