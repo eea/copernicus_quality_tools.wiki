@@ -75,4 +75,4 @@ Specific delivery job history
 .......................................
 * **Method:** GET
 * **Parameters:** apikey (unique user api-key); delivery_id (the delivery_id to get history of)
-* **Response:** application/pdf (status, message, data)
+* **Response:** application/json (status, message, data)
