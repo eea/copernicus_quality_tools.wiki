@@ -53,8 +53,8 @@ Run a new QC job
 * **Method:** POST
 * **Parameters:** apikey (unique user api-key)
 * **Request body:** delivery_id (for example 1); product_ident (for example "cz_2018"); skip_steps (for example "8,9")
+* Note that the skip_steps parameter is optional. To run all steps, set skip_steps to "".
 * **Response:** application/json (status, message, job_uuid)
-
 
 /job-result/{job_uuid}
 -------------
@@ -73,7 +73,7 @@ Specific job results in pdf format
 .......................................
 * **Method:** GET
 * **Parameters:** apikey (unique user api-key); job_uuid (the uuid to get results of)
-* **Response:** application/pdf (status, message, data)
+* **Response:** application/pdf (pdf file that can be downloaded)
 
 
 /job-history/{delivery_id}
