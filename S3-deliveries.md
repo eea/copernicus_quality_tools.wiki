@@ -1,1 +1,1 @@
-Lorem ipsum
+* The S3 delivery must be registered using the API-endpoint 'register-delivery-s3' (see xxx). There, the S3 credentials and S3 key prefix of the requested delivery need to be specified. The S3 key prefix should be as specific as possible and must uniquely identify a single delivery on the S3 repository.
