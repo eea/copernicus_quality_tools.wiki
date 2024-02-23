@@ -2,3 +2,4 @@
 * Next, it is possible to work with the delivery in the same way (via UI or the same API-endpoints) as with the local (i.e. ZIP archive) delivery.
 * When running a QC job, the 'unzip' module is replaced by the 's3_download' module, which creates a local temporary copy of the delivery files. At the end of the job, the local copy of the data is deleted.
 * 
+![](https://github.com/eea/copernicus_quality_tools/blob/master/documentation/delivery_type.png)
