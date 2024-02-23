@@ -15,6 +15,17 @@ Register a new delivery from already uploaded file
 * **Response:** application/json (status, message, delivery_id)
 
 
+/register-delivery-s3
+-------------
+
+Register a new delivery from S3 storage
+.........................
+* **Method:** POST
+* **Parameters:** apikey (unique user api-key)
+* **Request body:** host (S3 storage host, for exapmle: https://s3.waw3-1.cloudferro.com); access_key (S3 access key, for example: dasldkQ123); secret_key (S3 secret key, for example: 35H12refsaadf); bucketname (name of the S3 bucket, for example: delivery); key_prefix (delivery S3 key prefix, for example: 20231127/TCD/CLMS_HRL_VLCC_TCD_S2020_R10m_E49N35_03035_V01_R00)
+* **Response:** application/json (status, message, delivery_id)
+
+
 /delivery-list
 -------------
 
