@@ -18,6 +18,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
 
   *  [[Starting the Tool]]
   *  [[Data Preparation and Upload]]
+  *  [[S3 deliveries]]
   *  [[Running the Quality Control Jobs]]
   *  [[Results and Assessment]]
   *  [[Troubleshooting / Known Issues]]
