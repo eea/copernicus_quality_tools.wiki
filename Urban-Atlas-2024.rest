@@ -58,9 +58,9 @@ where
  * <release_date> is the date of release;
 
 
-*************
+****************
 vector.attribute
-*************
+****************
 
 **Check description**: Attribute table check. 
 
@@ -97,18 +97,18 @@ vector.epsg
 
 
 
-*************
+****************
 vector.import2pg
-*************
+****************
 
 **Check description**: Data can be imported into database
 
 **Required check**, the check cannot be skipped. 
 
 
-*************
+**************
 vector.inspire
-*************
+**************
 
 **Check description**: Metadata. 
 
@@ -168,9 +168,9 @@ Set of valid codes for attribute ``code_2024``:
  91000, 92000;  
 
 
-*************
+*****************
 vector.singlepart
-*************
+*****************
 
 **Check description**: Singlepart polygon check. 
 
@@ -182,9 +182,9 @@ All layers of all vector products, feature satisfying general requirements:
 Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
 
 
-*************
+***************
 vector.geometry
-*************
+***************
 
 **Check description**: Geometries are valid. 
 
@@ -288,9 +288,9 @@ Feature satisfying exceptional requirements:
 * Linear structures (class 1.2.2.x) having a minimum width smaller than 10 m over a distance of up to 50 m. ;
 
 
-*************
+***************
 vector.overlap
-*************
+***************
 
 **Check description**: No overlapping polygons. 
 
@@ -301,9 +301,9 @@ vector.overlap
 There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
 
 
-*************
+****************
 vector.neighbour
-*************
+****************
 
 **Check description**: No neighbouring polygons with the same code. 
 
