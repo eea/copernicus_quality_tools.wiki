@@ -55,8 +55,7 @@ where
  * <EPSGcode> is the EPSG code of the required coordinate system;  
  * <version> is the major release version code;    
  * <revision> is the code of revised release;    
- * <release_date> is the date of release.
-
+ * <release_date> is the date of release;
 
 *************
 vector.attribute
