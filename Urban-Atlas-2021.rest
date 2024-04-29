@@ -122,9 +122,9 @@ vector.inspire
 
 .. code-block::
 
-  +-- CLMS_UA_LCU_S2018_V025ha_PL027L2_KALISZ_03035_V02_R01_20240212.gpkg      (Geopackage name),
+  +-- CLMS_UA_LCU_S2021_V025ha_PL027L2_KALISZ_03035_V02_R01_20240212.gpkg      (Geopackage name),
   +-- Metadata/               (Metadata subfolder),
-          +-- CLMS_UA_LCU_S2018_V025ha_PL027L2_KALISZ_03035_V02_R01_20240212.xml   (INSPIRE XML metadata document)
+          +-- CLMS_UA_LCU_S2024_V025ha_PL027L2_KALISZ_03035_V02_R01_20240212.xml   (INSPIRE XML metadata document)
 
 
 
