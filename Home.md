@@ -66,6 +66,8 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
      * [[Urban Atlas 2021]]
      * [[Urban Atlas 2024]]
      * [[Urban Atlas Change 2012-2018]]
+     * [[Urban Atlas Change 2018-2021]]
+     * [[Urban Atlas Change 2021-2024]]
      * [[Urban Atlas 2018 Street Tree Layer]]
   *  [HRL Small Woody Features 2015: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2015:-Vector-Raster-5m)
   *  [HRL Small Woody Features 2018: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2018:-Vector-Raster-5-m)
