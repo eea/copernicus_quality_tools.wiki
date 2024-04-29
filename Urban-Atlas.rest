@@ -10,6 +10,8 @@ The Urban Atlas provides pan-European comparable land use and land cover data fo
 There are four products which can be run through the QC Tool: 
  * [[Urban Atlas 2012]] (ua2012)
  * [[Urban Atlas 2018]] (ua2018)
+ * [[Urban Atlas 2021]] (ua2021)
+ * [[Urban Atlas 2024]] (ua2024)
  * [[Urban Atlas Change 2012-2018]] (ua_change_2012_2018)
  * [[Urban Atlas 2018 Street Tree Layer]] (ua2018_stl)
 
