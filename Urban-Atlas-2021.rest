@@ -1,10 +1,10 @@
 ################
-Urban Atlas 2018
+Urban Atlas 2021
 ################
 
 This product consists of a single status layer.
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua2018.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_lcu_s2021_v025ha.json>`_ contains following checks:
     :depth: 1
 
 
@@ -34,38 +34,28 @@ Each product also include 2 documents in pdf format:
 
 **Naming convention**: 
 
-If the delivery is in Geopackage format, filename must match regex: 
+If the delivery is in Geopackage format, filename must match pattern: 
 
 .. code-block::
 
-  +-- <FUAcode>_<FUAname>_UA2018.gpkg     (Geopackage name),      e.g.: DK001L2_KOBENHAVN_UA2018.gpkg 
-      +-- <FUAcode>_<FUAname>_UA2018      (Layer name),           e.g.: DK001L2_KOBENHAVN_UA2018 
+  +-- clms_ua_lcu_s2021_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.gpkg     (Geopackage name),      e.g.: CLMS_UA_LCU_S2021_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.gpkg 
+      +-- clms_ua_lcu_s2021_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>      (Layer name),           e.g.: CLMS_UA_LCU_S2021_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212 
 
-If the delivery is in Geodatabase format, filename must match regex: 
+If the delivery is in Geodatabase format, filename must match pattern: 
 
 .. code-block::
 
-  +-- <FUAcode>_<FUAname>_UA2018.gdb/      (Geodatabase name),      e.g.: DK001L2_KOBENHAVN_UA2018.gdb/ 
-      +-- <FUAcode>_<FUAname>_UA2018/      (Feature dataset name),  e.g.: DK001L2_KOBENHAVN_UA2018
-          +-- <FUAcode>_<FUAname>_UA2018   (Feature class name),    e.g.: DK001L2_KOBENHAVN_UA2018
+  +-- clms_ua_lcu_s2021_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.gdb/      (Geodatabase name),      e.g.: CLMS_UA_LCU_S2021_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.gdb/ 
+      +-- clms_ua_lcu_s2021_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>/      (Feature dataset name),  e.g.: CLMS_UA_LCU_S2021_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212
+          +-- clms_ua_lcu_s2021_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>   (Feature class name),    e.g.: CLMS_UA_LCU_S2021_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212
 
 where
  * <FUAcode> is the code of the functional urban area;  
- * <FUAname> is the name of the functional urban area;  
-
-The filename must match regex:
-
-``(?P<aoi_code>[A-Z]{2}[0-9]{3}L[0-9]{1})_.*_ua2018$``
-
-* the name must start with an 'aoi code' which consists of: 
-   - 2 letters
-   - 3 numbers
-   - letter 'L'
-   - 1 number
-* the name must end with '_ua2018'
-
-Example of filename: 
-``DK001L2_UA2018.gdb`` or ``DK001L2_UA2018.gpkg``
+ * <FUAname> is the name of the functional urban area;
+ * <EPSGcode> is the EPSG code of the required coordinate system;  
+ * <version> is the major release version code;    
+ * <revision> is the code of revised release;    
+ * <release_date> is the date of release;
 
 
 *************
@@ -82,9 +72,9 @@ Required attributes:
  * ``“country“: “string“``, (length=50), country 2-letter code, e.g. DK
  * ``“fua_name“: “string“``, 
  * ``“fua_code“: “string“``, 
- * ``“code_2018“: “string“``, (length=7), LULC class, e.g. 50000
- * ``“class_2018“: “string“``, 
- * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
+ * ``“code_2021“: “string“``, (length=7), LULC class, e.g. 50000
+ * ``“class_2021“: “string“``, 
+ * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2021
  * ``“identifier“: “string“``, (length=30), unique identifier, e.g. 16-DK001L2
  * ``“perimeter“: “real“``, 
  * ``“area“: “real“``, 
@@ -128,13 +118,13 @@ vector.inspire
 
 * All vector deliveries must contain an INSPIRE compliant XML metadata document. 
 
-* Each delivery must contain a 'Metadata' subdirectory with one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
+* Each delivery must contain one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
 
 .. code-block::
 
-  +-- DK001L2_UA2012.gdb      (Geodatabase name),
+  +-- CLMS_UA_LCU_S2018_V025ha_PL027L2_KALISZ_03035_V02_R01_20240212.gpkg      (Geopackage name),
   +-- Metadata/               (Metadata subfolder),
-          +-- DK001L2_UA2012.xml   (INSPIRE XML metadata document)
+          +-- CLMS_UA_LCU_S2018_V025ha_PL027L2_KALISZ_03035_V02_R01_20240212.xml   (INSPIRE XML metadata document)
 
 
 
@@ -163,7 +153,7 @@ vector.enum
 
 **Requirements**:
 
-Set of valid codes for attribute ``code_2018``:   
+Set of valid codes for attribute ``code_2021``:   
 
 .. code-block::
 
@@ -235,7 +225,7 @@ vector.gap
 
 **Requirements**:
 AOI is defined by the AOI layer in the boundary package.
-The boundary unit is the polygon int the AOI layer with attribute ``fua_code`` equal to ``fua_code`` in the delivery.
+The boundary unit is the polygon in the AOI layer with attribute ``fua_code`` equal to ``fua_code`` in the delivery.
 
 
 *************
