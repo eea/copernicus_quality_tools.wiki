@@ -33,7 +33,19 @@ List all deliveries
 .......................................
 * **Method:** GET
 * **Parameters:** apikey (unique user api-key)
-* **Response:** application/json (status, message, deliveries)
+* **Optional query parameters:** 
+   * offset (number of items to skip before showing current result set, default=20), 
+   * limit(number of items in the current resultset, default=20), 
+   * sort (the attribute to sort the result by, default=id), 
+   * order (the sorting order - desc or asc, default=desc)
+* **Response:** application/json 
+   * status
+   * message
+   * total (the total number of deliveries of the current user)
+   * offset (the offset parameter used for the current result set)
+   * limit (the limit parameter used for the current result set)
+   * next_offset (the offset parameter to used for the next page of results)
+   * deliveries (the list of deliveries)
 
 
 /product-list
