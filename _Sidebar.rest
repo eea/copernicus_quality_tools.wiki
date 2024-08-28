@@ -7,6 +7,7 @@
     * [[Data Preparation and Upload]]
     * [[Running the Quality Control Jobs]]
     * [[Results and Assessment]]
+    * [[Hash Checksum of a Delivery]]
     * [[Troubleshooting / Known Issues]]
 
   * Admin Guide
