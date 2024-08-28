@@ -16,7 +16,7 @@
 
   * Developer Guide
 
-    * [[API]]
+    * [[API endpoints]]
 
 * Checks
 
