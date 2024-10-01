@@ -31,9 +31,10 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   *  [[Boundaries]]
 
 * **Developer Guide**
-(This section explains how to automate running QC tool jobs using the API)
+(This section explains how to automate running QC tool jobs using the API and how to customize a local QC tool installation)
   * [[CLMS QC Tool API]]
   * [[API Endpoints]]
+  * [[INSPIRE validator service]]
 
 ## Checks
 * [[Vector checks]]
