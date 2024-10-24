@@ -35,6 +35,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   * [[CLMS QC Tool API]]
   * [[API Endpoints]]
   * [[INSPIRE validator service]]
+  * [[Collecting JSON reports]]
 
 ## Checks
 * [[Vector checks]]
