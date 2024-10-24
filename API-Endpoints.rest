@@ -112,9 +112,9 @@ Specific delivery job history
 /submit-delivery-to-eea
 -------------
 
-Submission of deliveries to EEA
+Submission of deliveries to qc_tool_submission folder
 .......................................
 * **Method:** POST
-* **Parameters:** apikey (unique user api-key); delivery_id (the delivery_id to get history of)
+* **Parameters:** apikey (unique user api-key); delivery_id (the delivery_id to submit the reports of)
 * **Response:** application/json (status, message)
 * **Note:** Deliveries are copied to the 'qc_tool_submission' folder. In the case of S3 deliveries, only reports and supporting files (such as logfile, config JSON file or timestamp textfile) are copied.
