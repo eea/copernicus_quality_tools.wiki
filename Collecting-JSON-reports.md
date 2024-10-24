@@ -1,4 +1,4 @@
-The following example demonstrates how to collect all JSON reports for a specific product to a local folder using the API:
+The following example demonstrates how to collect all JSON reports for a specific product to a local folder using the API of a local QC tool installation:
 1. Get the list of individual tile delivery items that have been checked via the _delivery-list_ API endpoint
 2. For each item in the list, fetch the JSON report using the _job-result/{job_uuid}_ API endpoint (where job_uuid is the _last_job_uuid_ property of the item)
 
