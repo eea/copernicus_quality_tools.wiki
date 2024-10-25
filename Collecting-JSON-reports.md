@@ -10,8 +10,8 @@ import os
 import requests
 
 QC_TOOL_API_URL = "http://localhost:8000/api" # Set this your local QC tool API URL
-QC_TOOL_API_KEY = "JORCW3MV3JIJZE2ZK2H8D6NQC" # Change this to your local QC tool API key
-REPORTS_FOLDER = "/mnt/c/Users/jkadlec/qc_tool" # Change this to the target folder where you want to save the reports to
+QC_TOOL_API_KEY = "YOURAPIKEY" # Change this to your local QC tool API key
+REPORTS_FOLDER = "YOUR/DIRECTORY" # Change this to the target folder where you want to save the reports to
 PRODUCT_DESCRIPTION = "HRL Dominant Leaf Type 2020 (10m)"
 STATUSES = ["ok", "partial"] # Change this to ["ok"] if you want to only collect reports with ok status
 
