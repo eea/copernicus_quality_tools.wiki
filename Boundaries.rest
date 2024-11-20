@@ -14,11 +14,10 @@ Each product may have a distinct set of AOI's.
 
 AOI boundaries are distributed as a separate *boundary package*.
 The boundary package is a large zip file. The latest version of the boundary package is available for download at:
-https://www.dropbox.com/s/z6vwku3e1q2hzj6/boundary_package_20200520.zip?dl=1
+https://drive.google.com/file/d/1_LrcCmTOORZ4ez6U2TQVEara2nzaICIg/view?usp=sharing
 
 An archive of older versions of the boundary package is available at:
-https://www.dropbox.com/sh/e1geanb1a3p4t7v/AADmsiykclxqNaPC-12-a7a4a?dl=0
-
+https://drive.google.com/drive/folders/1ouR5mQDC7TlydLQSBCBi7I4ScO8WhPH-?usp=sharing
 The boundary package must be added to the QC tool by the service provider after installation.
 
 
