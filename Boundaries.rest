@@ -1,6 +1,6 @@
 Boundaries
 ==========
-When signed in on the homepage (http://qc-tool-demo.gisat.cz/) as administrator, at the top right-hand corner there is a ``Boundaries`` button redirecting to a boundary management form. Here use the green ``Upload Boundary Package`` button in the top left-hand corner to add a Zip file with all required AOI boundaries. To obtain the boundary package, please contact the EEA staff. 
+When signed in on the homepage as administrator, at the top right-hand corner there is a ``Boundaries`` button redirecting to a boundary management form. Here use the green ``Upload Boundary Package`` button in the top left-hand corner to add a Zip file with all required AOI boundaries. To obtain the boundary package, please contact the EEA staff. 
 Please note, when uploading boundaries the Boundary Package needs to follow certain structure: 
 
 * It needs to be in a zipped file
