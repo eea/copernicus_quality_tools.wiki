@@ -1,6 +1,6 @@
 **Adding new users:**
 
-* In the web browser address bar type ‘/admin’ (for example http://qc-tool-demo.gisat.cz/admin)
+* In the web browser address bar type ‘/admin’ (for example https://qc-copernicus.eea.europa.eu/admin/)
 * Sign-in with your admin password
 * The interface shows three tables: Users, Deliveries and Jobs
 * Select ’Users’ and click ’Add user’, fill-in the username, password and email
