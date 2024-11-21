@@ -14,5 +14,5 @@ There are five products which can be run through the QC Tool:
  * [[HRL Small Woody Features change 2018: Raster 100m]]
 
 
-Wiki pages related to Riparian Zones products are based on the following product homepage:
+Wiki pages related to HRL Small Woody Features products are based on the following product homepage:
 https://land.copernicus.eu/en/products/high-resolution-layer-small-woody-features
