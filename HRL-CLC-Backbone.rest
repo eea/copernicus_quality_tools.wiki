@@ -1,0 +1,15 @@
+========================
+HRL CLC+Backbone
+========================
+
+Provides pan-European wall-to-wall spatially detailed land cover inventory for the reference year, for each pixel showing the dominant land cover among the 11 basic land cover classes. The dataset is available as 10 m raster. 
+
+There are three products which can be run through the QC Tool: 
+
+ * [[HRL CLC+Backbone 2018: Raster 10m]]
+ * [[HRL CLC+Backbone 2021: Raster 10m]]
+ * [[HRL CLC+Backbone 2024: Raster 10m]]
+
+
+Wiki pages related to HRL CLC+Backbone products are based on the following product homepage:
+https://land.copernicus.eu/en/products/clc-backbone
