@@ -59,7 +59,8 @@
       * [[Urban Atlas Change 2012-2018]]
       * [[Urban Atlas 2018 Street Tree Layer]]
 
-    * [[HRL Small Woody Features: Vector Raster 5m]]
+    * [[HRL Small Woody Features 2015: Vector Raster 5m]]
+    * [[HRL Small Woody Features 2018: Vector Raster 5m]]
 
   * [[Raster products]]
 
