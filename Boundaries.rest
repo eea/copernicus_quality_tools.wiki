@@ -1,12 +1,12 @@
 Boundaries
 ==========
-When signed in on the homepage as administrator, at the top right-hand corner there is a ``Boundaries`` button redirecting to a boundary management form. Here use the green ``Upload Boundary Package`` button in the top left-hand corner to add a Zip file with all required AOI boundaries. To obtain the boundary package, please contact the EEA staff. 
+When signed in on the QC TOOL homepage as administrator, at the top right-hand corner there is a ``Boundaries`` button redirecting to a boundary management form. Here use the green ``Upload Boundary Package`` button in the top left-hand corner to add a Zip file with all required AOI boundaries. To obtain the boundary package, please contact the EEA staff. 
 Please note, when uploading boundaries the Boundary Package needs to follow certain structure: 
 
 * It needs to be in a zipped file
 * The zip file needs to contain two folders: ``raster`` and ``vector``
 * Each folder has to contain all the boundaries files which are supposed to be present on the website because with every upload the current Boundaries Package is being rewritten. 
-* Boundaries within each folder need to be in a shp format
+* Boundaries within each folder need to be in a shp or tif format
 * For each boundary there need to be all related files present (at least ``dbf``, ``prj``, ``shp``, ``shx``), these are not zipped
 
 ``vector.gap`` and ``raster.gap`` checks perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
