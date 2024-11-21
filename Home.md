@@ -60,5 +60,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   *  [[HRL Grassland]]
   *  [[HRL Water and Wetness]]
   *  [[HRL Small Woody Features]]
+  *  [[HRL CLC+ Backbone]]
   *  [[Urban Atlas 2012 Building Heights]]
+
 
