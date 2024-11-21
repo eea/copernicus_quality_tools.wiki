@@ -56,11 +56,17 @@
 
       * [[Urban Atlas 2012]]
       * [[Urban Atlas 2018]]
+      * [[Urban Atlas 2021]]
+      * [[Urban Atlas 2024]]
       * [[Urban Atlas Change 2012-2018]]
+      * [[Urban Atlas Change 2018-2021]]
+      * [[Urban Atlas Change 2021-2024]]
       * [[Urban Atlas 2018 Street Tree Layer]]
 
-    * [[HRL Small Woody Features 2015: Vector Raster 5m]]
-    * [[HRL Small Woody Features 2018: Vector Raster 5m]]
+    * [[HRL Small Woody Features]]
+
+      * [[HRL Small Woody Features 2015: Vector Raster 5m]]
+      * [[HRL Small Woody Features 2018: Vector Raster 5m]]
 
   * [[Raster products]]
 
@@ -68,9 +74,12 @@
     * [[HRL Tree Cover and Forest]]
     * [[HRL Grassland]]
     * [[HRL Water and Wetness]]
-    * [[HRL Small Woody Features 2015: Raster 100m]]
-    * [[HRL Small Woody Features 2015: Vector Raster 5m]]
-    * [[HRL Small Woody Features 2018: Raster 100m]]
-    * [[HRL Small Woody Features change 2018: Raster 100m]]
-    * [[HRL Small Woody Features 2018: Vector Raster 5m]]
+    * [[HRL Small Woody Features]]
+
+      * [[HRL Small Woody Features 2015: Raster 100m]]
+      * [[HRL Small Woody Features 2015: Vector Raster 5m]]
+      * [[HRL Small Woody Features 2018: Raster 100m]]
+      * [[HRL Small Woody Features change 2018: Raster 100m]]
+      * [[HRL Small Woody Features 2018: Vector Raster 5m]]
+
     * [[Urban Atlas 2012 Building Heights]]
