@@ -82,9 +82,9 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   *  [[HRL Water and Wetness]]
   *  [HRL Small Woody Features 2015: Raster 100m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2015:-Raster-100m)
   *  [[HRL Small Woody Features 2015: Raster 100m]]
-  *  [HRL Small Woody Features 2015: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2015:-Vector-Raster-5m)
-  *  [HRL Small Woody Features 2018: Raster 100m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2018:-Raster-100-m)
-  *  [HRL Small Woody Features change 2018: Raster 100m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-change-2018:-Raster-100-m)
-  *  [HRL Small Woody Features 2018: Vector Raster 5m](https://github.com/eea/copernicus_quality_tools/wiki/HRL-Small-Woody-Features-2018:-Vector-Raster-5-m)
+  *  [[HRL Small Woody Features 2015: Vector Raster 5m]]
+  *  [[HRL Small Woody Features 2018: Raster 100m]]
+  *  [[HRL Small Woody Features change 2018: Raster 100m]]
+  *  [[HRL Small Woody Features 2018: Vector Raster 5m]]
   *  [[Urban Atlas 2012 Building Heights]]
 
