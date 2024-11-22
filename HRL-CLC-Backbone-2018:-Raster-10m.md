@@ -11,11 +11,11 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
 The raster could be provided either in one ZIP file or as an s3 delivery in GeoTIFF format.
 
 QC Tool looks into the following checks:
-# TODO: check:
 
 * [Raster checks](#raster-checks)
   * [raster.unzip](#rasterunzip)
   * [raster.naming](#rasternaming)
+  * [raster.inspire](#rasterinspire)
   * [raster.epsg](#rasterepsg)
   * [raster.pixel_size](#rasterpixel_size)
   * [raster.origin](#rasterorigin)
@@ -23,7 +23,7 @@ QC Tool looks into the following checks:
   * [raster.compress](#rastercompress)
   * [raster.value](#rastervalue)
   * [raster.gap](#rastergap)
-  * [vector.inspire](#vectorinspire)
+
   * [raster.color](#rastercolor)
 
 
