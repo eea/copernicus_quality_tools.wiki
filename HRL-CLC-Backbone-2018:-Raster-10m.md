@@ -140,7 +140,7 @@ QC Tool looks into the following checks:
 * there must not be a pixel with value ``255`` inside AOI;
 
 
-### [vector.inspire](#vectorinspire)
+### [raster.inspire](#rasterinspire)
 
 
 **Check description**: metadata are in accord with INSPIRE specification.
