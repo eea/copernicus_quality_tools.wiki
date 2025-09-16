@@ -237,3 +237,25 @@ Values in the GeoTiff colour table and in the ``.tif.clr`` colour table must mat
   * 255; RGB = (  0,   0,   0); outside area;
 
 
+
+
+
+raster.cog
+---------------
+
+Raster data complies with the OGC Cloud Optimized GeoTIFF standard
+..................................................
+
+The check definition can be found `here <https://github.com/eea/copernicus_quality_tools/blob/master/src/qc_tool/raster/cog.py>`_.
+
+The Cloud Optimized GeoTIFF (COG) relies on two characteristics of the TIFF v6 format (tiles and reduced resolution subfiles), GeoTIFF keys for georeference, and the HTTP range, which allows for efficient downloading of parts of imagery and grid coverage data on the web and to make fast data visualization of TIFF or BigTIFF files and fast geospatial processing workflows possible.
+
+
+The raster file structure is checked using the GDAL COG validator.
+
+Reference:
+
+* OGC Cloud Optimized GeoTIFF Standard: https://docs.ogc.org/is/21-026/21-026.html
+* Cloud Optimized GeoTIFF: https://cogeo.org/
+
+
