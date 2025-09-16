@@ -14,7 +14,7 @@ To ensure the smooth roll-out of the new product specification for CLMS QC TOOL,
 * List of delivery units
   * existing system: for example, EEA38 100m or EEA39 100m grid
   * new system of delivery units: boundary package dataset needs to be provided
-* Proposal of check sequence for each layer based on the list of available checks
+* Proposal of check sequence for each layer based on the list of available checks (see [[Vector checks]] and [[Raster checks]]).
   * in case of a new release of already deployed product, confirm that there are no changes in the list of checks
 
 **Provision of testing data:**
