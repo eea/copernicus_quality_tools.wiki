@@ -22,6 +22,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   *  [[Running the Quality Control Jobs]]
   *  [[Results and Assessment]]
   *  [[Hash Checksum of a Delivery]]
+  *  [[Requirements for new product deployment]]
   *  [[Troubleshooting / Known Issues]]
 
 * **Admin Guide**
