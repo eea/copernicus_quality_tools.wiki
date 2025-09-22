@@ -3,7 +3,7 @@ To ensure a smooth validation of a product, the QC Tool must first be configured
 Requirements for New Product Deployment in the CLMS QC Tool:
 
 **Lead Time for Deployment**
-* A formal request for deployment must be submitted at least 3 months in advance. This lead time ensures the development team can prepare the 
+* A formal request for deployment must be submitted at least 3 months in advance. This lead time ensures the development team can prepare the tool accordingly and ensure smooth operations.
 
 **Tool Interaction Details** 
 * QC Tool instance: Specify if you intend to use an EEA-hosted instance or a self-deployed instance. Which option to choose depends on the product type and must be agreed with the responsible EEA PO.
