@@ -2,7 +2,7 @@
 CORINE Land Cover 2018-2024
 ############################
 
-This product consists of four layers, i.e. multi-layer delivery including two status layers and two change layers. 
+This product consists of four layers, i.e. multi-layer delivery including two status layers (initial and reference) and two change layers (change and solar). 
 
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/dev/product_definitions/clc2024.json>`_ contains following checks:
@@ -17,6 +17,7 @@ vector.unzip
 
 **Required check**, the check cannot be skipped. 
 
+**Requirements**: The delivery must be in a .zip file (e.g CLC2024_MT.zip) where the ZIP files contains one .GPKG/.GDB data file and the .xml metadata files.
 
 *************
 vector.naming
