@@ -44,65 +44,65 @@ The filename must match regex:
 
 .. code-block::
 
-al
-at
-az 
-ba
-be
-bg
-ch
-cy
-cz
-de
-dk
-dk_fo
-ee
-es
-es-cn
-eu
-fi
-fr
-fr_glp
-fr_guf
-fr_mtq
-fr_myt
-fr_reu
-ge
-gr
-hr
-hu
-ie
-is
-it
-li
-lt
-lu
-lv
-md
-me
-mk
-mt
-nl
-no
-pl
-pt
-pt_raa
-pt_ram
-pt_raa_ceg
-pt_raa_weg
-ro
-rs
-se
-si
-sk
-tr
-ua
-uk
-uk_gb
-uk_ni
-uk_gg
-uk_je
-xk
+ al
+ at
+ az 
+ ba
+ be
+ bg
+ ch
+ cy
+ cz
+ de
+ dk
+ dk_fo
+ ee
+ es
+ es-cn
+ eu
+ fi
+ fr
+ fr_glp
+ fr_guf
+ fr_mtq
+ fr_myt
+ fr_reu
+ ge
+ gr
+ hr
+ hu
+ ie
+ is
+ it
+ li
+ lt
+ lu
+ lv
+ md
+ me
+ mk
+ mt
+ nl
+ no
+ pl
+ pt
+ pt_raa
+ pt_ram
+ pt_raa_ceg
+ pt_raa_weg
+ ro
+ rs
+ se
+ si
+ sk
+ tr
+ ua
+ uk
+ uk_gb
+ uk_ni
+ uk_gg
+ uk_je
+ xk
 
 
 Naming example: 
