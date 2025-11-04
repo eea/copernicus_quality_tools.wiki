@@ -2,17 +2,20 @@
 CORINE Land Cover
 =================
 
-The CORINE Land Cover inventory was initiated in 1985 (reference year 1990), updates have been produced in 2000, 2006, 2012, and 2018. It consists of an inventory of land cover in 44 classes. Time series are complemented by change layers which highlights changes in land cover between two reference years. 
+The CORINE Land Cover inventory was initiated in 1985 (reference year 1990), updates have been produced in 2000, 2006, 2012, 2018, and 2024. It consists of an inventory of land cover in 44 classes. Time series are complemented by change layers which highlights changes in land cover between two reference years. 
 
 Each product contains three layers: 
 
-* Initial layer (e.g. clc12)
-* Reference layer (e.g. clc18)
-* Change layer (e.g. cha18)
+* Initial layer (e.g. clc18)
+* Reference layer (e.g. clc24)
+* Change layer (e.g. cha1824)
+* Solar layer (e.g. sol1824)
 
-There are two products which can be run through the QC Tool: 
- * [[CORINE Land Cover 2006-2012]] (clc2012)
+There are three products which can be run through the QC Tool: 
+ * [[CORINE Land Cover 2018-2024]] (clc2024)
  * [[CORINE Land Cover 2012-2018]] (clc2018)
+ * [[CORINE Land Cover 2006-2012]] (clc2012)
+ 
 
 Wiki pages related to CORINE Land Cover products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library//clc2018technicalguidelines_final.pdf
