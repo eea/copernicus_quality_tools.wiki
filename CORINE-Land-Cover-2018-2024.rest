@@ -178,65 +178,63 @@ vector.epsg
 
 .. code-block::
 
- al
- at
+ al, 2462
+ at, 31287
  az 
- ba
- be
- bg
- ch
- cy
- cz
- de
- dk
- dk_fo
- ee
- es
- es-cn
- eu
- fi
- fr
- fr_glp
- fr_guf
- fr_mtq
- fr_myt
- fr_reu
+ ba, 8678
+ be, 3812
+ bg, 32634
+ ch, 2056
+ cy, 32636
+ cz, 5514
+ de, 25832
+ dk, 25832
+ dk_fo, 5316
+ ee, 3301
+ es, 25830
+ es-cn, 
+ eu, 3035
+ fi, 3067
+ fr, 2154
+ fr_glp, 4559
+ fr_guf, 2972
+ fr_mtq, 4559
+ fr_myt, 4471
+ fr_reu, 2975
  ge
- gr
- hr
- hu
- ie
- is
- it
- li
- lt
- lu
- lv
- md
- me
- mk
- mt: 32633
- nl
- no
- pl
- pt
+ gr, 2100
+ hr, 3765
+ hu, 23700
+ ie, 2157
+ is, 8088
+ it, 32633
+ li, 31287
+ lt, 3346
+ lu, 2169
+ lv, 3059
+ md 
+ me, 25834
+ mk, 6204
+ mt, 32633
+ nl, 28992
+ no, 25833
+ pl, 2180
+ pt, 3763
  pt_raa
- pt_ram
- pt_raa_ceg
- pt_raa_weg
- ro
- rs
- se
- si
- sk
- tr
- ua
- uk
- uk_gb
- uk_ni
- uk_gg
- uk_je
- xk
+ pt_ram, 5016
+ pt_raa_ceg, 5015
+ pt_raa_weg, 5014
+ ro, 3844
+ rs, 25834
+ se, 3006
+ si, 3912
+ sk, 5514
+ tr, 4326
+ uk_gb, 27700
+ uk_ni, 29902
+ uk_gg, 3108
+ uk_je, 3109
+ xk, 9141
 
 
 
