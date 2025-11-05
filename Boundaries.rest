@@ -7,7 +7,7 @@ Please note, when uploading boundaries the Boundary Package needs to follow cert
 * The zip file needs to contain two folders: ``raster`` and ``vector``
 * Each folder has to contain all the boundaries files which are supposed to be present on the website because with every upload the current Boundaries Package is being rewritten. 
 * Boundaries within each folder need to be in a shp or tif format
-* For each boundary there need to be all related files present (at least ``dbf``, ``prj``, ``shp``, ``shx``), these are not zipped
+* For each boundary there need to be all related files present and these are not zipped
 
 ``vector.gap`` and ``raster.gap`` checks perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
 Each product may have a distinct set of AOI's.
