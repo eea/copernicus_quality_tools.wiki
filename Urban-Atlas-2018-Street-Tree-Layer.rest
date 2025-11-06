@@ -2,7 +2,7 @@
 Urban Atlas 2018 Street Tree Layer
 ##################################
 
-This product consists of a single status layer and Urban Mask layer (which is not checked).
+This product consists of a single status layer.
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_stl_s2021_vec.json>`_ contains following checks:
     :depth: 1
