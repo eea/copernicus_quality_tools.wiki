@@ -16,6 +16,7 @@ There are four products which can be run through the QC Tool:
  * [[Urban Atlas Change 2018-2021]] (ua_change_2018-2021)
  * [[Urban Atlas Change 2021-2024]] (ua_change_2021-2024)
  * [[Urban Atlas 2018 Street Tree Layer]] (ua2018_stl)
+ * [[Urban Atlas 2021 Street Tree Layer]] (ua2021_stl)
 
 Each product consists of a single layer and is uploaded to the QC Tool as a separate delivery.
 
