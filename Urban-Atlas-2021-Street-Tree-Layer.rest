@@ -2,7 +2,7 @@
 Urban Atlas 2021 Street Tree Layer
 ##################################
 
-This product consists of a single status layer.
+This product consists of a single status layer and Urban Mask layer (which is not checked).
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua2018_stl.json>`_ contains following checks:
     :depth: 1
@@ -26,25 +26,21 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Urban Atlas product must be in a geodatabase (gdb) or GeoPackage (gpkg) format. The geodatabase must contain one feature dataset with one feature class. 
-
-Each product also include 2 documents in pdf format: 
-
--	Map: name ending with „_map.pdf“
--	Delivery report: name ending with „_delivery_report.pdf“
+**Requirements**: Each Urban Atlas product must be in a geodatabase (gdb) or GeoPackage (gpkg) format.
 
 **Naming convention**: 
 
-The filename without extension must match regex:
+The filename without extension must match pattern:
 
-``^clms_ua_stl_s2021_vec_(?P<aoi_code>[0-9a-z]{6})[0-9]{1}_(?P<fua_name>[a-z_]+)_(?P<epsg_code>[0-9]{5})_v[0-9]{2}_r[0-9]{2}_[0-9]{8}``
+``clms_ua_stl_s2021_vec_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>``
 
-* the name must start with an 'aoi code' which consists of: 
-   - 2 letters
-   - 3 numbers
-   - letter 'L'
-   - 1 number
-* the name must end with '_ua2018_stl'
+where
+ * <FUAcode> is the code of the functional urban area;  
+ * <FUAname> is the name of the functional urban area;
+ * <EPSGcode> is the EPSG code of the required coordinate system;  
+ * <version> is the major release version code;    
+ * <revision> is the code of revised release;    
+ * <release_date> is the date of release;
 
 Example of filename: 
 ``CLMS_UA_STL_S2021_VEC_AT001L3_WIEN_03035_V01_R01_20251030.gdb`` or ``CLMS_UA_STL_S2021_VEC_AT001L3_WIEN_03035_V01_R01_20251030.gpkg``
