@@ -45,8 +45,7 @@ The filename must match regex:
 .. code-block::
 
  al
- at
- az 
+ at 
  ba
  be
  bg
@@ -59,7 +58,6 @@ The filename must match regex:
  ee
  es
  es-cn
- eu
  fi
  fr
  fr_glp
@@ -67,7 +65,6 @@ The filename must match regex:
  fr_mtq
  fr_myt
  fr_reu
- ge
  gr
  hr
  hu
@@ -96,7 +93,6 @@ The filename must match regex:
  si
  sk
  tr
- ua
  uk
  uk_gb
  uk_ni
@@ -180,7 +176,6 @@ vector.epsg
 
  al, 2462
  at, 31287
- az 
  ba, 8678
  be, 3812
  bg, 32634
@@ -201,7 +196,6 @@ vector.epsg
  fr_mtq, 4559
  fr_myt, 4471
  fr_reu, 2975
- ge
  gr, 2100
  hr, 3765
  hu, 23700
@@ -212,7 +206,6 @@ vector.epsg
  lt, 3346
  lu, 2169
  lv, 3059
- md 
  me, 25834
  mk, 6204
  mt, 32633
