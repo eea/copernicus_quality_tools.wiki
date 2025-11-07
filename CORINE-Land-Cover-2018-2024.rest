@@ -83,7 +83,6 @@ The filename must match regex:
  no
  pl
  pt
- pt_raa
  pt_ram
  pt_raa_ceg
  pt_raa_weg
@@ -93,7 +92,6 @@ The filename must match regex:
  si
  sk
  tr
- uk
  uk_gb
  uk_ni
  uk_gg
@@ -187,8 +185,7 @@ vector.epsg
  dk_fo, 5316
  ee, 3301
  es, 25830
- es-cn, 
- eu, 3035
+ es_cn, 4083
  fi, 3067
  fr, 2154
  fr_glp, 4559
@@ -213,7 +210,6 @@ vector.epsg
  no, 25833
  pl, 2180
  pt, 3763
- pt_raa
  pt_ram, 5016
  pt_raa_ceg, 5015
  pt_raa_weg, 5014
