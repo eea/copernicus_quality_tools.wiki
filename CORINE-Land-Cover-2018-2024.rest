@@ -179,7 +179,7 @@ vector.epsg
 
 **Requirements**:
 
-* The vector must be assigned spatial reference system based on the location of the AOI (NOTE: will be updated): 
+* The vector must be assigned spatial reference system based on the location of the AOI: 
 
 .. code-block::
 
@@ -260,7 +260,7 @@ vector.inspire
 
 * The XML metadata document must be compliant with INSPIRE metadata specifications. 
 
-* The INSPIRE compliance of the metadata is checked with the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
+* The INSPIRE compliance of the metadata is checked with a built-in installation of the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
 
 
 *************
