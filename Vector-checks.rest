@@ -383,4 +383,4 @@ All vector deliveries must contain an INSPIRE compliant XML metadata document.
 
 * geodatabase deliveries: one XML document per delivery named ``<geodatabase_directory>.xml`` where ``geodatabase_directory`` is the name of the geodatabase, e.g. ``clc2012_mt.xml``;
 
-* shapefile deliveries: one XML document per each shapefile layer, e.g. ``DK001L2_KOBENHAVN_UA2012.xml``, ``DK001L2_KOBENHAVN_UA2006.xml``;
+* geopackage deliveries: one XML document per each geopackage layer, e.g. ``DK001L2_KOBENHAVN_UA2012.xml``, ``DK001L2_KOBENHAVN_UA2006.xml``;
