@@ -36,10 +36,21 @@ The filename must match regex:
 
 ``^clc2024_(?P<aoi_code>.+).gpkg$`` or ``^clc2024_(?P<aoi_code>.+).gdb$``
 
-* the name must start with ‘clc2024’
-* followed by an AOI code: 
+* the file name must start with ‘clc2024’
+* followed by an AOI code
 
-  * The AOI codes allowed are (: 
+* the layer names must match regex:
+
+  * ``^clc24_(?P<aoi_code>.+)$`` (reference layer, e.g. ``CLC24_MT``)
+
+  * ``^clc18_(?P<aoi_code>.+)$`` (initial layer, e.g. ``CLC24_MT``)
+
+  * ``^cha1824_(?P<aoi_code>.+)$`` (change layer, e.g. ``CHA1824_MT``)
+
+  * ``^sol1824_(?P<aoi_code>.+)$`` (solar layer, e.g. ``SOL1824_MT``)
+
+
+  * The AOI codes allowed are: 
 
 
 .. code-block::
