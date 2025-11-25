@@ -424,7 +424,12 @@ vector.change
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-This check is applicable to the change and solar layers. Features having the same code in initial year and reference year are reported as errors. 
+This check is applicable to the change and solar layers. Features having the same code in initial year and reference year are reported as errors.
+Requirement for change layer:
+The value of the ``change`` column must be in format ``<code_18>-<code_24>``.
+Requirement for solar layer:
+The value of the ``change`` column must be in format ``<code_18s>-<code_24s>``.
+ 
 Exception: CLC products take into account technical change. The feature is a member of technical change if it has chtype attribute set to T. Such features are then reported as an exception instead of an error. 
 
 
