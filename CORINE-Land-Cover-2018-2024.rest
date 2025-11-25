@@ -424,9 +424,11 @@ vector.change
 **Optional check**, the check may be skipped.
 
 **Requirements**:
-This check is applicable to the change and solar layers. Features having the same code in initial year and reference year are reported as errors.
+This check is applicable to the ``change`` and ``solar`` layers. The code in reference year must be different from the code in the initial year.
+
 Requirement for change layer:
 The value of the ``change`` column must be in format ``<code_18>-<code_24>``.
+
 Requirement for solar layer:
 The value of the ``change`` column must be in format ``<code_18s>-<code_24s>``.
  
