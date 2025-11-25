@@ -350,13 +350,12 @@ Set of valid codes for ``initial layer`` (attribute ``code_18``) and ``reference
  523,
  999
 
-Set of valid codes for ``solar layer`` (attributes ``code_18s`` and ``code_18s``): 
+Set of valid codes for attribute ``code_18s`` of ``solar layer``
 
 .. code-block::
 
  111,
  112,
- 121,
  122,
  123,
  124,
@@ -399,9 +398,21 @@ Set of valid codes for ``solar layer`` (attributes ``code_18s`` and ``code_18s``
  522,
  523,
  999,
- 2111,
+ 1211,
  1212
 
+Set of valid codes for attribute ``code_24s`` of ``solar layer``
+
+.. code-block::
+
+ 1212
+
+Set of valid codes for attribute ``chtype`` of ``solar`` and ``change`` layers
+
+.. code-block::
+
+ R,
+ T
 
 *************
 vector.change
