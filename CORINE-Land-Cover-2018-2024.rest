@@ -2,7 +2,7 @@
 CORINE Land Cover 2018-2024
 ############################
 
-This product consists of four layers, i.e. multi-layer delivery including two status layers (initial and reference) and two change layers (change and solar). 
+This product consists of four layers, i.e. a geopackage with two status layers (initial and reference) and two change layers (change and solar). 
 
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/dev/product_definitions/clc2024.json>`_ contains following checks:
@@ -248,7 +248,7 @@ vector.inspire
 
 **Requirements**:
 
-* The delivery must contain a ``Metadata`` subdirectory with four XML metadata documents named ``<layer_name>.xml`` where layer_name is the name of the layer, e.g. 
+* The delivery must contain four XML metadata documents named ``<layer_name>.xml`` where layer_name is the name of the layer, e.g. 
 
 .. code-block::
 
