@@ -2,7 +2,7 @@
 CORINE Land Cover 2018-2024
 ############################
 
-This product consists of four layers, i.e. a geopackage with two status layers (initial and reference) and two change layers (change and solar). 
+This product consists of four layers, i.e. a geopackage with two status layers (initial and reference) and two change layers (change and solar). Please see the `sample delivery ZIP file <https://github.com/eea/copernicus_quality_tools/raw/refs/heads/master/testing_data/vector/clc2024/CLC2024_MT.zip>`_ .
 
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/dev/product_definitions/clc2024.json>`_ contains following checks:
