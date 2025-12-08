@@ -2,7 +2,7 @@
 CORINE Land Cover 2018-2024
 ############################
 
-This product consists of four layers, i.e. a geopackage with two status layers (initial and reference) and two change layers (change and solar). Please see the `sample delivery ZIP file <https://github.com/eea/copernicus_quality_tools/raw/refs/heads/master/testing_data/vector/clc2024/CLC2024_MT.zip>`_ .
+This product consists of four layers, i.e. a geopackage with two status layers (initial and reference) and two change layers (change and solar). Please see the `sample delivery ZIP file <https://github.com/eea/copernicus_quality_tools/raw/refs/heads/master/testing_data/vector/clc2024/CLC2024_MT.zip>`_ for GPKG format.
 
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/dev/product_definitions/clc2024.json>`_ contains following checks:
@@ -27,7 +27,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each CLC product must be in a GeoPackage (gpkg) or geodatabase (gdb) format. Geopackage must have four layers inside the GPKG file. Geodatabase must have specified structure with one feature dataset inside the geodatabase and four layers inside the feature dataset. 
+**Requirements**: Each CLC product must be in a GeoPackage (gpkg) or geodatabase (gdb) format. Geopackage must have four layers inside the GPKG file. Geodatabase must have specified structure with one feature dataset inside the geodatabase and four layers inside the feature dataset. The name of the feature dataset is the same as the name of the geodatabase (e.g geodatabase name CLC2024_MT.gdb, feature dataset name CLC2024_MT).
 
 **Naming convention**: 
 
