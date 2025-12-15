@@ -8,6 +8,8 @@ This product consists of four layers, i.e. a geopackage with two status layers (
 
   * `sample ZIP file (GDB) <https://github.com/eea/copernicus_quality_tools/raw/refs/heads/master/testing_data/vector/clc2024/CLC2024_MT.gdb.zip>`_ 
 
+For each layer it is also required to provide a metadata xml file, please see the `CLC2024 Metadata guide <https://github.com/eea/copernicus_quality_tools/wiki/CLC-2024-metadata-guide>`_ for info how to generate the metadata.
+
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/dev/product_definitions/clc2024.json>`_ contains following checks:
     :depth: 1
 
