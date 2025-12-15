@@ -25,7 +25,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Riparian Zone product must be in a geodatabase (gdb), GeoPackage (gpkg) or shapefile (shp) format. The geodatabase must contain one feature dataset with one feature class. 
+**Requirements**: Each Riparian Zone product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb), GeoParquet (parquet) or shapefile (shp) format. The geodatabase must contain one feature dataset with one feature class. 
 
 **Naming convention**: 
 
@@ -67,9 +67,7 @@ Required attributes:
  * ``“nodata“: “integer“``
  * ``“comment“: “string“``
 
-Attributes to be ignored: 
- * ``“shape_area“``
- * ``“shape_length“``
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 
 *************
