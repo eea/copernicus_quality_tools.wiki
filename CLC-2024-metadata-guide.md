@@ -2,7 +2,7 @@
 
 README — Generate CLC2024 XML Metadata
 
-The script [clc2024_generate_metadata.py](https://github.com/eea/copernicus_quality_tools/blob/master/scripts/clc2024_generate_metadata.py) generates XML metadata for your national CLC2024 dataset, ready to upload to the QC Tool.
+The script [clc2024_generate_metadata.py](https://raw.githubusercontent.com/eea/copernicus_quality_tools/refs/heads/master/scripts/clc2024_generate_metadata.py) generates XML metadata for your national CLC2024 dataset, ready to upload to the QC Tool.
 
 ## 1) What you need:
 
