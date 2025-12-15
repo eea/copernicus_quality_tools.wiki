@@ -23,7 +23,7 @@ The folder name can be anything — the script does not depend on the folder nam
 Example:
 
 `YourFolderName/`
-  `CLC2024_GenerateMetadata.py`
+  `clc2024_generate_metadata.py`
   `clc2024_xx.gpkg`
   `(or) clc2024_xx.gdb`
 
