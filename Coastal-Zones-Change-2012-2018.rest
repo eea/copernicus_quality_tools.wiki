@@ -28,7 +28,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: The product must be in a geopackage (gpkg) with one layer or a geodatabase (gdb) with one feature class.
+**Requirements**: The product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format with one layer.
 
 
 Naming convention 
@@ -91,10 +91,7 @@ Required attributes:
  * ``“changecode“: “string“``, "CODE4_12"_"CODE4_18" e.g. "2110_1111"
  * ``“area_ha“: “real“``, area of polygon in hectares
  
-
-Ignored attributes: 
- * ``“shape_area“``
- * ``“shape_length“``
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 **Note**: Attribute naming is case-insensitive, both ``CODE_1_18`` and ``code_1_18`` is a valid attribute name. Extra attributes not in ``Required`` and ``Ignored`` list are not allowed.
 
