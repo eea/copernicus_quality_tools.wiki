@@ -25,7 +25,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` or ``Geopackage (gpkg)`` format. 
+**Requirements**: Each Natura2000 product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. 
 
 **Naming convention**: 
 
@@ -76,7 +76,7 @@ Required attributes:
 * ``“nodata_06“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
 * ``“area_ha“: “real“``, area in hectare; 
 
-
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 *************
 vector.epsg
