@@ -26,7 +26,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Natura2000 product must be in a ``ESRI file geodatabase (gdb)`` or ``Geopackage (gpkg)`` format. 
+**Requirements**: Each Natura2000 product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. 
 
 **Naming convention**: 
 
@@ -77,6 +77,8 @@ Required attributes:
 * ``“comment“: “string“`` (length=254), comment field for additional information;
 * ``“area_ha“: “real“``, area in hectare; 
 * ``“changecode“: “string“`` (length=11), change class code of MAES level 4 for LU/LC 2018 & 2012; 
+
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 
 *************
