@@ -26,7 +26,7 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Urban Atlas product must be in a geodatabase (gdb) or GeoPackage (gpkg) format. The geodatabase must contain one feature dataset with one feature class. 
+**Requirements**: Each Urban Atlas product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. The geodatabase must contain one feature dataset with one feature class. 
 
 Each product also include 2 documents in pdf format: 
 
@@ -93,7 +93,7 @@ Required attributes:
  * ``“area“: “real“``,
  * ``“comment“: “string“``, MMU area size exception comments. 
 
-Ignored: ``“shape_area“``, ``“shape_length“``
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 
 *************
