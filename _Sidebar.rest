@@ -35,6 +35,8 @@
       * [[CORINE Land Cover 2012-2018]]
       * [[CORINE Land Cover 2018-2024]]
 
+        * [[CLC 2024 metadata guide]]
+
     * [[Natura 2000]]
 
       * [[Natura 2000 2006]]
