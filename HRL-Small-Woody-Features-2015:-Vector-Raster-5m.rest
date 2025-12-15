@@ -9,7 +9,7 @@ https://land.copernicus.eu/user-corner/technical-library//hrl_lot5_d5-1_product-
 
 This product consists of two layers: one vector layer and one raster layer.
 
-The vector layer must be provided either in shapefile format or geodatabase format.
+The vector layer must be provided in shapefile (shp), geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet).
 The raster layer must be provided in GeoTIFF format.
 
 
@@ -218,10 +218,7 @@ vector.attribute
   * ``area`` of type real;
   * ``class_name`` of type string;
 
-* the vector layer may contain attributes, which will be ignored:
-
-  * ``shape_length``;
-  * ``shape_area``;
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 * other attributes are not allowed;
 
