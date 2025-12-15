@@ -37,7 +37,7 @@ Open a terminal/command prompt in the folder and run:
 
 (Use exactly what your script imports.)
 
-4) Run the script
+## 4) Run the script
 
 In the same folder, run:
 
