@@ -8,7 +8,7 @@ This consists of three layers: one vector layer and two raster layers:
 - Small woody features mask (swf)
 - Forest mask (fm)
 
-The vector layer must be provided either in shapefile format or geodatabase format.
+The vector layer must be provided in geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format.
 The raster layers must be provided in GeoTIFF format.
 
 The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/swf_2018_vec_ras.json)) contains following checks:
@@ -248,8 +248,7 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
 
 * the vector layer may contain attributes, which will be ignored:
 
-  * ``shape_length``;
-  * ``shape_area``;
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
 
 * other attributes are not allowed;
 
