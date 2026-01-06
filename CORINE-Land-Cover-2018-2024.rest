@@ -269,6 +269,21 @@ vector.inspire
 
 * The INSPIRE compliance of the metadata is checked with a built-in installation of the validator at http://inspire.ec.europa.eu/validator/ using Metadata (TG version 2.0) test suite.
 
+* For info how to generate the required metadata xml files, please see the `CLC2024 Metadata guide <https://github.com/eea/copernicus_quality_tools/wiki/CLC-2024-metadata-guide>`_ .
+
+
+*************
+vector.document
+*************
+
+**Check description**: Delivery contains a working unit metadata PDF file. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* The delivery must contain one PDF document named ``clc2024_<aoicode>_wumeta.pdf`` (working unit metadata), e.g. ``clc2024_mt_wumeta.pdf``. 
+
 
 *************
 vector.import2pg
