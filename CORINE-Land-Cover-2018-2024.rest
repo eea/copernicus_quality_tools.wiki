@@ -276,13 +276,13 @@ vector.inspire
 vector.document
 *************
 
-**Check description**: Delivery contains a working unit metadata PDF file. 
+**Check description**: Delivery contains working unit metadata PDF file(s). 
 
 **Optional check**, the check may be skipped.
 
 **Requirements**:
 
-* The delivery must contain one PDF document named ``clc2024_<aoicode>_wumeta.pdf`` (working unit metadata), e.g. ``clc2024_mt_wumeta.pdf``. 
+* The delivery must contain one or more working unit metadata PDF document(s) named ``*wu*.pdf`` (working unit metadata), e.g. ``clc2024_ch_wu_unit1.pdf, clc2024_ch_wu_unit2.pdf``. 
 
 
 *************
