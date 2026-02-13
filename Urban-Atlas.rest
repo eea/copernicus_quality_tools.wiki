@@ -26,7 +26,7 @@ The following products can be run through the QC Tool:
 
 Each product consists of a single layer and is uploaded to the QC Tool as a separate delivery.
 
-For the [[Urban Atlas 2021 Building Heights]] and [[Urban 2024 Building Heights]], descriptions can be found within the `Raster products <https://github.com/eea/copernicus_quality_tools/wiki/Raster-products>`_ section of the Wiki.
+For the [[Urban Atlas 2021 Building Heights]] and [[Urban Atlas 2024 Building Heights]], descriptions can be found within the `Raster products <https://github.com/eea/copernicus_quality_tools/wiki/Raster-products>`_ section of the Wiki.
 
 Wiki pages related to Urban Atlas products are based on the following product documentation / specification: 
 https://land.copernicus.eu/user-corner/technical-library//urban_atlas_2012_2018_mapping_guide_v6-1.pdf
