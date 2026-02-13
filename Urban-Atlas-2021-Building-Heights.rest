@@ -1,0 +1,153 @@
+#################################
+Urban Atlas 2021 Building Heights
+#################################
+
+There is one product layer which can be run through the QC Tool: 
+
+**Urban Atlas Building Heights: 2021** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_bbh_s2021_r10m>`_)
+
+
+.. contents:: QC Tool looks into the following checks:
+    :depth: 2
+
+Raster checks
+=============
+
+
+raster.unzip
+------------
+
+**Check description**: Delivery file can be unzipped
+
+**Required check**, the check cannot be skipped.
+
+
+raster.naming
+-------------
+
+**Check description**: Naming is in accord with specification
+
+**Required check**, the check cannot be skipped.
+
+**Naming convention**: There must be exactly one raster file with ``.tif`` filename extension;
+
+* the filename must match regex: ``clms_ua_bbh_s2021_r10m_(?P<aoi_code>[0-9a-z]{6})[0-9]{1}_(?P<fua_name>[a-z\\-]+)_(?P<epsg_code>[0-9]{5})_v[0-9]{2}_r[0-9]{2}_[0-9]{8}``
+
+  * the name must start with ``clms_ua_bbh_s2021_r10m_``;
+  * the name must contain the FUACode, the FUAName, the EPSG code, the version, the revision, the date; 
+  * the name must end by .tif extension;
+  * letter case is irrelevant;
+  * example of filename: ``CLMS_UA_BBH_S2021_R10m_IT025L3_REGGIO_DI_CALABRIA_03035_V02_R02_20251008``;
+
+
+raster.epsg
+-----------
+
+**Check description**: Raster uses specific EPSG code.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the raster must be assigned spatial reference system EPSG:3035 (ETRS89 ETRS-LAEA equal-area projection);
+
+
+raster.pixel_size
+-----------------
+
+**Check description**: Pixel has specific size.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the pixel size must be exactly: 10 m 
+
+
+raster.origin
+-------------
+
+**Check description**: Bounding box upper left corner is positioned on grid.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: 
+
+* upper-left X, Y coordinates of the raster must be divisible by 1 with no remainder;
+
+
+
+raster.bit_depth
+----------------
+
+**Check description**: Raster datatype is of specific bit depth.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: 
+
+* the pixel type must be uint16 (value between 0 and 65,535)
+
+
+raster.compress
+---------------
+
+**Check description**: Raster uses specific compression formats.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must use LZW compression;
+
+
+raster.value
+------------
+
+**Check description**: Pixels have specific values.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the value of the pixel must be from the set 
+
+.. code-block::
+
+  *   3 - 1000: Height in metres; 
+  *   65535: NoData; 
+
+
+
+raster.tile
+--------------
+
+**Check description**: The GeoTiff raster file must be tiled. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: The required internal tile dimension is 256 x 256 pixels.
+
+
+raster.nodata
+--------------
+
+**Check description**: NoData code is set to the corresponding value. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: NoData value is set to 65535;
+
+
+raster.inspire
+--------------
+
+**Check description**: metadata are in accord with INSPIRE specification.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* the tiff file must contain an INSPIRE compliant XML metadata document;
+
+
