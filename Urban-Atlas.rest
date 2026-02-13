@@ -18,8 +18,8 @@ The following products can be run through the QC Tool:
  * [[Urban Atlas Change 2012-2018]] (ua_change_2012_2018)
  * [[Urban Atlas Change 2018-2021]] (clms_ua_lcuc_c2018-2021_v010ha)
  * [[Urban Atlas Change 2021-2024]] (clms_ua_lcuc_c2021-2024_v010ha)
- * [[Urban 2021 Building Heights]] (clms_ua_bbh_s2021_r10m) - raster product
- * [[Urban 2024 Building Heights]] (clms_ua_bbh_s2024_r10m) - raster product
+ * [[Urban Atlas 2021 Building Heights]] (clms_ua_bbh_s2021_r10m) - raster product
+ * [[Urban Atlas 2024 Building Heights]] (clms_ua_bbh_s2024_r10m) - raster product
  * [[Urban Atlas 2018 Street Tree Layer]] (ua2018_stl)
  * [[Urban Atlas 2021 Street Tree Layer]] (clms_ua_stl_s2021_vec)
  * [[Urban Atlas 2024 pdf]] (clms_ua_pdf_s2024_v025ha)
