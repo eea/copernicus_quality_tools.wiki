@@ -4,7 +4,7 @@ Urban Atlas change 2021 - 2024
 
 This product consists of a single change layer.
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_lcuc_c2021-2024_v025ha.json>`_ contains following checks:
+.. contents:: The `clms_ua_lcuc_c2021-2024_v025ha.json <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_lcuc_c2021-2024_v025ha.json>`_ product definition contains following checks:
     :depth: 1
 
 
@@ -27,31 +27,26 @@ vector.naming
 
 **Requirements**: Each Urban Atlas product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. The geodatabase must contain one feature dataset with one feature class. 
 
-Each product also include 2 documents in pdf format: 
-
--	Map: name ending with „_map.pdf“
--	Delivery report: name ending with „_delivery_report.pdf“
-
 **Naming convention**: 
 
 If the delivery is in geopackage format, the layer name must match regex: 
 
 .. code-block::
 
-  +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.gpkg     (Geopackage name),      e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.gpkg
-      +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>      (Layer name),  e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212
+  +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.gpkg     (Geopackage name),      e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_IT025L3_REGGIO-DI-CALABRIA_03035_V01_R00_20240212.gpkg
+      +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>      (Layer name),  e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_IT025L3_REGGIO-DI-CALABRIA_03035_V01_R00_20240212
 
 If the delivery is in geodatabase format, the layer name must match regex: 
 
 .. code-block::
 
-  +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.gdb/      (Geodatabase name),      e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.gdb/
-      +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>/      (Feature dataset name),  e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212/
-          +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>   (Feature class name),    e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212
+  +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.gdb/      (Geodatabase name),      e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_IT025L3_REGGIO-DI-CALABRIA_03035_V01_R00_20240212.gdb/
+      +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>/      (Feature dataset name),  e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_IT025L3_REGGIO-DI-CALABRIA_03035_V01_R00_20240212/
+          +-- clms_ua_lcuc_c2021-2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>   (Feature class name),    e.g.: CLMS_UA_LCUC_C2021-2024_V025ha_IT025L3_REGGIO-DI-CALABRIA_03035_V01_R00_20240212
 
 where
  * <FUAcode> is the code of the functional urban area;  
- * <FUAname> is the name of the functional urban area;
+ * <FUAname> is the name of the functional urban area; If the name has multiple words, they must be separated by the ``-`` (hyphen) character.
  * <EPSGcode> is the EPSG code of the required coordinate system;  
  * <version> is the major release version code;    
  * <revision> is the code of revised release;    
@@ -123,9 +118,8 @@ vector.inspire
 
 .. code-block::
 
-  +-- CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.gdb      (Geodatabase name),
-  +-- Metadata/               (Metadata subfolder),
-          +-- CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.xml   (INSPIRE XML metadata document)
+  +-- CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.gpkg      (Geopackage name),
+  +-- CLMS_UA_LCUC_C2021-2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.xml   (INSPIRE XML metadata document)
 
 
 *************
@@ -161,7 +155,7 @@ Set of valid codes for attribute ``code_2021``:
  12100, 12210, 12220, 12230, 12300, 12400,  
  13100, 13300, 13400,  
  14100, 14200,  
- 21000, 22000, 23000, 24000, 25000,  
+ 21000, 22000, 23000, 24000,  
  31000, 32000, 33000  
  40000,  
  50000,  
@@ -175,7 +169,7 @@ Set of valid codes for attribute ``code_2024``:
  12100, 12210, 12220, 12230, 12300, 12400,  
  13100, 13300, 13400,  
  14100, 14200,  
- 21000, 22000, 23000, 24000, 25000,  
+ 21000, 22000, 23000, 24000,  
  31000, 32000, 33000  
  40000,  
  50000,  
@@ -208,17 +202,17 @@ List of non-probable changes:
 
 .. code-block::
 
- 11100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11230 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11240 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 11300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12100 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12210 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 11100 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 11210 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 11230 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 11240 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 11300 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 12100 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 12210 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
  12220 ->                                    31000, 32000, 33000, 40000, 50000;  
  12230 ->                                    31000, 32000, 33000, 40000, 50000;  
- 12300 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
- 12400 -> 21000, 22000, 23000, 24000, 25000, 31000, 32000, 33000, 40000, 50000;  
+ 12300 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
+ 12400 -> 21000, 22000, 23000, 24000, 31000, 32000, 33000, 40000, 50000;  
  20000 ->                                                         40000, 50000;  
  30000 ->                                                         40000, 50000;  
 
