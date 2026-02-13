@@ -4,7 +4,7 @@ Urban Atlas 2021 Building Heights
 
 There is one product layer which can be run through the QC Tool: 
 
-**Urban Atlas Building Heights: 2021** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_bbh_s2021_r10m>`_)
+**Urban Atlas Building Heights: 2021** (`Product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_bbh_s2021_r10m.json>`_)
 
 
 .. contents:: QC Tool looks into the following checks:
