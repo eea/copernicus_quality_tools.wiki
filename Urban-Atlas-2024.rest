@@ -27,11 +27,6 @@ vector.naming
 
 **Requirements**: Each Urban Atlas product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. The geodatabase must contain one feature dataset with one feature class. 
 
-Each product also include 2 documents in pdf format: 
-
--	Map: name ending with „_map.pdf“
--	Delivery report: name ending with „_delivery_report.pdf“
-
 **Naming convention**: 
 
 If the delivery is in Geopackage format, filename must match pattern: 
@@ -51,7 +46,7 @@ If the delivery is in Geodatabase format, filename must match pattern:
 
 where
  * <FUAcode> is the code of the functional urban area;  
- * <FUAname> is the name of the functional urban area;
+ * <FUAname> is the name of the functional urban area; If the name has multiple words they must be separated by hyphen e.g REGGIO-DI-CALABRIA
  * <EPSGcode> is the EPSG code of the required coordinate system;  
  * <version> is the major release version code;    
  * <revision> is the code of revised release;    
