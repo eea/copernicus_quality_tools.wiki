@@ -1,0 +1,55 @@
+################
+Urban Atlas 2024
+################
+
+This product consists of a single status layer.
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_ua_pdf_s2024_v025ha.json>`_ contains following checks:
+    :depth: 1
+
+
+*************
+vector.unzip
+*************
+
+**Check description**: Delivery file can be unzipped. 
+
+**Required check**, the check cannot be skipped. 
+
+
+*****************
+vector.naming_pdf
+*****************
+
+**Check description**: PDF document files are in accord with specification. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: Two pdf documents (map and report) are expected. 
+
+**Naming convention**: 
+
+The pdf documents must match pattern: 
+
+.. code-block::
+
+  +-- clms_ua_map_pdf_s2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.pdf     (Map name),      e.g.: CLMS_UA_MAP_PDF_S2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.pdf 
+  +-- clms_ua_report_pdf_s2024_v025ha_<FUAcode>_<FUAname>_<EPSGcode>_<version>_<revision>_<release_date>.pdf     (Report name),      e.g.: CLMS_UA_REPORT_PDF_S2024_V025ha_PL027L2_KALISZ_03035_V01_R00_20240212.pdf 
+
+where
+ * <FUAcode> is the code of the functional urban area;  
+ * <FUAname> is the name of the functional urban area; If the name has multiple words they must be separated by hyphen e.g REGGIO-DI-CALABRIA
+ * <EPSGcode> is the EPSG code of the required coordinate system;  
+ * <version> is the major release version code;    
+ * <revision> is the code of revised release;    
+ * <release_date> is the date of release;
+
+Both files must be valid PDF documents that can be correctly opened with a PDF viewer.
+
+
+
+
+
+
+
+
