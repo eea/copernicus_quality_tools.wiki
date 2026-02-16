@@ -49,7 +49,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
 ## Products
 * [[Vector products]]
   *  [[CORINE Land Cover]]
-  *  [[Natura 2000]]
+  *  [[Protected Areas]]
   *  [[Riparian Zones]]
   *  [[Coastal Zones]]
   *  [[Urban Atlas]]
