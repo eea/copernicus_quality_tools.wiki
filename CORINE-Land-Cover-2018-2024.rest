@@ -497,14 +497,19 @@ vector.area
 *************
 
 
-**Check description**: Calculated area and value in the column 'area' coincide. 
+**Check description**: Calculated area matches the value in the columns 'shape_area' and 'area_ha'. 
 
 **Optional check**, the check may be skipped.
 
 **Requirements**: 
 
+* For column ``shape_area``:
 * ``unit``: 1, (value is in m2)
-* ``tolerance``: 0.001 (calculated area and value in the column 'area' do not differ by more than 0.001 m2)
+* ``tolerance``: 0.1% (calculated area and value in the column 'area' do not differ by more than 0.1 %)
+
+* For column ``area_ha``:
+* ``unit``: 100000, (value is in ha)
+* ``tolerance``: 1% (calculated area converted to hectares and value in the column 'area_ha' do not differ by more than 1 %)
 
 
 *************
