@@ -1,0 +1,409 @@
+###################
+Protected Areas 2021
+###################
+
+This product consists of a single status layer.
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_pa_lcuc_s2021.json>`_ contains following checks:
+    :depth: 1
+
+
+*************
+vector.unzip
+*************
+
+**Check description**: Delivery file can be unzipped. 
+
+**Required check**, the check cannot be skipped. 
+
+
+*************
+vector.naming
+*************
+
+
+**Check description**: Naming is in accord with specification. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: Each Protected Areas product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. 
+
+**Naming convention**: 
+
+
+* The layer name must match regex: ``^clms_pa_lcuc_s2021_(?P<bioregion_id>[0-9a-z]{6})_(?P<bioregion_name>[a-z]+)_v05ha_eu27_(?P<epsg_code>[0-9]{5})_v[0-9]{2}_r[0-9]{2}_[0-9]{8}$``
+
+* the name must start with ``clms_pa_lcuc_s2021_``
+* followed by bioregion ID 
+* followed by bioregion name
+* followed by ``_v05ha_eu27_``
+* followed by EPSG code (03035);  
+* followed by 'version' (the major release version code);    
+* followed by 'revision' (the code of revised release);    
+* followed by 'release_date' (the date of release);
+
+* List of allowed bioregion IDs:
+
+"du0001", "du0002", "du0003", "du0004", "du0005", "du0006", "du0007", "du0008", "du0009", "du0010", "du0011", "du0012", "du0013", "du0014", "du0015", "du0016", "du0017", "du0018", "du0019", "du0020", "du0021", "du0022", "du0023", "du0024", "du0025", "du0026", "du0027", "du0028", "du0029", "du0030", "du0031", "du0032", "du0033", "du0034", "du0035", "du0036", "du0037", "du0038"
+
+
+Naming example: 
+``clms_pa_lcuc_s2021_du0014_blacksea_v05ha_eu27_03035_v01_r01_20260211.gpkg`` with a layer named ``clms_pa_lcuc_s2021_du0014_blacksea_v05ha_eu27_03035_v01_r01_20260211``
+
+Boundary source: ``boundary_pa.gpkg``
+
+
+*************
+vector.attribute
+*************
+
+
+**Check description**: Attribute table check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: 
+
+Required attributes: 
+
+* ``“uid“: “string“`` (length=20), unique identifier of the feature geometry; 
+* ``“du_id“: “string“`` identifier of the n2k sites;  
+* ``“code_1_21“: “integer“`` (precision=9), class code of MAES level 1 for LU/LC 2021; 
+* ``“code_2_21“: “integer“`` (precision=9), class code of MAES level 2 for LU/LC 2021; 
+* ``“code_3_21“: “integer“`` (precision=9), class code of MAES level 3 for LU/LC 2021;
+* ``“code_4_21“: “integer“`` (precision=9), class code of MAES level 4 for LU/LC 2021;
+* ``“comment_21“: “string“`` (length=254), comment field for additional information for LU/LC 2021; 
+* ``“nodata_21“: “integer“`` (precision=9), unclassifiable area due to clouds, shadows, snow, haze or missing data (no satellite data available); 
+* ``“area_ha“: “real“``, area in hectare; 
+ 
+Ignored: ``“objectid“``, ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
+
+
+*************
+vector.epsg
+*************
+
+
+**Check description**: CRS (Projection) check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**:
+
+* The vector must be assigned spatial reference system EPSG: 3035 (ETRS89 ETRS-LAEA equal-area projection);
+
+
+*************
+vector.import2pg
+*************
+
+
+**Check description**: Data can be imported into database
+
+**Required check**, the check cannot be skipped. 
+
+
+***************
+vector.inspire
+***************
+
+**Check description**: Metadata. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* All vector deliveries must contain an INSPIRE compliant XML metadata document. 
+
+* Each delivery must contain one XML document named <layer_name>.xml where layer_name is the name of the geodatabase or geopackage, e.g. 
+
+.. code-block::
+
+  +-- clms_pa_lcuc_s2021_du0014_blacksea_v05ha_eu27_03035_v01_r01_20260211.gpkg      (Geopackage name),
+  +-- clms_pa_lcuc_s2021_du0014_blacksea_v05ha_eu27_03035_v01_r01_20260211.xml   (INSPIRE XML metadata document)
+
+
+
+
+
+*************
+vector.unique
+*************
+
+
+**Check description**: Unique attribute check.  
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:  
+The value in the column 'uid' must be unique for each input/row. 
+
+Parameters:   
+ * “unique_keys“: [“uid“];
+
+
+*************
+vector.enum
+*************
+
+
+**Check description**: Valid codes. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+Set of valid codes for attribute ``code_1_21``:   
+
+.. code-block::
+
+ 1, 2, 3, 4, 5, 6, 7, 8 
+
+Set of valid codes for attribute ``code_2_21``:   
+
+.. code-block::
+
+
+ 11, 12, 13, 14, 
+ 21, 22, 23, 
+ 31, 32, 33, 34, 35, 36,
+ 41, 42, 
+ 51, 52, 53, 
+ 61, 62, 63, 
+ 71, 72, 
+ 81, 82, 83, 84, 
+  
+
+Set of valid codes for attribute ``code_3_21``:   
+
+.. code-block::
+
+ 111, 112, 
+ 121, 122, 123, 124, 
+ 131, 132, 
+ 140, 
+ 211, 212, 
+ 221, 222, 
+ 231, 232, 233, 234, 
+ 311, 312, 
+ 321, 322, 
+ 331, 332, 
+ 340, 
+ 350, 
+ 360, 
+ 410, 
+ 421, 422, 
+ 510,  
+ 520, 
+ 530, 
+ 610, 
+ 621, 623, 
+ 631, 632, 633, 
+ 711, 712, 
+ 721, 722, 723, 
+ 811, 812, 813, 
+ 821, 822, 823, 824, 
+ 831, 832, 833, 
+ 841, 842,    
+
+Set of valid codes for attribute ``code_4_21``:   
+
+.. code-block::
+
+ 1110, 1120, 
+ 1210, 1220, 1230, 1240, 
+ 1310, 1340, 
+ 1400, 
+ 2110, 2120, 
+ 2210, 2220, 
+ 2310, 2320, 2330, 2340, 
+ 3110, 3120, 
+ 3210, 3220, 
+ 3310, 3320, 
+ 3400,  
+ 3500, 
+ 3600, 
+ 4100 
+ 4211, 4212, 
+ 4220, 
+ 5100,  
+ 5200, 
+ 5300, 
+ 6100, 
+ 6210, 6220, 
+ 6311, 6312, 6320, 6331, 6332, 
+ 7110, 7121, 7122, 
+ 7210, 7220, 7230, 
+ 8110, 8120, 8130, 
+ 8210, 8220, 8230, 8240, 
+ 8310, 8320, 8330, 
+ 8410, 8420, 
+
+*************
+vector.nodata
+*************
+
+
+**Check description**: If a feature has nodata set, then all dependent attributes must have specific value.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**: If ``nodata_21`` = ``1``, then the values in the following dependent columns have to be set to ``0``: (``code_1_21`` = ``0``, ``code_2_21`` = ``0``, ``code_3_21`` = ``0``, ``code_4_21`` = ``0``). 
+
+Parameters:   
+ * ``nodata_column_name``: ``nodata_21`` 
+ * ``nodata_value``: ``1``  
+ * ``dep_column_names``: ``[code_1_21, code_2_21, code_3_21, code_4_21]``  
+ * ``dep_value``: ``0`` 
+
+*************
+vector.singlepart
+*************
+
+
+**Check description**: Singlepart polygon check. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+All layers of all vector products, feature satisfying general requirements:   
+
+Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
+
+
+*************
+vector.geometry
+*************
+
+**Check description**: Geometries are valid. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+
+Feature satisfying general requirements: 
+
+* Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
+* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+
+NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
+;
+
+
+*************
+vector.area
+*************
+
+**Check description**: Calculated area and value in the column 'area' coincide. 
+
+**Optional check**, the check may be skipped.
+
+
+
+*************
+vector.gap
+*************
+
+
+**Check description**: There is no gap in the AOI. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+AOI is defined by boundary package. AOI represents the Bioregion which should be covered by data. The value of ``du_id`` attribute indicates the Bioregion the feature is covered by. For every delivery there is a contract fixing the set of sites the delivery should supply. 
+
+
+*************
+vector.mmu
+*************
+
+
+**Check description**: Minimum mapping unit. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+* feature satisfying general requirements:
+
+  * feature having area >= 0.5ha;
+
+* feature satisfying exceptional requirements:
+
+  * Feature with one or more exception comments in the ``comment_21`` attribute:  
+
+.. code-block::
+ 
+ Area size exception (at Natura2000 AoI boundary)
+ Area size exception (inside Natura2000 AoI boundary)
+ Splitted change
+ Areas related to change
+ Different water level
+ Flooded area
+ Braided River
+
+
+**Notes:**
+
+* Linear feature (road, railway, river) has ``code_3_21`` codes ``[1210, 1220, 8110, 8120]``; 
+* Road or railway feature has ``code_3_21`` codes ``[1210, 1220]``;
+* Urban feature has ``code_1_21`` code ``1x``;
+* There may be multiple comments in the ``comment_21`` attribute. In that case the comments must be separated by ";", e.g. ``Area size exception (inside Natura2000 AoI boundary); Areas related to change``.
+
+
+
+*************
+vector.mmw
+*************
+
+
+**Check description**: Minimum mapping width. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+Feature satisfying general requirements:   
+
+* Feature with minimum width greater than 10 metres  
+
+
+*************
+vector.overlap
+*************
+
+
+**Check description**: No overlapping polygons. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
+
+
+*************
+vector.neighbour
+*************
+
+
+
+**Check description**: No neighbouring polygons with the same code. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+Feature satisfying general requirements: 
+
+* Feature has no neighbouring feature of the same classes recorded in attributes code_4_21; 
+
+* feature satisfying exceptional requirements:
+
+  * feature having one of the following comments present in the ``comment_21`` column:
+    
+    * ``Braided River System``;
+    * ``Flooded area``;
+    * ``Temporal fluctuation of water level``;
+
+
