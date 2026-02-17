@@ -10,7 +10,7 @@ This product consists of four layers, i.e. a geopackage with two status layers (
 
 For each layer it is also required to provide a metadata xml file, please see the `CLC2024 Metadata guide <https://github.com/eea/copernicus_quality_tools/wiki/CLC-2024-metadata-guide>`_ for info how to generate the metadata.
 
-For troubleshooting issues with overlaps and gaps (e.g ArcGIS does not find overlaps but QCTool does) - see `How to fix overlaps and gaps <https://github.com/eea/copernicus_quality_tools/wiki/CLC-2024-metadata-guide>`_
+For troubleshooting issues with overlaps and gaps - see `How to Fix Overlaps and Gaps <https://github.com/eea/copernicus_quality_tools/wiki/How-to-fix-overlaps-and-gaps>`_
 
 .. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/dev/product_definitions/clc2024.json>`_ contains following checks:
     :depth: 1
