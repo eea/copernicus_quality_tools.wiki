@@ -17,12 +17,12 @@ https://drive.google.com/drive/folders/1gDkZvcU_9xmjwHVKg4Hj1PUdrBoqWIF2?usp=sha
 
 AOI boundaries are distributed as a separate *boundary package*.
 The boundary package is a large zip file. The latest version of the boundary package is available for download at:
-https://drive.google.com/file/d/1_LrcCmTOORZ4ez6U2TQVEara2nzaICIg/view?usp=sharing
+https://github.com/eea/copernicus_quality_tools/releases/ (click the Boundary package download link)
 
 An archive of older versions of the boundary package is available at:
 https://drive.google.com/drive/folders/1peEWvoV14YcQweif0gaVp53WmzcxEbEi?usp=sharing
 
-The boundary package must be added to the QC tool by the service provider after installation.
+When installing the QC tool locally (on-premises), the boundary package must be added to the QC tool by the service provider after installation.
 
 
 General structure
@@ -44,7 +44,7 @@ The directory tree is organized by product and AOI.
           +-- boundary_rpz.shp
           +-- boundary_n2k.gpkg
           +-- boundary_ua.gpkg
-          +-- clc/
+          +-- clc2024/
               +-- boundary_clc_al.shp
               +-- boundary_clc_at.shp
               +-- boundary_clc_bg.shp
@@ -85,7 +85,7 @@ The file must contain one only raster band, its spatial reference system must be
 Boundaries for vector products - CLC
 ------------------------------------
 
-The Corine Land Cover (CLC) AOI boundaries are located in the ``vector/clc`` subdirectory of the boundary package.
+The Corine Land Cover (CLC) AOI boundaries are located in the ``vector/clc2024`` subdirectory of the boundary package.
 Every AOI has associated one shapefile containing single polygon geometries covering the whole AOI.
 The shapefile must be named:
 
