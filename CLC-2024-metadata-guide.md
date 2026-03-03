@@ -74,5 +74,7 @@ Malta: [CLC2024_WUMETA_MT.pdf](https://drive.google.com/file/d/1Bbjpjd8prykahhUB
 
 Switzerland: [CLC2024_WUMETA_CH.pdf](https://drive.google.com/file/d/1TdQDddwvTAhXj5RF860YCe0Nq9Ng668y/view?usp=sharing)
 
+
+
 Contact support e-mail: clc24delivery@gisat.cz
 
