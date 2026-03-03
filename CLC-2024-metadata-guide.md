@@ -67,7 +67,7 @@ Format: PDF
 Number of files: 1 (metadata for all Working Units in a single document) 
 File name: CLC2024_WUMETA_xx.pdf (e.g., CLC2024_WUMETA_MT.pdf)
 
-Empty template: [CLC2024_WUMETA_MT.docx](https://docs.google.com/document/d/1Xc4AHan0oMhmsZz8n7sW7sf8FSrSVhfJ/edit?usp=drive_link&ouid=112277828767070603341&rtpof=true&sd=true)
+Empty template: [CLC2024_WUMETA_XX.docx](https://docs.google.com/document/d/1Xc4AHan0oMhmsZz8n7sW7sf8FSrSVhfJ/edit?usp=drive_link&ouid=112277828767070603341&rtpof=true&sd=true)
 
 Filled working unit metadata examples:
 Malta: [CLC2024_WUMETA_MT.pdf](https://drive.google.com/file/d/1Bbjpjd8prykahhUBrCAjz57qbvT2im5C/view?usp=sharing) 
