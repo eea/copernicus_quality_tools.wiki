@@ -12,6 +12,9 @@ Please note, when uploading boundaries the Boundary Package needs to follow cert
 ``vector.gap`` and ``raster.gap`` checks perform a spatial overlay of a checked delivery with a reference area-of-interest (AOI).
 Each product may have a distinct set of AOI's.
 
+CLC national border masks (precisely aligned, without buffer):
+https://drive.google.com/file/d/1v22myXQk5-If3tAsiXvwmUUT_SP9hm25/view?usp=sharing
+
 CLC national border masks (100 m buffer):
 https://drive.google.com/drive/folders/1gDkZvcU_9xmjwHVKg4Hj1PUdrBoqWIF2?usp=sharing
 
