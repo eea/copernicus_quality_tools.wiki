@@ -35,6 +35,7 @@
       * [[CORINE Land Cover 2012-2018]]
       * [[CORINE Land Cover 2018-2024]]
 
+        * [[CLC 2024 Frequently Asked Questions]]
         * [[CLC 2024 metadata guide]]
         * [[How to fix overlaps and gaps]]
 
