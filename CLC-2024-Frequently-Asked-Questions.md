@@ -1,0 +1,18 @@
+# Frequently asked questions - CLC2024
+
+## QC Tool shows _delivery does not contain the expected metadata file (for the four layers)_
+
+In the ZIP file, the .gpkg and the .xml files should be directly under the ZIP (no subfolder). See example ZIP for Malta [CLC2024_MT.zip](https://github.com/eea/copernicus_quality_tools/raw/refs/heads/master/testing_data/vector/clc2024/CLC2024_MT.zip)
+
+## vector.change reports error features, although code_18 is different than code_24
+
+In the vector.change check, the QC tool also checks that the **change** attribute is consistent with the **code_18** and **code_24**. For example if **code_18=211** and **code_24=324**, then change must be **211-324**. Mismatch between change and code_18 / code_24 is reported as error.
+
+## vector.geometry reports self-intersections
+
+The QC Tool uses the OGC rules for checking geometries and ring self-intersections are not allowed (although they may be valid in ArcGIS). To fix the ring self-intersection we recommend using the **Fix Geometries** tool in QGIS. It will repair the geometries, splitting any polygon with a ring self-intersection into two polygons.
+
+## QC tool reports overlaps or gaps
+
+To remove any microscopic gaps or overlaps in the data, see [[How to fix overlaps and gaps]]
+
