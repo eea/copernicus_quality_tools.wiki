@@ -11,8 +11,10 @@ There are two options: Use a lightweight built-in commandline validator (experim
 The lightweight validator is built using XSD and XSL validation rules for geospatial metadata from the open-source Geonetwork software project (see https://github.com/geonetwork/core-geonetwork/tree/main/schemas). It validates the XML file with the schema and reports any schema violations.
 
 For this option, set the environment variables for the worker:
-RUN_INSPIRE_VALIDATOR=no (this will turn off the java, squid and apache of the built in full-inspire-validator)
-USE_LIGHTWEIGHT_VALIDATOR=yes (this will instruct the QC tool to use the lightweight commandline version instead)
+
+`RUN_INSPIRE_VALIDATOR=no` (this will turn off the java, squid and apache of the built in full-inspire-validator)
+
+`USE_LIGHTWEIGHT_VALIDATOR=yes` (this will instruct the QC tool to use the lightweight commandline version instead)
 
 ***Option 2 - custom INSPIRE validator container / service***
 
