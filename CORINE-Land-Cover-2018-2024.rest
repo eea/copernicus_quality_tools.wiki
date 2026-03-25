@@ -456,7 +456,8 @@ The value of the ``change`` column must be in format ``<code_18>-<code_24>``.
 Requirement for solar layer:
 The value of the ``change`` column must be in format ``<code_18s>-<code_24s>``.
  
-Exception: CLC products take into account technical change. The feature is a member of technical change if it has chtype attribute set to T. Such features are then reported as an exception instead of an error. 
+Exceptions: CLC products take into account technical change. The feature is a member of technical change if it has chtype attribute set to T. Such features are then reported as an exception. 
+For a non-technical change (chtype = R), the change ``121-121`` (generalized change related to solar panels) is also allowed as an exception.
 
 
 *************
