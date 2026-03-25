@@ -1,12 +1,16 @@
 # Frequently asked questions - CLC2024
 
-## QC Tool shows _delivery does not contain the expected metadata file (for the four layers)_
+## How to prepare the metadata files
+
+The QC Tool requires INSPIRE xml metadata files (one xml per layer) and a working unit PDF file to be present in the ZIP. See [[CLC 2024 Metadata Guide]] for more info.
+
+## QC Tool shows _delivery does not contain the expected metadata file (for the four layers)
 
 In the ZIP file, the .gpkg and the .xml files should be directly under the ZIP (no subfolder). See example ZIP for Malta [CLC2024_MT.zip](https://github.com/eea/copernicus_quality_tools/raw/refs/heads/master/testing_data/vector/clc2024/CLC2024_MT.zip)
 
 ## vector.change reports error features, although code_18 is different than code_24
 
-In the vector.change check, the QC tool also checks that the **change** attribute is consistent with the **code_18** and **code_24**. For example if **code_18=211** and **code_24=324**, then change must be **211-324**. Mismatch between change and code_18 / code_24 is reported as error.
+In the vector.change check, the QC tool also checks that the **code_18** and **code_24** are consistent with the mapped change in the **change** attribute . For example if your mapped change is **211-324** then you must have **code_18=211** and **code_24=324**. Mismatch between change and code_18 / code_24 is reported as error.
 
 ## vector.geometry reports self-intersections
 
