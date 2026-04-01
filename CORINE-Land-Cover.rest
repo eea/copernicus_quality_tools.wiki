@@ -19,5 +19,4 @@ Past versions of the product:
  * [[CORINE Land Cover 2006-2012]] (clc2012)
  
 
-Wiki pages related to CORINE Land Cover CLC2024 product are based on the CLC 2024 Technical Guidelines: 
-https://github.com/eea/copernicus_quality_tools/blob/master/documentation/CLC2024_Technical_Guidelines.pdf
+Wiki pages related to CORINE Land Cover CLC2024 product are based on the `CLC 2024 Technical Guidelines (PDF) <https://github.com/eea/copernicus_quality_tools/blob/master/documentation/CLC2024_Technical_Guidelines.pdf>`_ .
