@@ -210,9 +210,9 @@ vector.epsg
  es_cn, 4083
  fi, 3067
  fr, 2154
- fr_glp, 4559
+ fr_glp, 5490
  fr_guf, 2972
- fr_mtq, 4559
+ fr_mtq, 5490
  fr_myt, 4471
  fr_reu, 2975
  gr, 2100
