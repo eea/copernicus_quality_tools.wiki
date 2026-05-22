@@ -79,7 +79,7 @@ The filename must match regex:
  dk_fo
  ee
  es
- es-cn
+ es_cn
  fi
  fr
  fr_glp
