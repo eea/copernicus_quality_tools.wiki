@@ -240,7 +240,7 @@ vector.epsg
  se, 3006
  si, 3912
  sk, 5514
- tr, 4326
+ tr, 3035
  uk_gb, 27700
  uk_ni, 29902
  uk_gg, 3108
