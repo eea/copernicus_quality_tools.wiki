@@ -121,7 +121,7 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
 
 **Requirements**:
 
-* the tile size must be max 1032 x 1032 pixels.
+* the tile size must be max 1024 x 1024 pixels.
 
 
 ### [raster.value_min_max](#rastervalueminmax)
@@ -136,31 +136,16 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
 * the value of the pixel (elevation) must be less than  ``8850``.
 
 
-
-### [raster.gap](#rastergap)
-
-
-**Check description**: There is no gap in the AOI.
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-* there must not be a pixel with value ``255`` inside AOI;
+### [raster.nodata](#rasternodata)
 
 
-
-### [raster.color](#rastercolor)
-
-
-**Check description**: Colour table is in accord with specification
+**Check description**: Nodata is set to specific value.
 
 **Optional check**, the check may be skipped.
 
 **Requirements**:
 
-* the color palette must be set to:
+* the NoData value must be set to  ``-3.4028235e+38``.
 
-  * 0: rgb(240, 240, 240);
-  * 1: rgb(117, 221, 0);
-  * 255: rgb(0, 0, 0);
+
+
