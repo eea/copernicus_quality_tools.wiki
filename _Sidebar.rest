@@ -83,8 +83,9 @@
 
     * [[EU-Hydro]]
 
-      * [[HRL Small Woody Features 2015: Raster 100m]]
-      * [[HRL Small Woody Features 2015: Vector Raster 5m]]
+      * [[Hydro-DEM]]
+      * [[Hydro-ACC]]
+      * [[Hydro-DIR]]
 
     * [[HRL Imperviousness]]
     * [[HRL Tree Cover and Forest]]
