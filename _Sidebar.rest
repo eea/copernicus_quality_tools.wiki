@@ -81,6 +81,12 @@
 
   * [[Raster products]]
 
+    * [[EU-Hydro]]
+
+      * [EU-Hydro Hydro-DEM]]
+      * [EU-Hydro Hydro-ACC]]
+      * [EU-Hydro Hydro-DIR]]
+
     * [[HRL Imperviousness]]
     * [[HRL Tree Cover and Forest]]
     * [[HRL Grassland]]
