@@ -8,7 +8,7 @@ This revised product consists of one raster layer: The Revised 2018 Woody Vegeta
 
 The raster layer must be provided in GeoTIFF format.
 
-The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clms_hrlslf_vwl_s2018.json)) contains following checks:
+The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_hrlslf_vwl_s2018.json)) contains following checks:
 
 
 * [raster.unzip](#rasterunzip)
