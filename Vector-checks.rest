@@ -34,16 +34,22 @@ The check can not be skipped.
 
 The result values of the check are: ok, aborted.
 
+The delivery must have a supported format. The vector file formats supported by the QC Tool are ``GeoPackage`` (``.gpkg``), File Geodatabase (``.gdb``), FlatGeoBuf (``.fgb``), GeoParquet (``.parquet``), and comma-separated values (``.csv``).
+
+For older products, the Shapefile (``.shp``) format is supported, however it is not recommended and deprecated for any new products.
+
 The delivery must contain all prescribed layers, see dedicated page [[Symbolic layer names]].
 
 If the delivery is supplied in the geodatabase format, there should be only one geodatabase in the zip file.
 The directory of the geodatabase may be located anywhere in the directory hierarchy, eg. all examples are valid: ``clc2012_mt.gdb``, ``mt/clc2012_mt.gdb``, ``2012/mt/clc2012_mt.gdb``. Each feature class inside the geodatabase corresponds to one layer.
 
-If the delivery is supplied in the shapefile format, there may be multiple shapefiles in the zip file.
+If the delivery is supplied in the shapefile format (deprecated), there may be multiple shapefiles in the zip file.
 Each shapefile corresponds to one layer.
 The shapefiles may be located anywhere in the directory hierarchy, eg. all examples are valid: ``rpz_du025a_lclu2012_v1_1.shp``, ``du025a/rpz_du025a_lclu2012_v1_1.shp``, ``shapefiles/rpz_du025a_lclu2012_v1_1.shp``.
 
-The naming conventions are case-insensitive, eg. both ``rpz_du025a_lclu2012_v1_1.shp`` and ``RPZ_DU025A_LCLU2012_v1_1.SHP`` are valid names.
+If the delivery is supplied as .csv (comma-separated values), there must be a .csvt file present. the .csvt must contain information about the data types of the .csv columns.
+
+The naming conventions are case-insensitive, eg. both ``rpz_du025a_lclu2012_v1_1.gpkg`` and ``RPZ_DU025A_LCLU2012_v1_1.GPKG`` are valid names.
 
 
 
