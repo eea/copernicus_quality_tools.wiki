@@ -17,9 +17,9 @@
     * [[Boundaries]]
     * [[Raster AOI code lists]]
    
-      [[EU27 AOI]]
-      [[EEA38 AOI]]
-      [[EEA38 plus UK AOI]]
+      * [[EU27 Raster AOIs]]
+      * [[EEA38 Raster AOIs]]
+      * [[EEA38 plus UK Raster AOIs]]
 
   * Developer Guide
 
