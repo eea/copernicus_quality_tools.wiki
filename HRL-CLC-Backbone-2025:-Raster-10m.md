@@ -4,9 +4,12 @@
 Pan-European wall-to-wall spatially detailed land cover inventory for the 2025 reference year, for each pixel showing the dominant land cover among the 11 basic land cover classes. The dataset is available as 10 m raster.
 
 
-The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_clcplus_ras_s2025_r10m.json)) is composed of exactly one raster: 
+The full (EEA38 + UK) product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_clcplus_ras_s2025_r10m.json)) is composed of exactly one raster: 
 
 - CLC+ Backbone 2025 raster product (10m)
+
+Please note that the QC Tool also supports a reduced area [EU27 Product definition]
+(https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_clcplus_ras_s2025_r10m_eu27.json)
 
 The raster could be provided either in one ZIP file or as an s3 delivery in GeoTIFF format.
 
