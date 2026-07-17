@@ -18,7 +18,6 @@
     * [[Raster AOI code lists]]
    
       * [[EU27 Raster AOIs]]
-      * [[EEA38 Raster AOIs]]
       * [[EEA38 plus UK Raster AOIs]]
 
   * Developer Guide
