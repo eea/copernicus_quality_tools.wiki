@@ -253,9 +253,12 @@ The Cloud Optimized GeoTIFF (COG) relies on two characteristics of the TIFF v6 f
 
 The raster file structure is checked using the GDAL COG validator.
 
+In addition, the raster.cog check can be configured with a strict option (``"strict":true``). When using the strict option, the COG header size is also checked and a header exceeding the size of 1MB is reported as an error.
+
 Reference:
 
 * OGC Cloud Optimized GeoTIFF Standard: https://docs.ogc.org/is/21-026/21-026.html
 * Cloud Optimized GeoTIFF: https://cogeo.org/
+* CDSE COG requirements: https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Byoc.html
 
 
