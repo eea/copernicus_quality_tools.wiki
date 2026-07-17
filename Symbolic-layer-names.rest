@@ -14,6 +14,9 @@ CORINE Land Cover
 
 * CLC2012 (Multi-layer: 2 status and 1 change layers);
 * CLC2018 (Multi-layer: 2 status and 1 change layers);
+* CLC2024 (Multi-layer: 2 status, 1 change and 1 solar change layer);
+
+
 
 
 Natura 2000
