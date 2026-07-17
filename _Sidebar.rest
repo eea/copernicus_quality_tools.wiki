@@ -113,7 +113,6 @@
 
       * [[HRL Small Woody Features 2021]]
 
-        * [[HRL Small Woody Features 2021: Woody Vegetation Layer 5m]]
         * [[HRL Small Woody Features 2021: Woody Vegetation Confidence Layer 5m]]
         * [[HRL Small Woody Features 2021: Vector Raster 5m]]
 
