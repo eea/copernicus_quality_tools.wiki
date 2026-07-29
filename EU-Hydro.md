@@ -6,3 +6,8 @@ Three raster layers: Hydro-DEM, Hydro-ACC, Hydro-DIR (Ireland version) can be ch
 * [[Hydro-ACC]]
 * [[Hydro-DIR]]
 
+As well as the five vector products (Hydro-NET, Hydro-BAS, Hydro-WBO, Hydro-ART, and Hydro-COAST):
+
+
+* [[Hydro-WBO]]
+* [[Hydro-COAST]]
