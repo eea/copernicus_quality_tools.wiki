@@ -1,23 +1,23 @@
-# EU-Hydro Hydro-DEM raster
+# EU-Hydro Hydro-COAST vector
 
-This product consists of one raster layer: The Hydro-DEM.
+This product consists of one vector layer: The Hydro-COAST.
 
-The raster layer must be provided in cloud-optimized GeoTIFF format.
+The vector layer must be provided in GPKG (Geopackage) or FGB (FlatGeoBuf) format.
 
-The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clms_euhydro_dem_ie_nir.json)) contains following checks:
+The product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/rc/product_definitions/clms_euhydro_coast_ie_nir.json)) contains following checks:
 
 
-* [raster.unzip](#rasterunzip)
-* [raster.naming](#rasternaming)
-* [raster.epsg](#rasterepsg)
-* [raster.pixel_size](#rasterpixel_size)
-* [raster.origin](#rasterorigin)
-* [raster.bit_depth](#rasterbit_depth)
-* [raster.compress](#rastercompress)
-* [raster.tile](#rastertile)
-* [raster.cog](#rastercog)
-* [raster.value_min_max](#rastervalueminmax)
-* [raster.nodata](#rasternodata)
+* [vector.unzip](#vectorunzip)
+* [vector.naming](#vectornaming)
+* [vector.attribute](#vectorattribute)
+* [vector.epsg](#vectorepsg)
+* [vector.import2pg](#vectorimport2pg)
+* [vector.inspire](#vectorinspire)
+* [vector.unique](#vectorunique)
+* [vector.singlepart](#vectorsinglepart)
+* [vector.geometry](#vectorgeometry)
+
+TODO: UPRAVIT ZBYTEK STRANKY!!!!
 
 ## [raster.unzip](#rasterunzip)
 
