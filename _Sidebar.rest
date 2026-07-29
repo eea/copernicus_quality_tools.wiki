@@ -33,6 +33,8 @@
 
   * [[Vector products]]
 
+    * [[EU-Hydro]]
+
     * [[CORINE Land Cover]]
 
       * [[CORINE Land Cover 2018-2024]]
