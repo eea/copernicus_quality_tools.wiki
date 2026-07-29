@@ -48,6 +48,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
 
 ## Products
 * [[Vector products]]
+  *  [[EU-Hydro]]
   *  [[CORINE Land Cover]]
   *  [[Protected Areas]]
   *  [[Riparian Zones]]
@@ -56,6 +57,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   *  [[HRL Small Woody Features]]
 
 * [[Raster products]]
+  *  [[EU-Hydro]]
   *  [[HRL Imperviousness]]
   *  [[HRL Tree Cover and Forest]]
   *  [[HRL Grassland]]
