@@ -1,0 +1,134 @@
+################
+EU-Hydro Hydro-COAST vector
+################
+
+This product consists of one vector layer: The Hydro-COAST.
+
+The vector layer must be provided in GPKG (Geopackage) or FGB (FlatGeoBuf) format.
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_euhydro_coast_ie_nir.json>`_ contains following checks:
+    :depth: 1
+
+
+
+*************
+vector.unzip
+*************
+
+**Check description**: Delivery file can be unzipped. 
+
+**Required check**, the check cannot be skipped. 
+
+
+*************
+vector.naming
+*************
+
+**Check description**: Naming is in accord with specification. 
+
+**Required check**, the check cannot be skipped.
+
+**Naming convention**: 
+
+The filename must match pattern: 
+
+.. code-block::
+
+  +-- clms_euhydro_coast_<aoi_code>_<version>[0-9]{2} e.g.: CLMS_EUHYDRO_COAST_IE_NIR_v18.gpkg or CLMS_EUHYDRO_COAST_IE_NIR_v18.fgb
+
+where
+ * <aoi_code> is the delivery AOI code;  
+ * <version> is the major release version code;
+
+
+****************
+vector.attribute
+****************
+
+**Check description**: Attribute table check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: 
+
+Required attributes: 
+ * ``“FID“: “integer“``
+ * ``“LENGTH_KM“: “real“``
+
+Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
+
+
+*************
+vector.epsg
+*************
+
+**Check description**: CRS (Projection) check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**:
+
+* The vector must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
+
+
+
+****************
+vector.import2pg
+****************
+
+**Check description**: Data can be imported into database
+
+**Required check**, the check cannot be skipped. 
+
+
+
+*************
+vector.unique
+*************
+
+**Check description**: Unique attribute check.  
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:  
+The value in the column 'FID' must be unique for each input/row. 
+
+Parameters:   
+ * “unique_keys“: [“FID“];
+
+
+
+*****************
+vector.singlepart
+*****************
+
+**Check description**: Singlepart polygon check. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+All layers of all vector products, feature satisfying general requirements:   
+
+Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
+
+
+***************
+vector.geometry
+***************
+
+**Check description**: Geometries are valid. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+
+Feature satisfying general requirements: 
+
+* Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
+* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+
+NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
+;
+
+
+
