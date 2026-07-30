@@ -1,5 +1,5 @@
 ################
-EU-Hydro Hydro-COAST vector
+EU-Hydro Hydro-COAST vector (prototype product definition for IE/NIR)
 ################
 
 This product consists of one vector layer: The Hydro-COAST.
