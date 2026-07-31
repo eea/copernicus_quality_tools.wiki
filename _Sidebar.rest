@@ -37,6 +37,9 @@
 
       * [[Hydro-WBO]]
       * [[Hydro-COAST]]
+      * [[Hydro-BAS]]
+      * [[Hydro-NET]]
+      * [[Hydro-ART]]
 
     * [[CORINE Land Cover]]
 
