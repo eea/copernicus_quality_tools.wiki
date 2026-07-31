@@ -102,14 +102,14 @@ Parameters:
 vector.singlepart
 *****************
 
-**Check description**: Singlepart polygon check. 
+**Check description**: Singlepart feature check. 
 
 **Optional check**, the check may be skipped.
 
 **Requirements**:
 All layers of all vector products, feature satisfying general requirements:   
 
-Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
+Feature is a single-part polyline;
 
 
 ***************
