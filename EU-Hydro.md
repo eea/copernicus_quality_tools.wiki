@@ -11,3 +11,6 @@ As well as the five vector products (Hydro-NET, Hydro-BAS, Hydro-WBO, Hydro-ART,
 
 * [[Hydro-WBO]]
 * [[Hydro-COAST]]
+* [[Hydro-BAS]]
+* [[Hydro-NET]]
+* [[Hydro-ART]]
