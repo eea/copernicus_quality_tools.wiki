@@ -158,6 +158,7 @@ Required attributes for layer ``LONGITUDINAL_STRUCTURE``:
  * ``"y_coord_waterway": "real"``
  * ``"hydro_id": "string"``
  * ``"inspire_id": "string"``
+ * ``"admin_unit": "string"``
  * ``"beglifever": "datetime"``
  * ``"updat_when": "datetime"``
  * ``"updat_by": "string"``
@@ -179,6 +180,7 @@ Required attributes for layer ``LATERAL_STRUCTURE``:
  * ``"structure_lenght": "real"``
  * ``"structure_height": "real"``
  * ``"structure_width": "real"``
+ * ``"length_m": "real"``
  * ``"purpose": "string"``
  * ``"structure_id": "string"``
  * ``"inspire_id": "string"``
@@ -293,7 +295,7 @@ Set of valid codes for layer ``LONGITUDINAL_STRUCTURE``:
   condition:     1, 2, 3, 4, 5
   purpose:       "Hydropower", "Flood protection", "Drinking water", "Irrigation", "Recreation",
                  "Industry", "Navigation", "Other", "Unknown", "obsolete", null
-  height_class:  "< 0.5", "0.5 to 1", "1 to 2", "2 to 5", "5 to 10", "10 to 15", null
+  height_class:  "< 0.5", "0.5 to 1", "1 to 2", "2 to 5", "5 to 10", "10 to 15", "> 15", null
 
 Set of valid codes for layer ``LATERAL_STRUCTURE``:
 
