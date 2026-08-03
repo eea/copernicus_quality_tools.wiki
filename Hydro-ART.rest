@@ -1,0 +1,337 @@
+################
+EU-Hydro Hydro-ART vector (prototype product definition for IE/NIR)
+################
+
+This product consists of four vector layers: WATERCOURSE_LINE, WATERCOURSE_POLYGON, LONGITUDINAL_STRUCTURE, LATERAL_STRUCTURE.
+
+The vector layers must be provided in GPKG (Geopackage) or FGB (FlatGeoBuf) format.
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_euhydro_art_ie_nir.json>`_ contains following checks:
+    :depth: 1
+
+
+
+*************
+vector.unzip
+*************
+
+**Check description**: Delivery file can be unzipped. 
+
+**Required check**, the check cannot be skipped. 
+
+
+
+*************
+vector.naming
+*************
+
+**Check description**: Naming is in accord with specification. 
+
+**Required check**, the check cannot be skipped.
+
+**Naming convention**: 
+
+The filename must match pattern: 
+
+.. code-block::
+
+  +-- clms_euhydro_art_<aoi_code>_<version>[0-9]{2} e.g.: clms_euhydro_art_ie_nir_v01.gpkg or clms_euhydro_art_ie_nir_v01.fgb
+
+where
+ * <aoi_code> is the delivery AOI code;  
+ * <version> is the major release version code;
+
+Layer names within the file must match:
+
+.. code-block::
+
+  WATERCOURSE_LINE:      art_artificial_watercourse_line_<aoi_code>
+  WATERCOURSE_POLYGON:   art_artificial_watercourse_polygon_<aoi_code>
+  LONGITUDINAL_STRUCTURE: art_longitudinal_connectivity_structure_<aoi_code>
+  LATERAL_STRUCTURE:     art_coastal_protection_lateral_connectivity_structure_<aoi_code>
+
+
+
+****************
+vector.attribute
+****************
+
+**Check description**: Attribute table check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: 
+
+Required attributes for layer ``WATERCOURSE_LINE``:
+ * ``"fid": "integer"``
+ * ``"rex": "string"``
+ * ``"nametext": "string"``
+ * ``"nametext_1": "string"``
+ * ``"nametext2": "string"``
+ * ``"nametext2_1": "string"``
+ * ``"nametxtint": "string"``
+ * ``"type": "string"``
+ * ``"hyp": "integer"``
+ * ``"loc": "integer"``
+ * ``"nvs": "integer"``
+ * ``"ldv": "integer"``
+ * ``"fun": "integer"``
+ * ``"tid": "integer"``
+ * ``"beglifever": "datetime"``
+ * ``"endlifever": "datetime"``
+ * ``"updat_when": "datetime"``
+ * ``"updat_by": "string"``
+ * ``"cyear_wise": "string"``
+ * ``"inspire_id": "string"``
+ * ``"object_id": "string"``
+ * ``"hydroid_nat": "string"``
+ * ``"hydroidnam_wise": "string"``
+ * ``"nhi": "string"``
+ * ``"ten": "integer"``
+ * ``"wch_nat": "integer"``
+ * ``"monot_z": "integer"``
+ * ``"wd7_nat": "integer"``
+ * ``"wd8_nat": "integer"``
+ * ``"data_source": "string"``
+ * ``"len": "real"``
+ * ``"comment": "string"``
+ * ``"hybas_id": "string"``
+
+Ignored: ``"objectid"``
+
+Required attributes for layer ``WATERCOURSE_POLYGON``:
+ * ``"fid": "integer"``
+ * ``"rex": "string"``
+ * ``"nametext": "string"``
+ * ``"nametext_1": "string"``
+ * ``"nametext2": "string"``
+ * ``"nametext2_1": "string"``
+ * ``"nametxtint": "string"``
+ * ``"type": "string"``
+ * ``"hyp": "integer"``
+ * ``"loc": "integer"``
+ * ``"nvs": "integer"``
+ * ``"fun": "integer"``
+ * ``"tid": "integer"``
+ * ``"beglifever": "datetime"``
+ * ``"endlifever": "datetime"``
+ * ``"updat_when": "datetime"``
+ * ``"cyear_wise": "string"``
+ * ``"inspire_id": "string"``
+ * ``"object_id": "string"``
+ * ``"hydroid_nat": "string"``
+ * ``"nhi": "string"``
+ * ``"wch_nat": "integer"``
+ * ``"wd7_nat": "integer"``
+ * ``"wd8_nat": "integer"``
+ * ``"data_source": "string"``
+ * ``"comment": "string"``
+ * ``"area": "real"``
+ * ``"geom_length": "real"``
+ * ``"geom_area": "real"``
+ * ``"hybas_id": "string"``
+
+Ignored: ``"objectid"``
+
+Required attributes for layer ``LONGITUDINAL_STRUCTURE``:
+ * ``"fid": "integer"``
+ * ``"rex": "string"``
+ * ``"nametext": "string"``
+ * ``"basin_name": "string"``
+ * ``"hybas_id": "string"``
+ * ``"river_name": "string"``
+ * ``"strm_id": "string"``
+ * ``"type": "integer"``
+ * ``"dgiwg_id": "string"``
+ * ``"sub_type_cross": "integer"``
+ * ``"condition": "integer"``
+ * ``"purpose": "string"``
+ * ``"height": "real"``
+ * ``"height_class": "string"``
+ * ``"barrier_height": "real"``
+ * ``"barrier_width": "real"``
+ * ``"reservoir_capacity": "real"``
+ * ``"constr_year": "string"``
+ * ``"x_coord_source": "real"``
+ * ``"y_coord_source": "real"``
+ * ``"x_coord_waterway": "real"``
+ * ``"y_coord_waterway": "real"``
+ * ``"hydro_id": "string"``
+ * ``"inspire_id": "string"``
+ * ``"beglifever": "datetime"``
+ * ``"updat_when": "datetime"``
+ * ``"updat_by": "string"``
+ * ``"data_source": "string"``
+ * ``"comment": "string"``
+
+Ignored: ``"objectid"``
+
+Required attributes for layer ``LATERAL_STRUCTURE``:
+ * ``"fid": "integer"``
+ * ``"rex": "string"``
+ * ``"nametext": "string"``
+ * ``"nametext_1": "string"``
+ * ``"type": "string"``
+ * ``"river_name": "string"``
+ * ``"basin_name": "string"``
+ * ``"hybas_id": "string"``
+ * ``"constr_year": "string"``
+ * ``"structure_lenght": "real"``
+ * ``"structure_height": "real"``
+ * ``"structure_width": "real"``
+ * ``"purpose": "string"``
+ * ``"structure_id": "string"``
+ * ``"inspire_id": "string"``
+ * ``"beglifever": "datetime"``
+ * ``"material": "string"``
+ * ``"data_source": "string"``
+ * ``"comment": "string"``
+ * ``"coastal_pro": "integer"``
+ * ``"lat_con_str": "integer"``
+
+Ignored: ``"objectid"``
+
+
+********************
+vector.geometry_type
+********************
+
+**Check description**: Geometry type check.
+
+**Required check**, the check cannot be skipped.
+
+**Requirements**:
+
+* Layer ``WATERCOURSE_POLYGON`` must contain ``POLYGON`` or ``MULTIPOLYGON`` geometries;
+* Layer ``LONGITUDINAL_STRUCTURE`` must contain ``POINT`` geometries;
+* Layers ``WATERCOURSE_LINE`` and ``LATERAL_STRUCTURE`` must contain ``LINESTRING`` or ``MULTILINESTRING`` geometries;
+
+
+*************
+vector.epsg
+*************
+
+**Check description**: CRS (Projection) check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**:
+
+* All layers (``WATERCOURSE_LINE``, ``WATERCOURSE_POLYGON``, ``LONGITUDINAL_STRUCTURE``, ``LATERAL_STRUCTURE``) must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
+
+
+****************
+vector.import2pg
+****************
+
+**Check description**: Data can be imported into database
+
+**Required check**, the check cannot be skipped. 
+
+
+
+*************
+vector.unique
+*************
+
+**Check description**: Unique attribute check.  
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:  
+The value in the column ``fid`` must be unique for each input/row in all layers (``WATERCOURSE_LINE``, ``WATERCOURSE_POLYGON``, ``LONGITUDINAL_STRUCTURE``, ``LATERAL_STRUCTURE``).
+
+Parameters:   
+ * ``"unique_keys": ["fid"]``;
+
+
+
+*************
+vector.enum
+*************
+
+**Check description**: Valid codes. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+Set of valid codes for layer ``WATERCOURSE_LINE``:
+
+.. code-block::
+
+  type:    "BH020", "BH030", null
+  hyp:     1, 2, 3, 4, null
+  loc:     40, 44, 45, null
+  nvs:     1, 2, 3, 4, 5, null
+  ldv:     1, 2, 3, null
+  fun:     1, 2, 6, null
+  tid:     1, 2, null
+  ten:     1, 2, null
+  wch_nat: 1, 2, 3, 4, 5, 9, null
+  monot_z: 0, 1, null
+
+Set of valid codes for layer ``WATERCOURSE_POLYGON``:
+
+.. code-block::
+
+  type:    "BH020", "BH030", null
+  hyp:     1, 2, 3, 4, null
+  loc:     40, 44, 45, null
+  nvs:     1, 2, 3, 4, 5, null
+  fun:     1, 2, 6, null
+  tid:     1, 2, null
+  wch_nat: 1, 2, 3, 4, 5, 9, null
+
+Set of valid codes for layer ``LONGITUDINAL_STRUCTURE``:
+
+.. code-block::
+
+  type:          1, 2, 3, 4, 5, 6, 7
+  dgiwg_id:      "BI020", "BI030", "BI039", null
+  sub_type_cross: 1, 2, 3, 4, null
+  condition:     1, 2, 3, 4, 5
+  purpose:       "Hydropower", "Flood protection", "Drinking water", "Irrigation", "Recreation",
+                 "Industry", "Navigation", "Other", "Unknown", "obsolete", null
+  height_class:  "< 0.5", "0.5 to 1", "1 to 2", "2 to 5", "5 to 10", "10 to 15", null
+
+Set of valid codes for layer ``LATERAL_STRUCTURE``:
+
+.. code-block::
+
+  coastal_pro: 1, null
+  lat_con_str: 1, null
+
+
+
+***************
+vector.geometry
+***************
+
+**Check description**: Geometries are valid. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+
+Feature satisfying general requirements (layers ``WATERCOURSE_LINE``, ``LATERAL_STRUCTURE``, ``LONGITUDINAL_STRUCTURE``): 
+
+* Feature with valid geometries as defined by Open Geospatial Consortium's OpenGIS specification.   
+* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+
+NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
+;
+
+
+*************
+vector.mml
+*************
+
+**Check description**: Minimum mapping length.
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+The minimum mapping length (MML) for any feature in layers ``WATERCOURSE_LINE`` and ``LATERAL_STRUCTURE`` is 10 metres.
+
