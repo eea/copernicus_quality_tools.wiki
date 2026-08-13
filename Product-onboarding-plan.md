@@ -1,8 +1,20 @@
 ### Product onboarding plan (as of early August 2026)
 
 
-| Feature | Supported | Notes |
+| Product | Tool must be ready by | QC tool readiness status |
 | --- | --- | --- |
-| Basic Markdown | Yes | Standard rendering |
-| Custom HTML | Partial | Basic inline tags only |
-| Interactive Widgets | No | Not rendered in Wiki |
+| Protected Areas 2021 | Dec-25 | $\color{green}{\text{ready}}$ |
+| Protected Areas 2024 | Sep-26 | $\color{red}{\text{not ready}}$ |
+| STL 2021 |  | $\color{green}{\text{ready}}$ |
+| STL 2021 UK |  | $\color{green}{\text{ready}}$ |
+| Urban Atlas 2024 | Mar-26 | $\color{green}{\text{ready}}$ |
+| Small Woody Features 2021 |  | $\color{green}{\text{ready}}$ |
+| Small Woody Features 2024 | Jul-27 | $\color{red}{\text{not ready}}$ |
+| CLC24 |  | $\color{green}{\text{ready}}$ |
+| NVLCC 24 |  | $\color{green}{\text{ready}}$ |
+| VLCC 24 |  | $\color{green}{\text{ready}}$ |
+| CLCplus BB 25 | Jul-26 | $\color{green}{\text{ready}}$ |
+| EU-Hydro | Q2 2026 | $\color{green}{\text{ready}}$ |
+| SLF 2024 | Q1 2027 | $\color{red}{\text{not ready}}$ |
+| Riparian zones  | Sep-26 | $\color{red}{\text{not ready}}$ |
+| Coastal zones  | Sep-26 | $\color{red}{\text{not ready}}$ |
