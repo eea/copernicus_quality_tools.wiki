@@ -66,4 +66,6 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
   *  [[HRL CLC+Backbone]]
   *  [[Urban Atlas 2012 Building Heights]]
 
+* [[Product onboarding plan]]
+
 
