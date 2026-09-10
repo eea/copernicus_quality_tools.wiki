@@ -1,4 +1,4 @@
-### Product onboarding plan (as of early August 2026)
+### Product onboarding plan (as of early September 2026)
 
 
 | Product | Tool must be ready by | QC tool readiness status |
