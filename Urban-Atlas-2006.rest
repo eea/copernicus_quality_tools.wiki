@@ -50,7 +50,9 @@ The filename must match regex:
 Example of filename: 
 ``AT001L2_WIEN_UA2006_Revised.shp``
 
+Note:
 
+* For a delivery in the shapefile format, the .shp, .shx, .dbf and .prj files must be present in the ZIP.
 
 *************
 vector.attribute
