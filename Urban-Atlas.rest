@@ -11,6 +11,7 @@ The Urban Atlas provides pan-European comparable land use and land cover data fo
 * Urban Atlas 2024 
 
 The following products can be run through the QC Tool: 
+ * [[Urban Atlas 2006]] (ua2006)
  * [[Urban Atlas 2012]] (ua2012)
  * [[Urban Atlas 2018]] (clms_ua_lcu_s2018_v025ha)
  * [[Urban Atlas 2021]] (clms_ua_lcu_s2021_v025ha)
