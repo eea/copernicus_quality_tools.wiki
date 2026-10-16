@@ -1,0 +1,156 @@
+################
+Urban Atlas 2006
+################
+
+This product consists of a single status layer.
+
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/ua2006.json>`_ contains following checks:
+    :depth: 1
+
+
+*************
+vector.unzip
+*************
+
+**Check description**: Delivery file can be unzipped. 
+
+**Required check**, the check cannot be skipped. 
+
+
+
+*************
+vector.naming
+*************
+
+**Check description**: Naming is in accord with specification. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: Each Urban Atlas product must be in a shapefile (shp), geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. The geodatabase must contain one feature dataset with one feature class. 
+
+**Naming convention**: 
+
+If the delivery is in shapefile format, filename must match regex: 
+
+.. code-block::
+
+  +-- <FUAcode>_<FUAname>_ua2006_revised.shp     (Shapefile name),      e.g.: AT001L2_WIEN_UA2006_Revised.shp
+
+The filename must match regex:
+
+``^(?P<aoi_code>[0-9a-z]{6})[0-9]{1}_(?P<fua_name>[a-z\-]+)_ua2006(_revised)?$``
+
+* the name must start with an 'aoi code' which consists of: 
+   - 2 letters
+   - 3 numbers
+   - letter 'L'
+   - 1 number
+* the name must end with ``_ua2006`` or ``_ua2006_revised``
+
+Example of filename: 
+``AT001L2_WIEN_UA2006_Revised.shp``
+
+
+
+*************
+vector.attribute
+*************
+
+**Check description**: Attribute table check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**: 
+
+Required attributes: 
+ * ``“country“: “string“, (length=50)``, country 2-letter code, e.g. DK
+ * ``“cities“: “string“``, 
+ * ``“fua_or_cit“: “string“``, 
+ * ``“code2006“: “string“``, (length=7), LULC class, e.g. 50000
+ * ``“item2006“: “string“``,
+ * ``“prod_date“: “string“``, (length=4), map production year, e.g. 2015
+
+
+Ignored: ``“shape_area“``, ``“shape_leng“``, ``“geometry_bbox.xmax“``, ``“geometry_bbox.xmin“``, ``“geometry_bbox.ymax“``, ``“geometry_bbox.ymin“``
+
+
+*************
+vector.epsg
+*************
+
+**Check description**: CRS (Projection) check. 
+
+**Required check**, the check cannot be skipped. 
+
+**Requirements**:
+
+* The vector must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
+
+
+
+*************
+vector.import2pg
+*************
+
+**Check description**: Data can be imported into database
+
+**Required check**, the check cannot be skipped. 
+
+
+*************
+vector.singlepart
+*************
+
+**Check description**: Singlepart polygon check. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+All layers of all vector products, feature satisfying general requirements:   
+
+Feature is a single-part polygon; a single-part polygon may contain holes but may not contain multiple exterior rings. ;
+
+
+*************
+vector.geometry
+*************
+
+**Check description**: Geometries are valid. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:   
+
+Feature satisfying general requirements: 
+
+* Feature with valid geometries as defined by Open Geospatial Consortium’s OpenGIS specification.   
+* For each feature with invalid geometry the invalid geometry reason (i. e. self-intersection) and invalid geometry location can be found in the attachment error table.   
+
+NOTE: Ring self-intersections while considered valid by ArcGIS are also reported as errors by the QC Tool. 
+;
+
+
+*************
+vector.gap
+*************
+
+**Check description**: There is no gap in the AOI. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+AOI is defined by the AOI layer in the boundary package.
+The boundary unit is the polygon in the AOI layer with attribute ``fua_or_cit`` equal to ``fua_or_cit`` in the delivery.
+
+
+*************
+vector.overlap
+*************
+
+**Check description**: No overlapping polygons. 
+
+**Optional check**, the check may be skipped.
+
+**Requirements**:
+
+There must be no feature having any part of its interior common with any other feature (aka overlaps). ;
