@@ -1,12 +1,12 @@
 ################
-EU-Hydro Hydro-NET vector (prototype product definition for IE/NIR)
+EU-Hydro Hydro-NET vector (version 1.9)
 ################
 
-This product consists of four vector layers: NODES, NODES_CARTO, STREAMS, STREAMS_CARTO.
+This product consists of two vector layers: NODES, STREAMS.
 
-The vector layers must be provided in GPKG (Geopackage) or FGB (FlatGeoBuf) format.
+The vector layers must be provided in GPKG (Geopackage) format.
 
-.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_euhydro_net_ie_nir.json>`_ contains following checks:
+.. contents:: The `product definition <https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_euhydro_net.json>`_ contains following checks:
     :depth: 1
 
 
@@ -35,21 +35,20 @@ The filename must match pattern:
 
 .. code-block::
 
-  +-- clms_euhydro_net_<aoi_code>_<version>[0-9]{2} e.g.: clms_euhydro_net_ie_nir_v01.gpkg or clms_euhydro_net_ie_nir_v01.fgb
+  +-- clms_euhydro_net_<delivery-region>_<epsg>_<version>_<revision> e.g.: CLMS_EUHYDRO-NET_IBERIA_3035_V02-R00.gpkg or CLMS_EUHYDRO-NET_ITALY-ADRIATIC_3035_V02-R00.gpkg
 
 where
- * <aoi_code> is the delivery AOI code;  
- * <version> is the major release version code;
+ * <delivery-region> is the delivery region name;  
+ * <epsg> is the projection EPSG code (3035);
+ * <version> is the product version, e.g V02;
+ * <revision> is the revision number, e.g R00;
 
 Layer names within the file must match:
 
 .. code-block::
 
-  NODES:         net_nodes_<aoi_code>
-  NODES_CARTO:   net_nodes_carto_<aoi_code>
-  STREAMS:       net_streams_<aoi_code>
-  STREAMS_CARTO: net_streams_carto_<aoi_code>
-
+  NODES:         clms_euhydro_net_nodes_<delivery-region>
+  STREAMS:       clms_euhydro_net_streams_<delivery-region>
 
 
 ****************
@@ -66,18 +65,6 @@ Required attributes for layer ``NODES``:
  * ``"node_id": "integer"``
  * ``"node_id_up": "string"``
  * ``"node_id_down": "integer"``
- * ``"branch": "integer"``
- * ``"branch_id": "string"``
-
-Ignored: ``"objectid"``
-
-Required attributes for layer ``NODES_CARTO``:
- * ``"node_id": "integer"``
- * ``"node_id_up": "string"``
- * ``"node_id_down": "integer"``
- * ``"branch": "integer"``
- * ``"branch_id": "string"``
- * ``"carto": "string"``
 
 Ignored: ``"objectid"``
 
@@ -86,10 +73,10 @@ Required attributes for layer ``STREAMS``:
  * ``"strm_dn": "integer"``
  * ``"strm_up": "string"``
  * ``"grid_code": "integer"``
- * ``"hybas_id": "string"``
+ * ``"hybas_id": "integer"``
  * ``"main_bas": "integer"``
  * ``"node_id_up": "integer"``
- * ``"node_id_dn": "integer"``
+ * ``"node_id_down": "integer"``
  * ``"length_km": "real"``
  * ``"up_cells": "real"``
  * ``"upstream_km": "real"``
@@ -100,35 +87,6 @@ Required attributes for layer ``STREAMS``:
  * ``"ord_shre": "integer"``
  * ``"ord_hack": "integer"``
  * ``"ord_hack_id": "integer"``
- * ``"branch": "integer"``
- * ``"main_link": "integer"``
- * ``"link_strm_id": "string"``
-
-Ignored: ``"objectid"``
-
-Required attributes for layer ``STREAMS_CARTO``:
- * ``"strm_id": "integer"``
- * ``"strm_dn": "integer"``
- * ``"strm_up": "string"``
- * ``"grid_code": "integer"``
- * ``"hybas_id": "string"``
- * ``"main_bas": "integer"``
- * ``"node_id_up": "integer"``
- * ``"node_id_dn": "integer"``
- * ``"length_km": "real"``
- * ``"up_cells": "real"``
- * ``"upstream_km": "real"``
- * ``"upland_skm": "real"``
- * ``"dist_up_km": "real"``
- * ``"dist_dn_km": "real"``
- * ``"ord_stra": "integer"``
- * ``"ord_shre": "integer"``
- * ``"ord_hack": "integer"``
- * ``"ord_hack_id": "integer"``
- * ``"branch": "integer"``
- * ``"main_link": "integer"``
- * ``"link_strm_id": "string"``
- * ``"carto": "string"``
 
 Ignored: ``"objectid"``
 
@@ -143,8 +101,8 @@ vector.geometry_type
 
 **Requirements**:
 
-* Layers ``NODES`` and ``NODES_CARTO`` must contain ``POINT`` geometries;
-* Layers ``STREAMS`` and ``STREAMS_CARTO`` must contain ``LINESTRING`` or ``MULTILINESTRING`` geometries;
+* Layer ``NODES`` must contain ``POINT`` geometries;
+* Layer ``STREAMS`` must contain ``LINESTRING`` or ``MULTILINESTRING`` geometries;
 
 
 *************
@@ -157,7 +115,7 @@ vector.epsg
 
 **Requirements**:
 
-* All layers (``NODES``, ``NODES_CARTO``, ``STREAMS``, ``STREAMS_CARTO``) must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
+* All layers (``NODES``, ``STREAMS``) must be assigned spatial reference system ``EPSG: 3035`` (ETRS89 ETRS-LAEA equal-area projection);
 
 
 ****************
@@ -184,8 +142,8 @@ The value in the column ``node_id`` must be unique for each input/row in layers 
 The value in the column ``strm_id`` must be unique for each input/row in layers ``STREAMS`` and ``STREAMS_CARTO``.
 
 Parameters:   
- * ``"unique_keys": ["node_id"]`` for layers ``NODES``, ``NODES_CARTO``;
- * ``"unique_keys": ["strm_id"]`` for layers ``STREAMS``, ``STREAMS_CARTO``;
+ * ``"unique_keys": ["node_id"]`` for layers ``NODES``;
+ * ``"unique_keys": ["strm_id"]`` for layers ``STREAMS``;
 
 
 
@@ -236,5 +194,5 @@ vector.mml
 
 **Requirements**:
 
-The minimum mapping length (MML) for any feature in layer ``STREAMS`` is 10 metres.
+The minimum mapping length (MML) for any feature in layer ``STREAMS`` is 5 metres.
 
