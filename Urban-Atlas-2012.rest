@@ -26,9 +26,9 @@ vector.naming
 
 **Required check**, the check cannot be skipped. 
 
-**Requirements**: Each Urban Atlas product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. The geodatabase must contain one feature dataset with one feature class. 
+**Requirements**: Each Urban Atlas product must be in a geodatabase (gdb), GeoPackage (gpkg), FlatGeobuf (fgb) or GeoParquet (parquet) format. In the case of a geodatabase, it must contain one feature dataset with one feature class. 
 
-Each product also include 2 documents in pdf format: 
+Each product may also include 2 documents in pdf format: 
 
 -	Map: name ending with „_map.pdf“
 -	Delivery report: name ending with „_delivery_report.pdf“
@@ -66,7 +66,7 @@ The filename must match regex:
 * the name must end with ``_ua2012`` or ``_ua2012_revised``
 
 Example of filename: 
-``DK001L2_UA2012.gdb`` or ``DK001L2_UA2012.gpkg``
+``DK001L2_UA2012.gdb`` or ``DK001L2_UA2012.gpkg`` or ``DK001L2_UA2012_revised.fgb``
 
 
 
