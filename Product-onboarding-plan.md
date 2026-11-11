@@ -14,7 +14,9 @@
 | NVLCC 24 |  | $\color{green}{\text{ready}}$ |
 | VLCC 24 |  | $\color{green}{\text{ready}}$ |
 | CLCplus BB 25 | Jul-26 | $\color{green}{\text{ready}}$ |
+| VLCC 25 | Jan-27 | $\color{green}{\text{ready}}$ |
 | EU-Hydro (IE_NIR) | Q2 2026 | $\color{green}{\text{ready}}$ |
-| EU-Hydro (Full EU) | Q4 2026 | $\color{red}{\text{not ready}}$ |
+| EU-Hydro (Full EU) | Q4 2026 | $\color{orange}{\text{Hydro-NET only}}$ |
 | Riparian zones  | Sep-26 | $\color{red}{\text{not ready}}$ |
 | Coastal zones  | Sep-26 | $\color{red}{\text{not ready}}$ |
+| UA 2006  | Oct-26 | $\color{green}{\text{ready}}$ |
