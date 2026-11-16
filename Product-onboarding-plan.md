@@ -9,7 +9,7 @@
 | STL 2021 UK |  | $\color{green}{\text{ready}}$ |
 | Urban Atlas 2024 | Mar-26 | $\color{green}{\text{ready}}$ |
 | Small Woody Features 2021 |  | $\color{green}{\text{ready}}$ |
-| Small Woody Features 2024 | Q1 2027 | $\color{red}{\text{not ready}}$ |
+| Small Woody Features 2024 | Q1 2027 | $\color{green}{\text{ready}}$ |
 | CLC24 |  | $\color{green}{\text{ready}}$ |
 | NVLCC 24 |  | $\color{green}{\text{ready}}$ |
 | VLCC 24 |  | $\color{green}{\text{ready}}$ |
