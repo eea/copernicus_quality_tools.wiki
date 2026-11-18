@@ -58,6 +58,8 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
 
 * [[Raster products]]
   *  [[EU-Hydro]]
+  *  [[HRL VLCC]]
+  *  [[HRL NVLCC]]
   *  [[HRL Imperviousness]]
   *  [[HRL Tree Cover and Forest]]
   *  [[HRL Grassland]]
