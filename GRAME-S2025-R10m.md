@@ -4,7 +4,7 @@
 Pan-European inventory for the 2025 reference year providing spatially detailed classification of grassland mowing events. The dataset is available as a 10 m raster.
 
 
-The full (EEA38 + UK) product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_hrlvlcc_grame_s2025_r10m.json)) is composed of exactly one raster:
+The full (EEA38 + UK) product ([Product definition](https://github.com/eea/copernicus_quality_tools/blob/master/product_definitions/clms_vlcc-grame_s2025_r10m.json)) is composed of exactly one raster:
 
 - HRL Grassland mowing events 2025 (10m)
 
