@@ -93,8 +93,7 @@
       * [[HRL Small Woody Features 2018: Vector Raster 5m]]
       * [[HRL Small Woody Features 2021: Vector Raster 5m]]
       * [[HRL Small Woody Features 2024: Vector Raster 5m]]
-      * [[HRL Small Woody Features 2024: Vector 5m]]
-
+      * [[HRL Small Woody Features 2024: Vector only]]
   * [[Raster products]]
 
     * [[EU-Hydro]]
