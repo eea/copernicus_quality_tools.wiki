@@ -20,7 +20,6 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
   * [vector.singlepart](#vectorsinglepart)
   * [vector.geometry](#vectorgeometry)
   * [vector.area](#vectorarea)
-  * [vector.layer_area](#vectorlayer_area)
   * [vector.overlap](#vectoroverlap)
   * [vector.neighbour](#vectorneighbour)
   * [vector.inspire](#vectorinspire)
@@ -157,19 +156,6 @@ Ignored: ``“shape_area“``, ``“shape_length“``, ``“geometry_bbox.xmax�
 * the value of the attribute is compared against the result of `ST_Area() <https://postgis.net/docs/ST_Area.html>`__;
 * the tolerance is set to 0.5m2;
 
-
-### [vector.layer_area](#vectorlayer_area)
-
-
-**Check description**: Vector and raster layer have similar area.
-
-**Optional check**, the check may be skipped.
-
-**Requirements**:
-
-* the difference of area covered by the class ``1`` in vector layer and area covered by the class ``1`` in raster band must be in tolerance;
-* difference >1.5% results in error;
-* difference between 0.05% and 0.5% results in warning;
 
 
 ### [vector.overlap](#vectoroverlap)
