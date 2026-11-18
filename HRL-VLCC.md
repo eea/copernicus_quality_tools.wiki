@@ -3,3 +3,4 @@ The HRL-VLCC (High Resolution Layer – Vegetated Land Cover Characteristics) is
 QC TOOL is capable of checking the following releases:
 
 * [[HRL VLCC 2024]]
+* [[HRL VLCC 2025]]
