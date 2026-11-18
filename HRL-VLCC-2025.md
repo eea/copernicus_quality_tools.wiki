@@ -1,0 +1,15 @@
+For the 2025 release, the QC Tool is capable of processing 13 status layers:
+
+* [[BCD S2025 R100m]]
+* [[CCD S2025 R100m]]
+* [[CTY S2025 R10m]]
+* [[DLT S2025 R10m]]
+* [[FTY S2025 R100m]]
+* [[FTY S2025 R10m]]
+* [[GRA S2025 R100m]]
+* [[GRA S2025 R10m]]
+* [[GRAMD S2025 R10m]]
+* [[GRAME S2025 R10m]]
+* [[HER S2025 R10m]]
+* [[TCD S2025 R100m]]
+* [[TCD S2025 R10m]]
