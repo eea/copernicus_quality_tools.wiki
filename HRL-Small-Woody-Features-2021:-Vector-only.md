@@ -21,7 +21,6 @@ The product ([Product definition](https://github.com/eea/copernicus_quality_tool
   * [vector.singlepart](#vectorsinglepart)
   * [vector.geometry](#vectorgeometry)
   * [vector.area](#vectorarea)
-  * [vector.layer_area](#vectorlayer_area)
   * [vector.overlap](#vectoroverlap)
   * [vector.neighbour](#vectorneighbour)
   * [vector.inspire](#vectorinspire)
