@@ -90,8 +90,12 @@
     * [[HRL Small Woody Features]]
 
       * [[HRL Small Woody Features 2015: Vector Raster 5m]]
+      * [[HRL Small Woody Features 2015: Vector only]]
       * [[HRL Small Woody Features 2018: Vector Raster 5m]]
+      * [[HRL Small Woody Features 2018: Vector only]]
+      * [[HRL Small Woody Features 2018: Vector only for overseas DOMs]]
       * [[HRL Small Woody Features 2021: Vector Raster 5m]]
+      * [[HRL Small Woody Features 2021: Vector only]]
       * [[HRL Small Woody Features 2024: Vector Raster 5m]]
       * [[HRL Small Woody Features 2024: Vector only]]
   * [[Raster products]]
