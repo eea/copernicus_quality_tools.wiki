@@ -8,7 +8,7 @@ Fig. 1: QC TOOL Administration panel.
 
 <img width="870" height="633" alt="boundaries_form" src="https://github.com/user-attachments/assets/937c7691-9574-418c-b2dd-fba7eeb3956c" />
 
-Fig. 2: QC TOOL Boundaries form.
+Fig. 2: QC TOOL Boundary management form.
 
 Please note, when uploading boundaries the Boundary Package needs to follow certain structure: 
 
