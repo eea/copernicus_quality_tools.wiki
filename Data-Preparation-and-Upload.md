@@ -8,7 +8,7 @@ _Fig. 1: Uploading deliveries._
 * Select one or more ZIP files to upload, and then  click 'Upload' for each item or 'Upload all'.
 * The uploaded delivery will appear in the list on the 'Deliveries' panel with the status 'Not Validated' (Fig. 2). Here, you can also view deliveries by quality check status ('Action required', 'Running now', 'In review', 'Completed', and 'All deliveries'), sort the list ('Workflow order', 'Newest first', 'Oldest first'), or use the built-in filters (see also Fig. 2).
 
-<img width="1432" height="648" alt="deliveries panel" src="https://github.com/user-attachments/assets/9963d24f-c4f2-49ac-af56-eba1b3a53a53" />
+<img width="1432" height="300" alt="deliveries panel" src="https://github.com/user-attachments/assets/9963d24f-c4f2-49ac-af56-eba1b3a53a53" />
 
 _Fig. 2: Options in the ‘Deliveries’ panel._
 
