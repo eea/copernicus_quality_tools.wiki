@@ -5,8 +5,8 @@ You can choose to run the quality control for a single file or for multiple file
 * In the job setup form select the product type of the uploaded file (e.g. Riparian Zones, HRL Forest type 2012 (20m), HRL Grassland 2012 (20m), etc.) (‘a’ on fig. 1)
 * By default all the boxes by all the checks available for selected product are ticked. If you wish to skip some of the checks please unselect relevant boxes (‘b’ on fig. 1)
 * Click ‘Run QC’ which will start the QC Job (‘c’ on fig. 1).
-* An informative message appears saying the ‘QC Job has been added to queue’, click Ok and you will be redirected back to the list of uploaded files. The ‘STATUS’ of the file will be either ‘waiting’ or ‘running’.
-* Once the QC is completed, the final status (‘passed’, ‘failed’ or ‘partial’) is shown in the ‘STATUS’ field.
+* An informative message appears saying the ‘QC Job has been added to queue’, click Ok and you will be redirected back to the list of uploaded files. The ‘STATUS’ of the file will be either ‘in queue’ or ‘running’.
+* Once the QC is completed, the final status (‘validated’, ‘failed’ or ‘partial’) is shown in the ‘STATUS’ field.
 
 <img width="928" height="841" alt="new_qc_job" src="https://github.com/user-attachments/assets/b05755be-18d7-4c57-a608-74c499296dd0" />
 
@@ -20,8 +20,8 @@ This option is designed for running quality check for multiple deliveries belong
 * In the job setup form select the product type against which all selected files should be checked.
 * By default all the boxes by all the checks available for selected product are ticked. If you wish to skip some of them please unselect relevant boxes.
 * Click ‘Run QC’ which will start the QC Job.
-* An informative message appears saying that ‘X QC Jobs have been added to queue’, click Ok and you will be redirected back to the list of uploaded files. The ‘STATUS’ of the file will be either ‘waiting’ or ‘running’.
-* Once the QC is completed, the final status (‘passed’, ‘failed’ or ‘partial’) is shown in the ‘STATUS’ field.
+* An informative message appears saying that ‘X QC Jobs have been added to queue’, click Ok and you will be redirected back to the list of uploaded files. The ‘STATUS’ of the file will be either ‘in queue’ or ‘running’.
+* Once the QC is completed, the final status (‘validated’, ‘failed’ or ‘partial’) is shown in the ‘STATUS’ field.
 
 <img width="919" height="415" alt="run_multiple_jobs" src="https://github.com/user-attachments/assets/05e317b2-fc5f-4429-96be-91d1392670c6" />
 
