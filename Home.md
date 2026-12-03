@@ -14,7 +14,7 @@ The service is publicly available at: https://qc-copernicus.eea.europa.eu/ Demo 
 
 
 * **User Guide**
-(This section describes the basic functions of the tool and how to use it.)
+(This section describes the basic functions of the tool and how to use it. [An instructional video](https://drive.google.com/file/d/1JkCNcDhl_CaxOTrHeFLkS_QgIkRY0NQT/view?usp=sharing) can also help you quickly get familiar with operating the tool.)
 
   *  [[Starting the Tool]]
   *  [[Data Preparation and Upload]]
